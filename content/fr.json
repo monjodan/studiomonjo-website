@@ -137,7 +137,7 @@
       },
       {
         "question": "Puis-je commander des cahiers pour mon entreprise ?",
-        "answer": "Oui, les éditions d’entreprise commencent à 20 exemplaires. Choisissez une couverture blanche avec votre logo ou une illustration originale de Roby, avec votre message à l’intérieur. Indiquez la quantité, le calendrier et votre idée dans le formulaire de demande pour les entreprises."
+        "answer": "Oui, les éditions d’entreprise commencent à 20 exemplaires. Choisissez une couverture blanche avec votre logo ou une illustration originale, avec votre histoire sur une carte. Indiquez la quantité, le calendrier et votre idée dans le formulaire de demande pour les entreprises."
       }
     ]
   },
@@ -184,10 +184,10 @@
   },
   "company": {
     "title": "Éditions d’entreprise",
-    "description": "Des cahiers d’entreprise reliés à la main à Séoul dès 20 exemplaires. Votre logo ou une illustration originale de Roby, avec un message à l’intérieur.",
+    "description": "Des cahiers d’entreprise reliés à la main à Séoul dès 20 exemplaires. Votre logo ou une illustration originale en couverture, et votre histoire sur une carte.",
     "eyebrow": "Studio Monjo · Éditions d’entreprise",
     "heading": "Des cahiers pour\nles gens avec qui vous travaillez.",
-    "intro": "Pour accueillir un collègue, remercier un partenaire ou faire découvrir un lieu qui vous tient à cœur, je peux créer un cahier avec votre logo ou une illustration de Roby sur la couverture.",
+    "intro": "Pour accueillir un collègue, remercier un partenaire ou faire découvrir un lieu qui vous tient à cœur, nous pouvons créer un cahier avec votre logo ou une illustration originale sur la couverture.",
     "heroAlt": "Un cahier blanc marqué Studio Monjo, photographié sur fond bleu marine",
     "heroCaption": "L’édition du studio · un point de départ pour la vôtre.",
     "facts": [
@@ -196,34 +196,32 @@
         "Fabriqués à la main à Séoul"
       ],
       [
-        "A5 ou poche A6",
+        "Standard ou Pocket",
         "Pages blanches et guides d’écriture"
       ],
       [
         "Votre marque ou une illustration",
-        "Un message à l’intérieur"
+        "Votre histoire sur une carte"
       ]
     ],
     "optionsKicker": "Deux façons de créer votre édition",
-    "optionsTitle": "Votre logo,\nou un dessin avec Roby ?",
-    "brandLabel": "01 · L’Édition de marque",
+    "optionsTitle": "Votre logo,\nou une illustration originale ?",
+    "brandLabel": "01 · L’Édition Marque",
     "brandTitle": "Votre logo\net vos couleurs.",
-    "brandText": "Votre logo et vos couleurs sur une couverture blanche. Un fil de reliure assorti. Un message sur la première page qui dit pourquoi vous l’offrez, et votre phrase à côté du numéro d’édition.",
-    "brandPrice": "À partir de ₩24,000 · 20 € / cahier",
+    "brandText": "Votre logo et vos couleurs sur une couverture blanche. Un fil de reliure assorti. Un message sur la première page qui dit pourquoi vous l’offrez, votre phrase près de la mention de l’édition, et votre histoire sur la carte.",
     "brandTime": "Environ 4 semaines après validation",
     "brandAlt": "Couverture blanche Studio Monjo et fil assorti sur une surface bleu nuit",
-    "illustrationLabel": "02 · L’Édition illustrée",
-    "illustrationTitle": "Votre univers,\nà travers les yeux de Roby.",
-    "illustrationText": "Une illustration originale d’un lieu, d’un produit ou d’un objet qui compte pour votre entreprise, découvert par Roby, un petit robot curieux. Créée pour votre édition, elle s’accompagne d’une courte histoire dans les deux langues de votre choix.",
-    "illustrationPrice": "À partir de ₩32,000 · 25 € / cahier",
+    "illustrationLabel": "02 · L’Édition Illustration",
+    "illustrationTitle": "Une illustration\npour votre histoire.",
+    "illustrationText": "Nous peignons ce qui compte pour vous : votre produit, votre bâtiment, l’objet qui a vu naître votre histoire. Roby, notre petit robot curieux, peut y figurer si vous le souhaitez. L’illustration devient la couverture, et un court récit sur votre entreprise l’accompagne sur la carte.",
     "illustrationTime": "Environ 6–8 semaines après validation",
     "illustrationAlt": "Un ensemble de cahiers blancs aux couvertures illustrées de Roby, sur fond bleu nuit",
     "illustrationCaption": "Des éditions Roby du studio, présentées pour montrer le style d’illustration.",
-    "pricingNote": "Prix de départ par cahier A5 pour 20–99 exemplaires, hors TVA. Le format poche A6 coûte ₩3,000 (5 €) de moins. Des tarifs dégressifs sont proposés.",
+    "pricingNote": "À partir de 20 exemplaires. Standard ₩32,000 ou Pocket ₩21,000 par cahier, hors TVA. Création de l’illustration : ₩600,000, une fois. La carte, l’enveloppe et la livraison en Corée sont comprises.",
     "optionLink": "Discuter de cette édition",
     "detailsKicker": "Les détails",
     "detailsTitle": "Un petit mot\nsur la première page.",
-    "detailsText": "Dites à la personne qui reçoit le cahier pourquoi vous l’avez choisi pour elle. J’imprimerai votre message sur la première page.",
+    "detailsText": "Dites à la personne qui reçoit le cahier pourquoi vous l’avez choisi pour elle. Nous imprimons votre message sur la première page.",
     "details": [
       [
         "La couverture",
@@ -238,8 +236,12 @@
         "Votre mot de bienvenue, votre souhait ou votre merci."
       ],
       [
-        "Le verso numéroté",
-        "Un petit détail qui inscrit chaque exemplaire dans l’édition."
+        "Le dos",
+        "Une phrase de votre marque, près de la mention de l’édition."
+      ],
+      [
+        "La carte",
+        "Votre histoire et un mot d’accueil, avec chaque cahier."
       ]
     ],
     "detailsAlt": "Une dédicace d’entreprise imprimée dans un cahier relié à la main, ouvert sur fond bleu nuit",
@@ -247,22 +249,22 @@
     "processTitle": "D’une conversation\nau dernier point de couture.",
     "process": [
       [
-        "Parlez-moi de l’occasion",
+        "Parlez-nous de l’occasion",
         "Précisez la quantité, le calendrier et ce que vous souhaitez exprimer à travers le cahier."
       ],
       [
         "Découvrez votre édition",
-        "Validez la couverture, le fil, le message et l’éventuelle histoire illustrée avant le début de la fabrication."
+        "Validez la couverture, le fil, le message et l’histoire avant le début de la fabrication."
       ],
       [
         "Fabriqués, puis offerts",
-        "Je plie, couds et numérote les cahiers. Chacun est emballé individuellement, puis tous sont livrés ensemble."
+        "Chaque cahier est découpé, plié, cousu et pressé à la main à Séoul. Emballés individuellement, ils sont livrés ensemble."
       ]
     ],
     "delivery": "À partir de 20 exemplaires · Livraison en Corée incluse · Envoi international sur devis. Nous discutons des grandes quantités et des dates impératives au moment de préparer l’édition.",
     "briefKicker": "Créons une édition",
     "briefTitle": "Qu’aimeriez-vous\noffrir ?",
-    "briefText": "Quelques détails suffisent pour commencer. Je vous répondrai personnellement sous une semaine pour parler de votre idée, d’un devis et des prochaines étapes.",
+    "briefText": "Quelques détails suffisent pour commencer. Nous vous répondons sous une semaine pour parler de votre idée, d’un devis et des prochaines étapes.",
     "linkedin": "Retrouver Studio Monjo sur LinkedIn",
     "name": "Votre nom",
     "workEmail": "Adresse e-mail professionnelle",
@@ -272,8 +274,8 @@
     "quantityHint": "À partir de 20",
     "edition": "Édition",
     "choose": "Choisir une édition",
-    "brand": "Édition de marque",
-    "illustration": "Édition illustrée",
+    "brand": "Édition Marque",
+    "illustration": "Édition Illustration",
     "unsure": "Je ne sais pas encore",
     "story": "L’occasion et ce que vous avez en tête",
     "date": "Date souhaitée (facultatif)",
@@ -283,8 +285,8 @@
     "error": "Votre demande n’a pas pu être envoyée. Réessayez ou écrivez à Studio Monjo sur Instagram.",
     "errorLink": "Écrire sur Instagram",
     "successTitle": "Merci pour votre demande.",
-    "successText": "Je vous répondrai sous une semaine.",
-    "successSign": "Jordan",
+    "successText": "Nous vous répondrons sous une semaine.",
+    "successSign": "Studio Monjo",
     "privacy": "Vos coordonnées sont transmises au studio via Formspree pour répondre à votre demande.",
     "seoTitle": "Cahiers d’entreprise personnalisés | Studio Monjo"
   },

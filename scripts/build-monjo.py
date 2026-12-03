@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
-"""The new English pages, laid over the packaged site.
+"""The new English and Korean pages, laid over the packaged site.
 
-The desk film (home), Robey Notebooks, Unique and Limited editions, Accessories and Unique Objects, Our story
-and the calendar replace the English pages of the
-site. French and Korean keep their current pages until they are translated, and so does the company page.
-Nothing is sold on these pages: they link to the Naver shop, to the dates and to Instagram.
+The desk film (home), Robey Notebooks, Unique and Limited editions, Accessories and Unique Objects, Our story,
+the calendar and the company editions replace the English and Korean pages of the
+site. French keeps its current pages until they are translated.
+Nothing is sold on these pages: they link to the Naver shop, to the dates and to Instagram, and the company
+page takes an enquiry.
 
 Run it after the usual build, which it relies on for everything else (the other languages, the calendar
 files, the pictures the Naver shop uses, the printable templates):
@@ -65,11 +66,16 @@ PAGES = {
     'dates': dict(src='dates', title='Find us · Markets and fairs in Seoul | Studio Monjo',
                   text='The markets and fairs where you can hold our notebooks, try the paper with a pen and ask us how they are made.',
                   alt='dates'),
+    # 3 December 2026: the company page, from the Corporate Editions deck of that day. The address stays the one the decks print.
+    'company-editions': dict(src='company', title='Company editions · Your story, sewn by hand | Studio Monjo',
+                             text='Hand-bound notebooks that carry your company’s name and its story, made in Seoul from 20 copies. '
+                                  'Your logo or an original illustration on the cover, and your story on a card.',
+                             alt='company-editions'),
 }
 # English addresses that existed before and now lead to their new page
 MOVED = {'notebooks': 'robey', 'about': 'story', 'workshops': 'story'}
 LINKS = {'index.html': '/en/', 'robey.html': '/en/robey/', 'editions.html': '/en/editions/', 'objects.html': '/en/objects/',
-         'story.html': '/en/story/', 'dates.html': '/en/dates/'}
+         'story.html': '/en/story/', 'dates.html': '/en/dates/', 'company.html': '/en/company-editions/'}
 
 
 def sync(proto):
@@ -77,7 +83,7 @@ def sync(proto):
     from PIL import Image
     site = Path(proto) / 'site'
     SRC.mkdir(parents=True, exist_ok=True)
-    pages = (('home', 'site'), ('robey', 'robey'), ('editions', 'editions'), ('objects', 'objects'), ('story', 'story'), ('dates', 'dates'))
+    pages = (('home', 'site'), ('robey', 'robey'), ('editions', 'editions'), ('objects', 'objects'), ('story', 'story'), ('dates', 'dates'), ('company', 'company'))
     for old in SRC.glob('*.src.html'):                      # a page that left the design leaves this folder too
         if old.name[:-9] not in [name for name, _ in pages]:
             old.unlink()
@@ -159,6 +165,8 @@ def share_cards():
     sleeve = Image.open(MEDIA / 'photo/sleeve-open.webp').convert('RGBA').resize((640, 640), Image.LANCZOS)
     card.paste(sleeve, ((W - 640) // 2, (H - 640) // 2), sleeve)
     save(card, 'objects')
+    # the company card keeps the photograph on its navy paper: a card stands alone. On the page itself the notebooks are cut out.
+    save(fill(Image.open(ROOT / 'media/web/notebooks/monjo-pair-stack-navy.jpg'), 0.5), 'company-editions')    # our own edition in its two sizes
 
 
 def dates_module():
@@ -246,8 +254,9 @@ def translate(doc, table, missing):
 
 
 def identity(locale):
-    """The studio, its maker and the site, as the earlier pages state them: read from the company page, which is unchanged."""
-    doc = (SITE / locale / 'company-editions' / 'index.html').read_text(encoding='utf-8')
+    """The studio, its maker and the site, as the earlier pages state them: read from the company page in the earlier design,
+    as the repository holds it (the packaged copy is replaced by this build)."""
+    doc = (ROOT / locale / 'company-editions' / 'index.html').read_text(encoding='utf-8')
     nodes = []
     for block in re.findall(r'<script type="application/ld\+json">(.*?)</script>', doc, flags=re.S):
         data = json.loads(block)
@@ -275,7 +284,7 @@ def facts(route, locale, title, text, url, image, ko):
     the papers, the objects, the coming dates). Nothing is stated here that the page itself does not say."""
     say = (lambda x: ko['strings'].get(x, x)) if locale == 'ko' and ko else (lambda x: x)
     studio, site = f'{BASE}/#studio', f'{BASE}/#website'
-    kind = {'': 'WebPage', 'story': 'AboutPage'}.get(route, 'CollectionPage')
+    kind = {'': 'WebPage', 'story': 'AboutPage', 'company-editions': 'WebPage'}.get(route, 'CollectionPage')
     page = {'@type': kind, '@id': url + '#page', 'url': url, 'name': title, 'description': text, 'inLanguage': locale,
             'isPartOf': {'@id': site}, 'about': {'@id': studio}, 'primaryImageOfPage': image}
     nodes = identity(locale) + [page]
@@ -296,6 +305,13 @@ def facts(route, locale, title, text, url, image, ko):
         items = [{'@type': 'ListItem', 'position': i + 1, 'name': f'{say(name)} · {say(maker)}', 'url': f'{url}#{pid}'} for i, (pid, name, maker) in enumerate(PAPERS)]
     elif route == 'objects':
         items = [{'@type': 'ListItem', 'position': i + 1, 'name': say(name), 'url': f'{url}#{pid}'} for i, (pid, name) in enumerate(OBJECTS)]
+    if route == 'company-editions':                       # the two sizes and their price per notebook, as the page states them
+        offer = lambda name, price: {'@type': 'Offer', 'name': say(name), 'price': price, 'priceCurrency': 'KRW', 'seller': {'@id': studio},
+                                     'eligibleQuantity': {'@type': 'QuantitativeValue', 'minValue': 20, 'unitText': 'notebooks'}}
+        page['mainEntity'] = {'@id': url + '#service'}
+        nodes.append({'@type': 'Service', '@id': url + '#service', 'name': say('Company editions'), 'description': text, 'url': url,
+                      'provider': {'@id': studio}, 'serviceType': 'Custom hand-bound company notebooks',
+                      'offers': [offer('Standard', '32000'), offer('Pocket', '21000')]})
     if items:
         page['mainEntity'] = {'@id': url + '#list'}
         nodes.append({'@type': 'ItemList', '@id': url + '#list', 'numberOfItems': len(items), 'itemListElement': items})
@@ -394,8 +410,13 @@ def build_page(route, page, parts, anchors, sizes, cal, film, locale='en', ko=No
     other = ('<a href="/ko/%s" lang="ko" hreflang="ko">한국어</a>' % tail) if locale == 'en' else ('<a href="/en/%s" lang="en" hreflang="en">English</a>' % tail)
     text = text.replace('<li>For companies</li>', f'<li><a href="/{locale}/company-editions/">For companies</a></li>')
     text = text.replace('<li>Français · 한국어</li>', f'<li>{other} · <a href="/fr/" lang="fr" hreflang="fr">Français</a></li>')
+    text = re.sub(r'\s*<(\w+)\b[^>]*\bdata-only="(?!%s")[a-z]+"[^>]*>.*?</\1>' % locale, '', text, flags=re.S)
+    text = re.sub(r' data-only="[a-z]+"', '', text)
+    text = text.replace('value="company-editions-en"', f'value="company-editions-{locale}"')     # which page an enquiry came from
     if locale == 'ko' and ko:
         text = no_double(translate(text, ko['strings'], missing if missing is not None else set()))
+    # a price inside a sentence stays whole on its line (Safari, in Korean, broke ₩32,000 after its comma)
+    text = re.sub(r'(<p class="price">)(.*?)(</p>)', lambda m: m.group(1) + re.sub(r'₩[\d,]*\d', r'<span class="won">\g<0></span>', m.group(2)) + m.group(3), text, flags=re.S)
     cut = text.index('</style>') + len('</style>')
     return head(route, page, locale, ko) + text[:cut].lstrip() + '\n</head>\n<body>\n' + text[cut:].strip() + '\n</body>\n</html>\n'
 
@@ -513,7 +534,7 @@ def llms(ko):
                 key = route or 'home'
                 title, text = ko['meta'].get(f'{key}_title', title), ko['meta'].get(f'{key}_text', text)
             pages.append((f'{BASE}/{locale}/{route + "/" if route else ""}', locale, title, text))
-    others = []                                           # the pages this build does not write: French, and the company page
+    others = []                                           # the pages this build does not write: the French ones
     for path in sorted(SITE.glob('*/**/index.html')) + sorted(SITE.glob('*/index.html')):
         rel = path.relative_to(SITE).as_posix()[:-len('index.html')]
         url = f'{BASE}/{rel}'
@@ -540,7 +561,7 @@ The website shows the work and sells nothing itself. Notebooks are bought in the
 - Robey Notebooks: Pocket notebooks (A6, 105 × 148 mm, 52 pages) with a painting of Robey, a small robot who wanders Seoul and keeps what he finds. The series "Robey in Seoul" has four places: Namsan, the fortress wall (a landscape notebook, for drawing), the COEX library, Seokchon Lake. Each notebook leaves with a card carrying Robey's letter from that place. Price: ₩21,000. Robey is written Roby in French and 러비 in Korean.
 - Unique and Limited editions: Standard notebooks (A5, 148 × 210 mm) with a bare cover in one paper from one named maker, nothing printed on it: hanji from Chunyang P&B (Jeonju, Korea); Baegunji from Gogam Hanji & Paper (Jeonju, Korea), in white, ivory or grey; Tea Paper and Coffee Paper from CYP (Shanghai, China); Somokushi from Tokushu Tokai Paper (Shizuoka, Japan). These are first samples, seen at the studio's table; no price is published. A limited edition is being finished.
 - Accessories and Unique Objects: a navy notebook sleeve in microfibre suede for A5 and for A6 notebooks (made in a sewing factory in China, not by the studio); a mini notebook at the size of a name card; a mini block of tear-off notes.
-- Company editions: custom notebooks for companies, from 20 copies ({BASE}/en/company-editions/).
+- Company editions: hand-bound notebooks for companies, from 20 copies, in Standard (A5) or Pocket (A6). Two editions: the Brand Edition (the company's logo and colours on a white cover) and the Illustration Edition (an original illustration of the company's story, with or without Robey). A card with the company's story comes with every notebook. Prices per notebook, VAT excluded: Standard ₩32,000, Pocket ₩21,000; creation of the illustration ₩600,000, once. Enquiries through the form on {BASE}/en/company-editions/.
 
 ## Where to see the notebooks
 

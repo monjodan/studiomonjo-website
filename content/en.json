@@ -137,7 +137,7 @@
       },
       {
         "question": "Can I order notebooks for my company?",
-        "answer": "Yes. Company editions start at 20 copies. Choose a white cover with your logo or an original Robey illustration, with your message inside. Share your quantity, timing and idea through the company enquiry form."
+        "answer": "Yes. Company editions start at 20 copies. Choose a white cover with your logo or an original illustration, with your story on a card. Share your quantity, timing and idea through the company enquiry form."
       }
     ]
   },
@@ -184,10 +184,10 @@
   },
   "company": {
     "title": "Company editions",
-    "description": "Custom hand-bound notebooks made in Seoul from 20 copies. Choose your logo or an original Robey illustration, with an opening message for your team or partners.",
+    "description": "Custom hand-bound notebooks made in Seoul from 20 copies. Your logo or an original illustration on the cover, and your story on a card for your team or partners.",
     "eyebrow": "Studio Monjo · Company editions",
     "heading": "Notebooks for\nthe people you work with.",
-    "intro": "You might be welcoming a colleague, thanking a partner or sharing a place you care about. I can make a notebook for the occasion, with your logo or a Robey illustration on the cover.",
+    "intro": "You might be welcoming a colleague, thanking a partner or sharing a place you care about. We can make a notebook for the occasion, with your logo or an original illustration on the cover.",
     "heroAlt": "A white Studio Monjo branded notebook photographed on deep navy",
     "heroCaption": "Studio Monjo’s own edition · a starting point for yours.",
     "facts": [
@@ -196,34 +196,32 @@
         "Made by hand in Seoul"
       ],
       [
-        "A5 or pocket A6",
+        "Standard or Pocket",
         "Blank pages + writing guides"
       ],
       [
         "Your mark or illustration",
-        "A message inside"
+        "Your story on a card"
       ]
     ],
     "optionsKicker": "Two ways to make it yours",
-    "optionsTitle": "Your logo,\nor a drawing with Robey?",
+    "optionsTitle": "Your logo,\nor an original illustration?",
     "brandLabel": "01 · Brand Edition",
     "brandTitle": "Your logo\nand colours.",
-    "brandText": "Your logo and colours on a white cover. Binding thread chosen to match. A first-page message that says why you’re giving it, and your line beside the edition number.",
-    "brandPrice": "From ₩24,000 · €20 / notebook",
+    "brandText": "Your logo and colours on a white cover. Binding thread chosen to match. A first-page message that says why you’re giving it, your line beside the edition’s name, and your story on the card.",
     "brandTime": "About 4 weeks from approval",
     "brandAlt": "White Studio Monjo cover and matching thread on a navy surface",
     "illustrationLabel": "02 · Illustration Edition",
-    "illustrationTitle": "Your world,\nseen through Robey’s eyes.",
-    "illustrationText": "An original illustration of a place, product or object that matters to your company, with Robey, a curious little robot, discovering it. Created for your edition, with a short story in the two languages you choose.",
-    "illustrationPrice": "From ₩32,000 · €25 / notebook",
+    "illustrationTitle": "An illustration\nof your story.",
+    "illustrationText": "We paint what matters to you: your product, your building, the object your story began with. Robey, our curious little robot, can be in the picture if you wish. The illustration becomes the cover, and a short story about your company comes with it on the card.",
     "illustrationTime": "About 6–8 weeks from approval",
     "illustrationAlt": "A collection of white notebooks with original Robey illustrated covers on navy",
     "illustrationCaption": "Robey studio editions shown as examples of the illustration style.",
-    "pricingNote": "Starting prices per A5 notebook for 20–99 copies, excluding VAT. Pocket A6 is ₩3,000 (€5) less. Volume pricing is available.",
+    "pricingNote": "From 20 copies. Standard ₩32,000 or Pocket ₩21,000 per notebook, VAT excluded. Creation of the illustration: ₩600,000, once. The card, the envelope and delivery in Korea are included.",
     "optionLink": "Discuss this edition",
     "detailsKicker": "The details",
     "detailsTitle": "A message on\nthe first page.",
-    "detailsText": "Tell the person receiving the notebook why you chose it for them. I’ll print your message on the first page.",
+    "detailsText": "Tell the person receiving the notebook why you chose it for them. We print your message on the first page.",
     "details": [
       [
         "The cover",
@@ -238,8 +236,12 @@
         "Your welcome, wish or thank-you."
       ],
       [
-        "The numbered back",
-        "A small detail that makes each copy part of the edition."
+        "The back",
+        "A line from your brand, beside the edition’s name."
+      ],
+      [
+        "The card",
+        "Your story and a word of welcome, with every notebook."
       ]
     ],
     "detailsAlt": "A company dedication printed inside an open hand-bound notebook on navy",
@@ -247,22 +249,22 @@
     "processTitle": "From a conversation\nto the last stitch.",
     "process": [
       [
-        "Tell me the occasion",
+        "Tell us the occasion",
         "Share the quantity, timing and what you’d like the notebook to express."
       ],
       [
         "See your edition",
-        "Review the cover, thread, message and any illustrated story before making begins."
+        "Review the cover, thread, message and story before making begins."
       ],
       [
         "Made, then given",
-        "I fold, sew and number the notebooks. Each is wrapped individually, then delivered together."
+        "Each notebook is cut, folded, sewn and pressed by hand in Seoul. Wrapped one by one, delivered together."
       ]
     ],
     "delivery": "From 20 copies · Korea delivery included · International shipping quoted separately. Larger orders and firm event dates are discussed when we plan the edition.",
     "briefKicker": "Let’s make an edition",
     "briefTitle": "What would you\nlike to give?",
-    "briefText": "A few details are enough to begin. I’ll reply personally within one week to discuss your idea, a quote and the next steps.",
+    "briefText": "A few details are enough to begin. We reply within one week to discuss your idea, a quote and the next steps.",
     "linkedin": "Find Studio Monjo on LinkedIn",
     "name": "Your name",
     "workEmail": "Work email",
@@ -283,8 +285,8 @@
     "error": "Your enquiry could not be sent. Please try again, or message Studio Monjo on Instagram.",
     "errorLink": "Message on Instagram",
     "successTitle": "Thank you for your enquiry.",
-    "successText": "I’ll be in touch within one week.",
-    "successSign": "Jordan",
+    "successText": "We’ll be in touch within one week.",
+    "successSign": "Studio Monjo",
     "privacy": "Your details are sent to the studio through Formspree to answer your enquiry.",
     "seoTitle": "Custom Company Notebooks, Hand-Bound in Seoul | Studio Monjo"
   },
@@ -361,7 +363,7 @@
     "shipping": "plus shipping",
     "internationalLink": "Message on Instagram",
     "businessTitle": "Make an edition together.",
-    "businessText": "Tell me your quantity, occasion and timing. Use the enquiry form, or connect with the studio on LinkedIn.",
+    "businessText": "Tell us your quantity, occasion and timing. Use the enquiry form, or connect with the studio on LinkedIn.",
     "businessLink": "Start a company enquiry",
     "linkedin": "Studio Monjo on LinkedIn",
     "availability": "Availability, final prices and delivery are confirmed by the shop or studio.",

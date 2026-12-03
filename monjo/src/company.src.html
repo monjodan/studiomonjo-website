@@ -1,0 +1,359 @@
+<title>Studio Monjo Company Editions Prototype</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Gowun+Dodum&family=Nanum+Pen+Script&family=Noto+Serif+KR:wght@400;600&display=swap">
+<style>
+/*SHARED_CSS*/
+/* Company editions (3 December). The Corporate Editions deck of that day, as a page, in its order and its own sentences: the idea,
+   the two editions, the card, what is made yours, when to give it, what people who write say, the five steps, then the price at
+   the buying moment beside the enquiry. The house speaks as "we". No price table: volume prices, options and licences stay in the deck. */
+.two{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(24px,5vw,76px);align-items:start}
+.rev > :first-child{order:2}
+.name{margin:0;font:400 clamp(28px,3vw,44px)/1.14 var(--serif);letter-spacing:-.01em;text-wrap:balance}
+.line{margin:10px 0 20px;font:400 17px/1.5 var(--serif);color:var(--mist)}
+.belief{max-width:22em;font:400 clamp(21px,2.1vw,30px)/1.42 var(--serif);margin:0;text-wrap:balance}
+.jump{display:flex;flex-wrap:wrap;gap:8px 26px;margin:26px 0 0;padding:0;list-style:none;font-size:14px}
+.jump a{color:var(--paper);text-decoration:none;border-bottom:1px solid var(--mist);padding-bottom:3px}
+.jump a:hover{border-color:var(--paper)}
+.go{margin-top:26px}
+.wide img{aspect-ratio:3/2;object-fit:cover}
+/* No blue on blue (Jordan, 3 December). The notebooks photographed on navy paper are cut out of it, linen thread kept
+   (make_company.py), and float on the page, as the paper notebooks do on the editions page. */
+.float img{background:none;object-fit:contain;filter:drop-shadow(0 18px 22px rgba(3,7,15,.5))}
+.opener img{aspect-ratio:4/3}
+.opener figcaption{text-align:center}
+.eds .float img{aspect-ratio:5/4;object-position:left center}   /* in line with the caption and the name under it */
+.shown{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:clamp(12px,2vw,26px);align-items:start}
+.strip img{aspect-ratio:1215/1850;object-fit:cover}                /* as tall as the open notebook beside it */
+#yours .two{grid-template-columns:minmax(0,5fr) minmax(0,6fr)}
+.cardpic img{max-width:min(100%,520px)}
+.intro{max-width:36em;margin-bottom:clamp(26px,4vw,48px)}
+.intro .h{margin-bottom:0}
+.intro .h + .p{margin-top:14px}
+/* the two editions, side by side: a choice between two things of the same kind */
+.eds{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,5vw,76px);align-items:start}
+.eds article{min-width:0}
+.eds .name{margin-top:24px}
+.eds .facts{margin-bottom:24px}
+/* when to give it; what people say; the five steps: three and five short columns under a hairline */
+.moments,.steps{display:grid;gap:clamp(16px,2.6vw,40px);margin:0;padding:0;list-style:none}
+.moments{grid-template-columns:repeat(3,minmax(0,1fr))}
+.steps{grid-template-columns:repeat(5,minmax(0,1fr));counter-reset:step;margin-bottom:clamp(30px,4vw,52px)}
+.moments li,.steps li{padding-top:18px;border-top:1px solid var(--hair);min-width:0}
+.moments strong,.steps strong{display:block;font:400 20px/1.3 var(--serif);margin-bottom:8px}
+.moments span,.steps span{display:block;font-size:14.5px;color:var(--mist)}
+.steps li{counter-increment:step}
+.steps li::before{content:counter(step);display:block;font:400 30px/1 var(--serif);color:var(--faint);margin-bottom:14px;font-variant-numeric:tabular-nums}
+.voices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2.6vw,40px);margin-bottom:18px}
+.voices figure{margin:0;padding-top:20px;border-top:1px solid var(--hair);min-width:0}
+.voices blockquote{margin:0;font:400 clamp(18px,1.55vw,22px)/1.5 var(--serif);text-wrap:pretty}
+.voices .tr{margin:10px 0 0;font-size:14.5px;color:var(--mist)}
+.voices figcaption{margin-top:16px;font-size:13.5px;color:var(--faint)}
+.voices figcaption b{font-weight:400;color:var(--paper);margin-right:10px}
+.terms{max-width:46em}
+/* the buying moment: one line of price, then the enquiry */
+.buy .price{margin:0;font:400 17px/1.55 var(--serif);color:var(--paper)}
+.won{white-space:nowrap}
+.brief{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(28px,5vw,80px);align-items:start}
+.form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 20px}
+.field{display:flex;flex-direction:column;gap:8px;min-width:0}
+.field.all{grid-column:1/-1}
+.field > span{font:400 12px/1.3 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--mist)}
+.field input,.field select,.field textarea{width:100%;min-width:0;margin:0;padding:11px 13px 12px;border:1px solid var(--hair);border-radius:3px;background-color:rgba(243,245,248,.035);color:var(--paper);font:400 16px/1.4 var(--sans);transition:border-color .25s ease}
+.field textarea{resize:vertical;min-height:124px}
+.field select{appearance:none;-webkit-appearance:none;padding-right:38px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5 6 6.5 11 1.5' fill='none' stroke='%23f3f5f8' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center}
+.field input:hover,.field select:hover,.field textarea:hover{border-color:var(--faint)}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--paper)}
+.trap{position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden}
+.send{grid-column:1/-1;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px 24px;margin-top:6px}
+.send p{margin:0;font-size:13px;color:var(--faint);max-width:24em}
+.send .add[disabled]{opacity:.6;cursor:default}
+.status{grid-column:1/-1;margin:0;font-size:14.5px;color:var(--paper)}
+.status a{color:var(--paper);text-underline-offset:3px}
+.done{padding:6px 0 0}
+.done:focus{outline:none}
+.done .said{margin:0 0 8px;font-size:clamp(22px,2.2vw,28px)}
+@media (max-width:980px){
+  .steps{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:820px){
+  .two,.eds,.brief,#yours .two{grid-template-columns:minmax(0,1fr)}
+  .opener img,.eds .float img{aspect-ratio:1/1}
+  .rev > :first-child{order:0}
+  .moments,.voices{grid-template-columns:minmax(0,1fr)}
+  .eds{gap:56px}
+}
+@media (max-width:560px){
+  .steps,.form{grid-template-columns:minmax(0,1fr)}
+}
+</style>
+
+<header class="top solid" id="bar">
+  <div class="wrap bar">
+    <a class="mark" href="index.html">Studio Monjo</a>
+    <nav class="menu" aria-label="Studio Monjo">
+      <a href="robey.html"><span class="full">Robey Notebooks</span><span class="short">Robey</span></a>
+      <a href="editions.html"><span class="full">Unique and Limited editions</span><span class="short">Editions</span></a>
+      <a href="objects.html"><span class="full">Accessories and Unique Objects</span><span class="short">Accessories</span></a>
+      <a href="story.html">Our story</a>
+      <a href="dates.html">Find us</a>
+    </nav>
+    <a class="ig" href="https://www.instagram.com/studio.monjo/" target="_blank" rel="noopener" aria-label="Studio Monjo on Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.2" y="3.2" width="17.6" height="17.6" rx="5"/><circle cx="12" cy="12" r="4.1"/><circle cx="17.2" cy="6.8" r=".6" fill="currentColor"/></svg></a>
+    <a class="bagbtn" href="https://smartstore.naver.com/studiomonjo" target="_blank" rel="noopener">Naver shop</a>
+  </div>
+</header>
+
+<main>
+<section class="page-top">
+  <div class="wrap pagehead">
+    <div>
+      <p class="eye">Company editions</p>
+      <h1>Your story, sewn by hand</h1>
+      <p class="belief">Hand-bound notebooks that carry your company’s name and its story, in the two languages you choose. From 20 copies.</p>
+      <div class="ways go"><a class="add" href="#brief">Start a project</a></div>
+      <ul class="jump"><li><a href="#editions">The two editions</a></li><li><a href="#card">The card</a></li><li><a href="#steps">How it works</a></li><li><a href="#brief">Prices and enquiry</a></li></ul>
+    </div>
+    <figure class="ph float opener"><img src="photo/company-pair.webp" width="690" height="950" alt="Two white notebooks, a small one lying on a larger one, each with the Studio Monjo mark in its lower corner and white stitches along its spine."><figcaption>Studio Monjo’s own edition, in Standard and Pocket.</figcaption></figure>
+  </div>
+</section>
+
+<section class="band" id="idea">
+  <div class="wrap two">
+    <div>
+      <p class="eye">The idea</p>
+      <h2 class="h">Give something people use every day</h2>
+      <p class="p">Too many corporate gifts are forgotten in a week. Tumblers, tote bags, USB sticks: they carry your logo, but rarely tell your story.</p>
+      <p class="p">A hand-sewn notebook lives on a desk for months. Meetings, ideas, lists: your gift becomes part of someone’s working day.</p>
+      <p class="p">And because each copy is sewn by hand, it feels like a gift, not merchandise.</p>
+      <ul class="facts">
+        <li><span>Sewing</span>Sewn, not glued. Opens flat at 180 degrees.</li>
+        <li><span>Paper</span>105 g/m². Loved by fountain pens, kind to every pen.</li>
+        <li><span>Pages</span>Blank, with two loose guides, one lined and one grid.</li>
+        <li><span>Edition</span>A named edition. Every copy carries its name.</li>
+        <li><span>Made</span>Entirely by hand in Seoul, from first fold to final wrap.</li>
+      </ul>
+    </div>
+    <figure class="ph wide"><img src="photo/story-write.jpg" alt="A hand writing with a fountain pen in a blank notebook, a laptop pushed to the side of the desk." loading="lazy"><figcaption>Writing with a fountain pen in a blank notebook.</figcaption></figure>
+  </div>
+</section>
+
+<section class="band" id="editions">
+  <div class="wrap">
+    <div class="intro">
+      <p class="eye">The offer</p>
+      <h2 class="h">Two ways to carry your name</h2>
+    </div>
+    <div class="eds">
+      <article id="brand">
+        <figure class="ph float"><img src="photo/company-brand.webp" width="875" height="1200" alt="A white notebook, the Studio Monjo mark in its lower corner, white stitches along its spine." loading="lazy"><figcaption>Our own edition: a mark on a white cover.</figcaption></figure>
+        <h3 class="name">The Brand Edition</h3>
+        <p class="line">Your logo and your colours on a pure white cover, and your story on the card.</p>
+        <ul class="facts">
+          <li><span>Lead time</span>About four weeks</li>
+          <li><span>Creation</span>No creation fee</li>
+        </ul>
+        <div class="ways"><a class="add quiet" href="#brief" data-edition="Brand Edition">Discuss this edition</a></div>
+      </article>
+      <article id="illustration">
+        <figure class="ph float"><img src="photo/company-illustration.webp" width="1115" height="841" alt="Three white notebooks fanned out, each with a small painted scene on its cover: a flowering branch, a little robot, a tall curved bookcase." loading="lazy"><figcaption>Robey studio editions, shown as examples of the illustration style.</figcaption></figure>
+        <h3 class="name">The Illustration Edition</h3>
+        <p class="line">An original illustration of your story on the cover, with or without Robey, and a story about you on the card, in two languages.</p>
+        <p class="p">We paint what matters to you: your product, your building, the object your story began with. Robey, our curious little robot, can be in the picture if you wish.</p>
+        <p class="p">Created once, for you alone. Your edition is the only one that will ever carry it.</p>
+        <ul class="facts">
+          <li><span>Lead time</span>Six to eight weeks</li>
+          <li><span>Creation</span>Three sketches, one painting, the story in two languages</li>
+        </ul>
+        <div class="ways"><a class="add quiet" href="#brief" data-edition="Illustration Edition">Discuss this edition</a></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="card">
+  <div class="wrap two rev">
+    <figure class="ph cardpic"><img src="photo/card-pair.jpg" alt="A tall white card in front of a second one. On the first: the Seokchon Lake painting, Seoul 2026, the name Jamsil in Korean and in Latin letters, a red seal, and a date written by hand after the words sewn on. Behind it, the edge of the same card turned over: lines of a letter in Korean." loading="lazy"><figcaption>The card of our Jamsil notebook, front and back.</figcaption></figure>
+    <div>
+      <p class="eye">The card</p>
+      <h2 class="h">A card comes with every notebook</h2>
+      <p class="p">On the same canvas-textured paper as the cover.</p>
+      <ul class="facts">
+        <li><span>Front</span>Your logo or the illustration, the name of your edition and the sewing date, written by hand.</li>
+        <li><span>Back</span>Your story and a word of welcome, in the main language of your recipients.</li>
+        <li><span>Translations</span>On a sheet placed behind the card and tied with it to the envelope.</li>
+      </ul>
+      <p class="small">The card is included in the price of the notebook, for both editions. Options: the recipient’s name, the artist’s red stamp.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="yours">
+  <div class="wrap two">
+    <div>
+      <p class="eye">Make it yours</p>
+      <h2 class="h">Yours, down to the thread</h2>
+      <ul class="facts">
+        <li><span>The cover</span>Your logo, printed as close as possible to your brand colours.</li>
+        <li><span>The thread</span>The binding thread, in a colour matched to your brand.</li>
+        <li><span>The first page</span>Your words to open it: a welcome, a wish, a thank-you.</li>
+        <li><span>The back cover</span>A line from your brand, beside the edition’s name.</li>
+      </ul>
+      <p class="small">Every detail is set on your proof copy before the edition is sewn. All of it is included in the price.</p>
+    </div>
+    <div class="shown">
+      <figure class="ph float"><img src="photo/company-message.webp" width="1215" height="925" alt="An open notebook: two lines of small print at the top of its first page, the rest left blank." loading="lazy"><figcaption>A studio sample: the opening message, printed on the first page.</figcaption></figure>
+      <figure class="ph strip"><img src="photo/inside-thread.jpg" alt="The fold of an open notebook, very close: a thread lying in it, the paper's fine tooth visible on both pages." loading="lazy"><figcaption>The thread in the fold.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="when">
+  <div class="wrap">
+    <div class="intro">
+      <p class="eye">When to give it</p>
+      <h2 class="h">Made for the moments that matter</h2>
+    </div>
+    <ul class="moments">
+      <li><strong>Welcome kits</strong><span>Day one, on the new desk: a hand-bound notebook, with the person’s name on the card as an option.</span></li>
+      <li><strong>Launches and openings</strong><span>A new product, a new office, an anniversary: an edition that tells the story of what you built.</span></li>
+      <li><strong>Holidays and events</strong><span>Seollal, Chuseok, conferences, VIP visits: a gift made for the occasion, not picked from a catalogue.</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="band" id="voices">
+  <div class="wrap">
+    <div class="intro">
+      <p class="eye">People who write</p>
+      <h2 class="h">Our notebooks have already travelled</h2>
+      <p class="p">From Seoul to Taiwan, France, New York, Chicago and Australia. People write in them, draw in them and try their inks.</p>
+    </div>
+    <div class="voices">
+      <figure>
+        <blockquote lang="en">“There’s no feathering or bleed through. Overall, the paper quality is outstanding.”</blockquote>
+        <p class="tr" data-only="ko" lang="ko">“번짐도 뒷비침도 없습니다. 전체적으로 종이 품질이 뛰어납니다.”</p>
+        <figcaption><b>Andy</b><span>@planningandy</span></figcaption>
+      </figure>
+      <figure>
+        <blockquote lang="ko">“제가 써 본 조합에서는 번짐이 없었고, 잉크의 농담과 테도 잘 보이더라고요.”</blockquote>
+        <p class="tr" data-only="en">“Nothing feathered, and the ink’s shading and sheen show well.”</p>
+        <figcaption><b>Kay</b><span>@kay.writing, handwriting coach</span></figcaption>
+      </figure>
+      <figure>
+        <blockquote lang="en">“There’s a person’s time and care in what I’m holding, and honestly, I’m very impressed.”</blockquote>
+        <p class="tr" data-only="ko" lang="ko">“제 손에 든 이 노트에는 한 사람의 시간과 정성이 담겨 있습니다. 솔직히 무척 감탄했습니다.”</p>
+        <figcaption><b>Matt</b><span>@desktop_nerd</span></figcaption>
+      </figure>
+    </div>
+    <p class="small">Reviews: public Instagram posts, October and November 2026. Andy’s, Kay’s and Matt’s notebooks were gifts from Studio Monjo; the opinions are their own.</p>
+  </div>
+</section>
+
+<section class="band" id="steps">
+  <div class="wrap">
+    <div class="intro">
+      <p class="eye">How it works</p>
+      <h2 class="h">From brief to gift, five steps</h2>
+    </div>
+    <ol class="steps">
+      <li><strong>The brief</strong><span>One meeting to define the project: your story, your logo, the occasion.</span></li>
+      <li><strong>The concepts</strong><span>Three illustration concepts, as sketches. You choose one, and we paint it.</span></li>
+      <li><strong>The layout</strong><span>Two rounds of review of the layout, illustration and story included. You approve every word before production.</span></li>
+      <li><strong>The binding</strong><span>Each copy is cut, folded, sewn and pressed by hand in Seoul.</span></li>
+      <li><strong>The handover</strong><span>Wrapped one by one, delivered together, ready to give.</span></li>
+    </ol>
+    <ul class="facts terms">
+      <li><span>Lead times</span>About four weeks for the Brand Edition, six to eight weeks for the Illustration Edition. For more than 300 copies, we set the schedule together at the brief.</li>
+      <li><span>Documents</span>Quote, invoice and electronic tax invoice (세금계산서) for every order.</li>
+      <li><span>Delivery</span>Delivery in Korea included. International shipping on quote.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="band" id="brief">
+  <div class="wrap brief">
+    <div>
+      <p class="eye">Prices and enquiry</p>
+      <h2 class="h">Let’s make yours</h2>
+      <p class="p">Send us a few details and a quantity. We reply within one week, with a quote and the next steps.</p>
+      <p class="p">We can also come and show you a few notebooks: the paper and the stitching make sense in the hand.</p>
+      <div class="buy">
+        <p class="label">Prices</p>
+        <p class="price">From 20 copies. Standard ₩32,000 or Pocket ₩21,000 per notebook, VAT excluded. Creation of the illustration: ₩600,000, once.</p>
+        <p class="note">The card, the envelope and delivery in Korea are included. For 100 copies or more, and for licences, ask us for our full presentation.</p>
+      </div>
+      <p class="small"><a href="https://www.linkedin.com/company/studiomonjo/" target="_blank" rel="noopener">Studio Monjo on LinkedIn</a></p>
+    </div>
+    <div>
+      <form class="form" action="https://formspree.io/f/meevrwqb" method="POST" data-brief>
+        <input type="hidden" name="_subject" value="New Studio Monjo company edition enquiry">
+        <input type="hidden" name="source" value="company-editions-en">
+        <label class="field"><span>Your name</span><input type="text" name="name" autocomplete="name" required></label>
+        <label class="field"><span>Work email</span><input type="email" name="email" autocomplete="email" required></label>
+        <label class="field"><span>Company</span><input type="text" name="company" autocomplete="organization" required></label>
+        <label class="field"><span>Delivery country</span><input type="text" name="delivery_country" autocomplete="country-name" required></label>
+        <label class="field"><span>Approximate quantity, from 20</span><input type="number" name="quantity" min="20" inputmode="numeric" required></label>
+        <label class="field"><span>Edition</span><select name="edition" required><option value="" disabled selected>Choose an edition</option><option value="Brand Edition">The Brand Edition</option><option value="Illustration Edition">The Illustration Edition</option><option value="Not sure yet">Not sure yet</option></select></label>
+        <label class="field all"><span>The occasion, and what you have in mind</span><textarea name="occasion_and_story" rows="4" required></textarea></label>
+        <label class="field all"><span>Desired date or month (optional)</span><input type="text" name="desired_date"></label>
+        <input class="trap" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <div class="send">
+          <p>Your details are sent to the studio through Formspree to answer your enquiry.</p>
+          <button class="add" type="submit"><span data-idle>Send your enquiry</span><span data-busy hidden>Sending…</span></button>
+        </div>
+        <p class="status" data-status role="status" hidden>Your enquiry could not be sent. Please try again, or <a href="https://ig.me/m/studio.monjo" target="_blank" rel="noopener">message Studio Monjo on Instagram</a>.</p>
+      </form>
+      <div class="done" data-done tabindex="-1" hidden>
+        <p class="said">Thank you for your enquiry.</p>
+        <p class="p">We’ll be in touch within one week.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="foot">
+  <div class="wrap">
+    <ul class="links"><li><a href="story.html">Our story</a></li><li><a href="dates.html">Find us</a></li><li><a href="https://smartstore.naver.com/studiomonjo" target="_blank" rel="noopener">Naver shop</a></li><li><a href="https://www.instagram.com/studio.monjo/" target="_blank" rel="noopener">Instagram</a></li><li>For companies</li><li>Français · 한국어</li></ul>
+    <details>
+      <summary>About this prototype</summary>
+      <ul>
+        <li>Jordan, 3 December: update the company section from the newest decks, the facts on the current page and a page in the new design at the same time. He agreed to: “we” as in the deck; no euros; one price line and no table; IT-Concept off the site until Étienne Linck says yes; Michael’s photographs off the site; no Seollal dates.</li>
+        <li>The words are those of the Corporate Editions deck of 3 December (English), slide by slide: idea, making, illustration, offer, card, personalisation, occasions, users, steps, close. Left in the deck: the price table, the options’ prices, the licences, the references, the client page.</li>
+        <li>My joins, to check: “Studio Monjo’s own edition, in Standard and Pocket”, the picture captions, the labels of the short lists (Sewing, Paper, Pages, Edition, Made, Lead time, Creation, Front, Back, Translations), “Send us a few details and a quantity. We reply within one week, with a quote and the next steps.”, “For 100 copies or more, and for licences, ask us for our full presentation.”</li>
+        <li>“Blank, with two loose guides, one lined and one grid” is the site’s own sentence; the deck says “a lined and squared guide sheet”.</li>
+        <li>The card’s picture is the one on the Robey page (photo/card-pair.jpg); there its caption still says it is a mock-up. Here the caption follows the deck.</li>
+        <li>The deck says “the artist’s red stamp”; the rest of the site says “the maker’s red seal”. This page follows the deck, since it is read beside it.</li>
+        <li>The form is the current page’s (Formspree, same address and field names), restyled.</li>
+        <li>Photographs: the deck’s own (Studio Monjo edition, Robey editions fanned, the printed first page), and two already on the site.</li>
+      </ul>
+    </details>
+  </div>
+</footer>
+</main>
+
+<script>
+/*SHOP_JS*/
+monjoShop();
+// The enquiry: sent in the page, so the visitor stays here. Without scripts the form still posts to Formspree.
+(function(){
+  "use strict";
+  var form = document.querySelector("[data-brief]");
+  if (!form) return;
+  var btn = form.querySelector("button[type=submit]"), idle = btn.querySelector("[data-idle]"), busy = btn.querySelector("[data-busy]");
+  var status = form.querySelector("[data-status]"), done = document.querySelector("[data-done]");
+  [].forEach.call(document.querySelectorAll("[data-edition]"), function(a){
+    a.addEventListener("click", function(){ form.elements.edition.value = a.getAttribute("data-edition"); });
+  });
+  form.addEventListener("submit", function(ev){
+    ev.preventDefault();
+    if (btn.disabled || !form.reportValidity()) return;
+    var body = new FormData(form);
+    var ctl = "AbortController" in window ? new AbortController() : null;
+    var timer = setTimeout(function(){ if (ctl) ctl.abort(); }, 20000);
+    btn.disabled = true; idle.hidden = true; busy.hidden = false; status.hidden = true; form.setAttribute("aria-busy", "true");
+    fetch(form.action, {method: "POST", body: body, headers: {Accept: "application/json"}, signal: ctl ? ctl.signal : undefined})
+      .then(function(r){ if (!r.ok) throw new Error("not accepted"); form.hidden = true; done.hidden = false; done.focus(); })
+      .catch(function(){ status.hidden = false; })
+      .then(function(){ clearTimeout(timer); btn.disabled = false; idle.hidden = false; busy.hidden = true; form.setAttribute("aria-busy", "false"); });
+  });
+})();
+</script>
