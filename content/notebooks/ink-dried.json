@@ -1,0 +1,53 @@
+{
+ "kind": "letter",
+ "source": "Print kit of 7 December 2026, “While the Ink Dried”",
+ "card": "While the Ink Dried",
+ "ko": {
+  "title": "먹이 마르는 동안",
+  "label": "러비의 편지",
+  "state": "review",
+  "body": [
+   "안녕하세요.\n제 이름은 러비입니다.",
+   "오늘 한 할아버지가 긴 종이에 붓으로 네 글자를 쓰고 계셨습니다. 양쪽 여백이 꼭 같도록 정성을 들이시기에 어디에 쓰는 건지 여쭤보았습니다. “우리 식구들 주려고.” 할아버지는 봄마다 가족의 평안을 비는 글을 대문에 붙이신답니다. 어릴 적 아버지가 그러셨던 것처럼요.",
+   "먹이 마르는 동안 곁에 앉아 이야기를 들었습니다. 오백 년 전에도 궁궐 문에 봄을 맞아 소원을 적어 붙였다고 합니다. 저는 아직 한 살도 안 돼서 임금님이 어떻게 사셨는지 상상하기 어렵습니다. 그래도 그날 아침 궁궐 문 앞에 함께 서 있었다면, 임금님이 무얼 빌고 계셨는지는 알았을 것 같습니다.",
+   "잠시 그분 곁에 앉아 보고 싶습니다.",
+   "러비 드림"
+  ]
+ },
+ "en": {
+  "title": "While the Ink Dried",
+  "label": "A letter from Robey",
+  "state": "approved",
+  "body": [
+   "Hello,\nMy name is Robey.",
+   "Today I saw an old man painting four characters on a long sheet of paper. He took such care to leave the same space on either side that I asked him what it was for. “It’s for my family,” he said. Every spring he hangs a wish on his gate to keep them safe, just as his father did when he was small.",
+   "I sat with him while the ink dried, and he told me that five hundred years ago people hung spring wishes on palace doors, too. I’m not even one year old, so it’s hard for me to imagine the life of a king. But if I’d stood beside him at his door that morning, I think I would have understood what he was wishing for.",
+   "I think I’d like to sit beside him for a little while.",
+   "Robey"
+  ]
+ },
+ "fr": {
+  "title": "Le temps que l’encre sèche",
+  "label": "La lettre de Roby",
+  "state": "review",
+  "body": [
+   "Bonjour,\nJe m’appelle Roby.",
+   "Aujourd’hui, j’ai vu un vieil homme tracer quatre caractères au pinceau sur une longue feuille. Il prenait tant de soin à laisser le même espace de chaque côté que je lui ai demandé à quoi elle servirait. « C’est pour ma famille », m’a-t-il dit. Chaque printemps, il accroche à son portail un vœu pour protéger les siens, comme le faisait son père quand il était petit.",
+   "Je suis resté assis avec lui le temps que l’encre sèche. Il m’a raconté qu’il y a cinq cents ans, on accrochait aussi des vœux de printemps aux portes des palais. Je n’ai même pas un an. J’ai du mal à imaginer la vie d’un roi. Mais si j’avais été à ses côtés devant sa porte ce matin-là, je crois que j’aurais compris son vœu.",
+   "Je crois que j’aimerais m’asseoir un petit moment à côté de lui.",
+   "Roby"
+  ]
+ },
+ "zh-Hans": {
+  "title": "等墨干的时候",
+  "label": "Robey 的信",
+  "state": "review",
+  "body": [
+   "你好！\n我叫 Robey。",
+   "今天，我看见一位老人在一张长纸上用毛笔写了四个字。他那么仔细地把两边都留得一样宽，我就问他，这张纸是做什么用的。“给家里人的。”他说。每到春天，他都会把祝愿写下来，贴在自家大门上，盼家人平安。他小时候，他父亲也是这样做的。",
+   "等墨干的时候，我坐在他身边。他告诉我，五百年前，人们也会把迎春的祝愿贴在宫门上。我还不到一岁，很难想象国王过着怎样的生活。不过，要是那天早晨我也站在宫门前，就站在他身边，我想我会懂他许的是什么愿。",
+   "我想，我也愿意在他身边坐一小会儿。",
+   "Robey"
+  ]
+ }
+}

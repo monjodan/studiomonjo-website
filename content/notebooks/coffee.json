@@ -1,0 +1,136 @@
+{
+ "kind": "paper",
+ "source": "Paper card texts of 8 December 2026, 3-coffee.txt",
+ "card": "3 Coffee paper (Americano)",
+ "front": {
+  "place": "中國 上海 · SHANGHAI, CHINA",
+  "name": "醇·萃",
+  "latin": "Coffee Paper",
+  "maker": "長誼 · CYP Fine Papers"
+ },
+ "ko": {
+  "title": "커피 종이",
+  "label": "표지의 종이",
+  "state": "review",
+  "body": [
+   "이 표지는 커피 종이, 순췌(醇·萃)입니다. 커피의 진한 맛과 추출을 뜻하는 두 글자입니다. 상하이의 종이 회사 CYP에서 만들었습니다. 만든 곳에 따르면 펄프의 절반은 쓰고 버린 우유팩과 종이컵에서 얻었고, 커피콩을 볶을 때 벗겨지는 얇은 껍질인 실버스킨을 넣었다고 합니다.",
+   "2026년 11월 타이베이에서 이 종이를 만났습니다. 이 갈색의 이름은 아메리카노(冰搖美式)입니다. 앞면에 붙인 조각을 가까이 들여다보세요. 작은 점들이 그 껍질입니다.",
+   "그래서 표지에는 아무것도 인쇄하지 않았습니다. 노트를 집으면 종이가 가장 먼저 느껴집니다.",
+   "노트는 서울에서 한 권씩 손으로 접고 실로 꿰맸습니다. 속지는 저희 노트에 늘 넣는 종이로, 만년필 잉크를 잘 받는 무지입니다."
+  ],
+  "facts": [
+   [
+    "표지",
+    "커피 종이 醇·萃 / 아메리카노 冰搖美式 · 200 g/m²"
+   ],
+   [
+    "만든 곳",
+    "CYP · 중국 상하이"
+   ],
+   [
+    "속지",
+    "백색 무지 필기용지 · 105 g/m²"
+   ]
+  ]
+ },
+ "en": {
+  "title": "Coffee Paper",
+  "label": "The cover paper",
+  "state": "review",
+  "body": [
+   "This cover is Coffee Paper, 醇·萃 (chún cuì): “rich” and “extract”. It is made in Shanghai by CYP, a maker of fine papers. By the maker’s account, half of the fibre comes from used milk cartons and paper cups, and the sheet contains silverskin, the thin skin a coffee bean sheds when it is roasted.",
+   "We found it in Taipei in November 2026. This brown is called 冰搖美式, Americano. Look closely at the piece on the front: the small flecks are the silverskin.",
+   "So we print nothing on it. The paper is the first thing you feel.",
+   "Each notebook is folded and sewn by hand in Seoul. Inside are the pages of all our notebooks: a blank paper that takes ink well."
+  ],
+  "facts": [
+   [
+    "Cover",
+    "Coffee Paper 醇·萃 / Americano 冰搖美式 · 200 g/m²"
+   ],
+   [
+    "Made by",
+    "CYP · Shanghai, China"
+   ],
+   [
+    "Pages",
+    "Blank white writing paper · 105 g/m²"
+   ]
+  ]
+ },
+ "fr": {
+  "title": "Papier de café",
+  "label": "Le papier de la couverture",
+  "state": "review",
+  "body": [
+   "Cette couverture est en papier de café, 醇·萃 (chún cuì) : « corsé » et « extrait ». Il est fabriqué à Shanghai par CYP, une maison de papiers fins. Selon son fabricant, la moitié des fibres vient de briques de lait et de gobelets usagés, et la feuille contient la pellicule argentée que le grain de café perd à la torréfaction.",
+   "Nous l’avons trouvé à Taipei, en novembre 2026. Ce brun s’appelle 冰搖美式, Americano. Regardez de près le morceau au recto : les petits points sont cette pellicule.",
+   "Nous n’imprimons donc rien dessus. C’est le papier que l’on sent en premier.",
+   "Chaque cahier est plié et cousu à la main, à Séoul. À l’intérieur, ce sont les pages de tous nos cahiers : un papier qui aime l’encre."
+  ],
+  "facts": [
+   [
+    "Couverture",
+    "papier de café 醇·萃 / Americano 冰搖美式 · 200 g/m²"
+   ],
+   [
+    "Fabricant",
+    "CYP · Shanghai, Chine"
+   ],
+   [
+    "Pages",
+    "Papier à écrire blanc uni · 105 g/m²"
+   ]
+  ]
+ },
+ "zh-Hans": {
+  "title": "醇·萃",
+  "label": "封面的纸",
+  "state": "review",
+  "body": [
+   "封面是一张咖啡纸，名叫“醇·萃”：浓醇的醇，萃取的萃。它由上海的艺术纸公司 CYP（长谊）制造。据厂方介绍，纸浆有一半来自回收的牛奶盒和纸杯，纸里还加入了咖啡豆烘焙时脱落的银皮。",
+   "2026年11月，我们在台北遇到了这张纸。这个颜色叫“冰摇美式”。凑近看正面那片纸：上面的小点就是咖啡银皮。",
+   "所以，封面上我们什么也没有印。拿起笔记本，最先感受到的就是这张纸。",
+   "每一本都在首尔手工折页、穿线缝成。内页是我们所有笔记本都用的纸：空白无格，很适合钢笔书写。"
+  ],
+  "facts": [
+   [
+    "封面",
+    "醇·萃 咖啡纸 / 冰摇美式 Americano · 200 g/m²"
+   ],
+   [
+    "纸厂",
+    "CYP 长谊 · 中国上海"
+   ],
+   [
+    "内页",
+    "白色无格书写纸 · 105 g/m²"
+   ]
+  ]
+ },
+ "zh-Hant": {
+  "title": "醇·萃",
+  "label": "封面的紙",
+  "state": "review",
+  "body": [
+   "封面是一張咖啡紙，名叫「醇·萃」：濃醇的醇，萃取的萃。它由上海的美術紙公司 CYP（長誼）製造。據廠方介紹，紙漿有一半來自回收的牛奶盒和紙杯，紙裡還加入了咖啡豆烘焙時脫落的銀皮。",
+   "2026年11月，我們在台北遇到了這張紙。這個顏色叫「冰搖美式」。湊近看正面那片紙：上面的小點就是咖啡銀皮。",
+   "所以，封面上我們什麼也沒有印。拿起筆記本，最先感受到的就是這張紙。",
+   "每一本都在首爾手工摺頁、穿線縫成。內頁是我們所有筆記本都用的紙：空白無格，很適合鋼筆書寫。"
+  ],
+  "facts": [
+   [
+    "封面",
+    "醇·萃 咖啡紙 / 冰搖美式 Americano · 200 g/m²"
+   ],
+   [
+    "紙廠",
+    "CYP 長誼 · 中國上海"
+   ],
+   [
+    "內頁",
+    "白色無格書寫紙 · 105 g/m²"
+   ]
+  ]
+ }
+}

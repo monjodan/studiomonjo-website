@@ -1,0 +1,69 @@
+{
+ "kind": "letter",
+ "source": "Print kit of 7 December 2026, “The Orange Balloon”",
+ "card": "002 — The Orange Balloon",
+ "ko": {
+  "title": "주황색 풍선",
+  "label": "러비의 편지",
+  "state": "printed",
+  "body": [
+   "안녕하세요.\n제 이름은 러비입니다.",
+   "저는 떠다니는 것들을 좋아합니다.",
+   "바람에 실려 가는 씨앗과 하늘을 지나가는 구름, 그리고 예고 없이 찾아오는 생각들 말입니다.",
+   "가끔은 아주 평범한 것을 보며 다른 모습을 상상하기도 합니다.",
+   "풍선은 하나의 행성이 되고,\n등불은 별이 되며,\n바닥에 드리운 그림자는 이야기의 시작이 됩니다.",
+   "하지만 저는 아직 그 이야기들을 글로 쓸 수 없습니다.",
+   "그래서 조금 더 오래 마음속에 머물게 합니다.",
+   "이제 이 노트는 당신의 것입니다.",
+   "스쳐 지나가는 생각들이 날아가기 전에 머물 수 있는 자리가 되기를 바랍니다."
+  ]
+ },
+ "en": {
+  "title": "The Orange Balloon",
+  "label": "A letter from Robey",
+  "state": "review",
+  "body": [
+   "Hello,\nMy name is Robey.",
+   "I like things that float.",
+   "Seeds carried by the wind, clouds crossing the sky, and ideas that come out of nowhere.",
+   "Sometimes I look at something quite ordinary and imagine something else.",
+   "A balloon becomes a planet.\nA lamp becomes a star.\nA shadow on the ground becomes the beginning of a story.",
+   "I can’t write those stories yet.",
+   "So I let them wander around in my head a little longer.",
+   "Today, this notebook is yours.",
+   "I hope it gives you somewhere to set down the ideas that drift by, before they float away."
+  ]
+ },
+ "fr": {
+  "title": "Le ballon orange",
+  "label": "La lettre de Roby",
+  "state": "printed",
+  "body": [
+   "Bonjour,\nJe m’appelle Roby.",
+   "J’aime les choses qui flottent.",
+   "Les graines emportées par le vent, les nuages qui traversent le ciel et les idées qui apparaissent sans prévenir.",
+   "Parfois, je regarde quelque chose de très ordinaire et j’imagine autre chose.",
+   "Un ballon devient une planète.\nUne lampe devient une étoile.\nUne ombre sur le sol devient le début d’une histoire.",
+   "Je ne sais pas encore écrire ces histoires.",
+   "Alors je les laisse voyager dans ma tête un peu plus longtemps.",
+   "Aujourd’hui, ce cahier est le vôtre.",
+   "J’espère qu’il vous donnera un endroit où déposer les idées qui passent, avant qu’elles ne s’envolent."
+  ]
+ },
+ "zh-Hans": {
+  "title": "橙色的气球",
+  "label": "Robey 的信",
+  "state": "review",
+  "body": [
+   "你好！\n我叫 Robey。",
+   "我喜欢会飘的东西。",
+   "风里飘着的种子，掠过天空的云，还有那些忽然冒出来的念头。",
+   "有时候，我看着一样再普通不过的东西，却想到了别的。",
+   "气球变成了一颗行星。\n一盏灯变成了一颗星星。\n地上的影子变成了一个故事的开头。",
+   "我还不会把这些故事写下来。",
+   "所以我就让它们在脑海里多游荡一会儿。",
+   "今天，这本笔记本归你了。",
+   "希望那些飘过的念头，能在这里找到落脚的地方，赶在它们飞走以前。"
+  ]
+ }
+}

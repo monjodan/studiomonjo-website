@@ -1,0 +1,201 @@
+#!/usr/bin/env python3
+"""Bring the words printed on the cards into the website, one file per notebook.
+
+Each notebook leaves with a card: Robey's letter, or the story of the cover's paper. The same words
+are shown on the notebook's own page (studiomonjo.com/n/<code>/), in every language they exist in.
+This script reads them where the cards are made, on the shared drive, and writes
+content/notebooks/<code>.json. Run it again when a card's words change:
+
+    python3 scripts/import-notebook-texts.py            # writes the files and says what it found
+    python3 scripts/import-notebook-texts.py --pictures # also cuts the paintings and the paper pieces (needs Pillow and pdftoppm)
+
+Nothing here is published by itself: scripts/build-notebooks.py makes the pages.
+
+Where the words come from (9 December 2026):
+  Robey, eight letters   Print Layouts/Robey/Winter editions — production print kit — 2026-12-07/Start here.html
+  Robey, Jamsil          Print Layouts/Robey/Story Card/Jamsil — … /source/*.py (the card he called "perfect" on 2 December)
+  Paper notebooks        Print Layouts/Studio Monjo/Paper Card/Paper cards — multilingual reprints — 2026-12-08/source/texts
+
+Three papers have no card yet (10 December 2026): baegunji-200, linen-red and leather. Their words were written
+for the page and are kept by hand in content/notebooks; this script leaves them alone.
+"""
+from html import unescape
+from pathlib import Path
+import argparse
+import ast
+import json
+import re
+import subprocess
+import sys
+import tempfile
+
+ROOT = Path(__file__).resolve().parents[1]
+OUT = ROOT / 'content' / 'notebooks'
+PICTURES = ROOT / 'media' / 'web' / 'monjo' / 'n'
+DRIVE = Path.home() / 'Library/CloudStorage/GoogleDrive-jordan@studiomonjo.com/Shared drives/Studio Monjo — Operations/03 Products/Notebooks/Print Layouts'
+KIT = DRIVE / 'Robey' / 'Winter editions — production print kit — 2026-12-07'
+JAMSIL = DRIVE / 'Robey' / 'Story Card'
+PAPERS = DRIVE / 'Studio Monjo' / 'Paper Card' / 'Paper cards — multilingual reprints — 2026-12-08' / 'source'
+
+# the name in the print kit -> the notebook's code, and how far each language has got.
+#   printed   on cards that have been printed
+#   approved  approved by Jordan
+#   review    written, waiting for his eye or a native reader's
+WINTER = dict(ko='review', en='approved', fr='review', **{'zh-Hans': 'review'})      # English approved 27 Nov and 5 Dec; the rest are new
+EARLIER = dict(ko='printed', en='review', fr='printed', **{'zh-Hans': 'review'})     # Korean and French from the earlier print layouts
+LETTERS = {
+    'Christmas at Gwanghwamun': ('gwanghwamun', WINTER, 'Christmas at Gwanghwamun'),
+    'The Last Rice Cake': ('rice-cake', WINTER, 'The Last Rice Cake'),
+    'While the Ink Dried': ('ink-dried', WINTER, 'While the Ink Dried'),
+    'Petals at the Window': ('petals', EARLIER, '001 — Petals at the Window'),
+    'The Orange Balloon': ('balloon', EARLIER, '002 — The Orange Balloon'),
+    'COEX Starfield Library': ('coex', EARLIER, '003 — COEX Starfield Library'),
+    'Under the Tree': ('tree', EARLIER, '004 — Under the Tree'),
+    'Namsan Seoul Tower': ('namsan', EARLIER, '006 — Namsan Seoul Tower'),
+}
+LABEL = {'ko': '러비의 편지', 'en': 'A letter from Robey', 'fr': 'La lettre de Roby', 'zh-Hans': 'Robey 的信'}
+# a card's own name for its paper -> the notebook's code, where the two differ. There are two Baegunji papers:
+# the card of 26 November is the 170 g/m² one, in every colour.
+PAPER_CODES = {'baegunji': 'baegunji-170'}
+# cards that exist and have no page: Jordan, 10 December 2026, "Eungyong Hanji is not necessary now".
+NO_PAGE = {'eungyong'}
+PAPER_LANGS = {'ko': 'ko', 'en': 'en', 'fr': 'fr', 'zh': 'zh-Hans', 'zh-hant': 'zh-Hant'}
+# 26 November 2026: on the website the hanji is not called by its trade name. The card still prints it.
+ON_THE_WEB = {
+    ('hanji', 'ko', 'fact1'): '표지 | 한지 · 240 g/m²',
+    ('hanji', 'en', 'fact1'): 'Cover | Hanji · 240 g/m²',
+    ('hanji', 'fr', 'fact1'): 'Couverture | Hanji · 240 g/m²',
+    ('hanji', 'zh', 'fact1'): '封面 | 韩纸 · 240 g/m²',
+    ('hanji', 'zh-hant', 'fact1'): '封面 | 韓紙 · 240 g/m²',
+}
+
+
+def paragraph(markup, keep_breaks=True):
+    """One paragraph of a card as plain text; a line break stays a line break."""
+    text = re.sub(r'<br\s*/?>', '\n' if keep_breaks else '', markup)
+    text = unescape(re.sub(r'<[^>]+>', '', text))
+    return '\n'.join(line.strip() for line in text.split('\n')).strip()
+
+
+def kit_letters():
+    doc = (KIT / 'Start here.html').read_text(encoding='utf-8')
+    found = {}
+    for name, block in re.findall(r'<details><summary>(.*?)</summary>(.*?)</details>', doc, flags=re.S):
+        name = unescape(name)
+        if name not in LETTERS:
+            sys.exit(f'The print kit has a letter this script does not know: {name}')
+        code, states, folder = LETTERS[name]
+        letter = {'kind': 'letter', 'source': f'Print kit of 7 December 2026, “{name}”', 'card': folder}
+        for lang, section in re.findall(r'<section lang="([^"]+)">(.*?)</section>', block, flags=re.S):
+            lang = 'zh-Hans' if lang == 'zh' else lang
+            title = unescape(re.search(r'<h4>.*?·\s*(.*?)</h4>', section).group(1)).strip()
+            letter[lang] = {'title': title, 'label': LABEL[lang], 'state': states[lang],
+                            'body': [paragraph(p) for p in re.findall(r'<p>(.*?)</p>', section, flags=re.S)]}
+        found[code] = letter
+    return found
+
+
+def literal(path, name):
+    """A list or tuple written in one of the card's Python files, read without running the file."""
+    tree = ast.parse(path.read_text(encoding='utf-8'))
+    for node in tree.body:
+        if isinstance(node, ast.Assign) and getattr(node.targets[0], 'id', '') == name:
+            return ast.literal_eval(node.value)
+    sys.exit(f'{name} is not in {path}')
+
+
+def jamsil():
+    first = JAMSIL / 'Jamsil — story card — 2026-11-16' / 'source' / 'build.py'
+    test = JAMSIL / 'Jamsil — print test — 2026-12-01' / 'source' / 'translation_sheets.py'
+    kit = JAMSIL / 'Jamsil — production print kit — 2026-12-02' / 'source' / 'language_cards.py'
+    ko, fr = literal(first, 'KO')[3], literal(first, 'FR')[3]
+    en, zh = literal(test, 'ENGLISH'), literal(kit, 'MANDARIN')
+    letter = {'kind': 'letter', 'source': 'Jamsil card, production print kit of 2 December 2026', 'card': '005 — Jamsil'}
+    for lang, title, paras in (('ko', '잠실', ko), ('en', 'Jamsil', en), ('fr', 'Jamsil', fr), ('zh-Hans', '蚕室', zh)):
+        # the Chinese card breaks its lines by hand to fit 70 mm; only the greeting's break is part of the letter
+        body = [paragraph(p, keep_breaks=(lang != 'zh-Hans' or i == 0)) for i, p in enumerate(paras)]
+        letter[lang] = {'title': title, 'label': LABEL[lang], 'state': 'printed', 'body': body}
+    return {'jamsil': letter}
+
+
+def papers():
+    found = {}
+    for path in sorted((PAPERS / 'texts').glob('*.txt')):
+        part, parts = None, {}
+        for line in path.read_text(encoding='utf-8').splitlines():
+            line = line.strip()
+            if not line or line.startswith('#'):
+                continue
+            if line.startswith('[') and line.endswith(']'):
+                part = parts.setdefault(line[1:-1], {})
+            elif '=' in line and part is not None:
+                key, value = line.split('=', 1)
+                part[key.strip()] = value.strip()
+        paper_id = parts['paper']['id']
+        if paper_id in NO_PAGE:
+            continue
+        code = PAPER_CODES.get(paper_id, paper_id)
+        front = parts['front']
+        paper = {'kind': 'paper', 'source': f'Paper card texts of 8 December 2026, {path.name}', 'card': parts['paper']['folder'],
+                 'front': {'place': front['place'], 'name': front['name'], 'latin': front['latin'], 'maker': front['maker']}}
+        for section, lang in PAPER_LANGS.items():
+            if section not in parts:
+                continue
+            words = {k: ON_THE_WEB.get((paper_id, section, k), v) for k, v in parts[section].items()}
+            facts = [[side.strip() for side in words[k].split('|', 1)] for k in sorted(words) if k.startswith('fact')]
+            paper[lang] = {'title': words['lead'], 'label': words['label'], 'state': 'review',
+                           'body': [words[k] for k in sorted(words) if re.fullmatch(r'p\d', k)], 'facts': facts}
+        found[code] = paper
+    return found
+
+
+def trimmed(image, pad=0.035):
+    """Cut the white margin of a sheet away, leaving a little air around the drawing."""
+    from PIL import Image, ImageChops
+    image = image.convert('RGB')
+    box = ImageChops.difference(image, Image.new('RGB', image.size, (255, 255, 255))).point(lambda v: 255 if v > 10 else 0).getbbox()
+    if not box:
+        return image
+    air = int(max(image.size) * pad)
+    return image.crop((max(0, box[0] - air), max(0, box[1] - air), min(image.width, box[2] + air), min(image.height, box[3] + air)))
+
+
+def pictures():
+    from PIL import Image
+    PICTURES.mkdir(parents=True, exist_ok=True)
+    names = {code: folder for code, _, folder in LETTERS.values()} | {'jamsil': '005 — Jamsil'}
+    with tempfile.TemporaryDirectory() as scratch:
+        for code, name in sorted(names.items()):
+            sheet = KIT / 'A6 artwork prints' / f'{name}.pdf'
+            subprocess.run(['pdftoppm', '-r', '300', '-png', '-f', '1', '-l', '1', '-singlefile', str(sheet), f'{scratch}/{code}'], check=True)
+            image = trimmed(Image.open(f'{scratch}/{code}.png'))
+            image.thumbnail((1100, 1500), Image.LANCZOS)
+            image.save(PICTURES / f'{code}.webp', quality=84, method=6)
+            print(f'  painting  {code}.webp  {image.width} × {image.height}')
+    for piece in sorted((PAPERS / 'specimens').glob('*.png')):
+        if piece.stem == 'seal':
+            continue
+        image = Image.open(piece)
+        image.thumbnail((900, 900), Image.LANCZOS)
+        image.save(PICTURES / f'{piece.stem}.webp', quality=86, method=6)
+        print(f'  paper     {piece.stem}.webp  {image.width} × {image.height}')
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    parser.add_argument('--pictures', action='store_true', help='also cut the paintings and the paper pieces')
+    args = parser.parse_args()
+    if not KIT.is_dir():
+        sys.exit(f'The shared drive is not there: {KIT}')
+    OUT.mkdir(parents=True, exist_ok=True)
+    found = {**kit_letters(), **jamsil(), **papers()}
+    for code, words in sorted(found.items()):
+        (OUT / f'{code}.json').write_text(json.dumps(words, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
+        langs = [k for k in words if isinstance(words[k], dict) and 'body' in words[k]]
+        print(f'{code:12} {words["kind"]:7} {", ".join(f"{l} ({words[l]['state']})" for l in langs)}')
+    if args.pictures:
+        pictures()
+
+
+if __name__ == '__main__':
+    main()

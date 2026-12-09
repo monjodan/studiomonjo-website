@@ -35,6 +35,21 @@ The English and Korean pages are the new design: the desk film on the home page,
 
 Not done: a French version of the new pages, share cards for them, and `llms.txt`, which still describes the earlier pages. The name is Studio Monjo on every page.
 
+## One page for each notebook (live since 10 December 2026)
+
+Each notebook has its own page at `studiomonjo.com/n/<code>/`: Robey's letter, or the story of the cover's paper, in every language it exists in. The address is printed on the card, so a code never changes. A paper that comes in several colours has one page for all of them.
+
+- `content/notebooks.json`: the list of the notebooks we make. One entry per notebook, with its code, its line, its status, where the website shows it and its line in the product sheet. `shop` is where each page sends on ("Buy another notebook"): the Naver shop for now.
+- `content/notebooks/<code>.json`: the words of one page, one block per language, each marked `printed`, `approved` or `review`. `python3 scripts/import-notebook-texts.py` brings them from the card layouts on the shared drive (`--pictures` also cuts the paintings and paper pieces into `media/web/monjo/n/`). Papers without a card yet are written by hand in the same folder.
+- `content/notebooks/qr/<code>.svg`: the code to print on each card, and a `README.txt` that lists them. `python3 scripts/build-notebooks.py --qr` draws them (needs the `segno` package). A copy is kept for the card layouts on the shared drive, in `03 Products/Notebooks/Print Layouts/QR codes — notebook pages`.
+- `monjo/notebook/`: the page's stylesheet and script, and the stylesheet of the list.
+- `python3 scripts/build-notebooks.py --check` compares the list with the Robey and editions pages. A notebook shown on the website without an entry in the list stops the build; so does a page without its code.
+- `python3 scripts/build-notebooks.py --preview <folder>` writes the pages and the studio's list to look at. Without `--preview` it writes `/n/<code>/` into `_site`; the deploy runs it after `build-monjo.py`.
+
+The pages are not linked from the other pages, are not in the sitemap and ask search engines not to index them: only the card leads to them.
+
+To add a notebook: its entry in the list, its words, `--qr`, then `--check`.
+
 ## Pages
 
 Each of `/en/`, `/fr/` and `/ko/` contains:

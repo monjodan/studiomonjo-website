@@ -1,0 +1,53 @@
+{
+ "kind": "letter",
+ "source": "Print kit of 7 December 2026, “COEX Starfield Library”",
+ "card": "003 — COEX Starfield Library",
+ "ko": {
+  "title": "작은 도서관",
+  "label": "러비의 편지",
+  "state": "printed",
+  "body": [
+   "안녕하세요.\n제 이름은 러비입니다.",
+   "어느 날 도시를 걷다가 조금 신기한 곳을 발견했습니다. 책장이 끝도 없이 이어져 마치 책들이 바닥에서 하늘까지 닿아 있는 것처럼 보였습니다. 저는 한참 동안 그곳에 서서 그 모습을 바라보았습니다.",
+   "수많은 책 속에는 어떤 이야기와 질문, 그리고 꿈들이 담겨 있을까 상상해 보았습니다. 어떤 이야기는 이미 먼 길을 떠났고, 어떤 이야기는 아직 누군가를 기다리고 있을지도 모릅니다.",
+   "저는 아직 글을 쓸 수 없습니다. 하지만 빈 노트도 어쩌면 그런 도서관과 닮아 있다고 생각합니다. 처음에는 조용하지만, 한 장 한 장 채워질수록 조금씩 자신만의 이야기를 품게 되니까요.",
+   "이제 이 노트는 당신의 것입니다. 이 작은 노트가 당신만의 이야기들을 담아 두는 공간이 되기를 바랍니다."
+  ]
+ },
+ "en": {
+  "title": "The Little Library",
+  "label": "A letter from Robey",
+  "state": "review",
+  "body": [
+   "Hello,\nMy name is Robey.",
+   "One day, while walking through the city, I came across a curious place. The shelves went on and on. The books seemed to reach all the way from the floor to the sky. I stood there looking at them for a long time.",
+   "I wondered what stories, questions and dreams all those books held. Some stories might already have travelled a long way. Others might still be waiting for someone.",
+   "I can’t write yet. But I think an empty notebook might be a little like that library. It’s quiet at first. As the pages fill up, it slowly comes to hold a story of its own.",
+   "This notebook is yours now. I hope it will be a place where you can keep your own stories."
+  ]
+ },
+ "fr": {
+  "title": "La petite bibliothèque",
+  "label": "La lettre de Roby",
+  "state": "printed",
+  "body": [
+   "Bonjour,\nJe m’appelle Roby.",
+   "Un jour, en me promenant dans la ville, je suis tombé sur un endroit étrange. Des livres s’élevaient du sol jusqu’au ciel, comme si les étagères n’avaient jamais décidé de s’arrêter. Je suis resté là longtemps à regarder.",
+   "Je me demandais combien d’histoires, de questions et de rêves vivaient derrière toutes ces couvertures. Certaines histoires avaient déjà parcouru le monde. D’autres attendaient encore d’être découvertes.",
+   "Je ne sais toujours pas écrire. Mais j’aime penser qu’un cahier vide ressemble un peu à cette immense bibliothèque. Au début, il paraît silencieux. Puis, page après page, il se remplit doucement.",
+   "Aujourd’hui, ce cahier est le vôtre. J’espère qu’il deviendra, à sa manière, une petite bibliothèque qui n’appartiendra qu’à vous."
+  ]
+ },
+ "zh-Hans": {
+  "title": "小小的图书馆",
+  "label": "Robey 的信",
+  "state": "review",
+  "body": [
+   "你好！\n我叫 Robey。",
+   "有一天，我在城里散步，发现了一个有点奇妙的地方。书架好像没有尽头，书从地面一直排到了天上。我站在那里，看了很久。",
+   "我想，那么多书里，会藏着怎样的故事、疑问和梦想呢？有些故事也许已经走了很远，有些也许还在等着谁。",
+   "我还不会写字。可我觉得，一本空白的笔记本也有点像那座图书馆。起初它很安静。随着书页一张张写满，它也慢慢有了自己的故事。",
+   "现在，这本笔记本是你的了。希望你能把属于自己的故事，都收在这本小小的笔记本里。"
+  ]
+ }
+}

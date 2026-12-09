@@ -1,0 +1,136 @@
+{
+ "kind": "paper",
+ "source": "Paper card texts of 8 December 2026, 2-tea.txt",
+ "card": "2 Tea paper (Pine Green)",
+ "front": {
+  "place": "中國 上海 · SHANGHAI, CHINA",
+  "name": "滌煩紙",
+  "latin": "Tea Paper",
+  "maker": "長誼 · CYP Fine Papers"
+ },
+ "ko": {
+  "title": "차 종이",
+  "label": "표지의 종이",
+  "state": "review",
+  "body": [
+   "이 표지는 차 종이, 척번지(滌煩紙)입니다. 척번은 ‘근심을 씻어 준다’는 뜻으로, 옛사람들이 차를 부르던 이름이라고 합니다. 상하이의 종이 회사 CYP에서 만들었습니다. 만든 곳에 따르면 펄프의 절반은 쓰고 버린 우유팩과 종이컵에서 얻었고, 차를 만들 때 남는 찻잎 부스러기를 넣었다고 합니다.",
+   "2026년 11월 타이베이에서 이 종이를 만났습니다. 이 색의 이름은 파인 그린(甘潤)입니다. 앞면에 붙인 조각을 가까이 들여다보세요. 작은 점들이 찻잎입니다.",
+   "그래서 표지에는 아무것도 인쇄하지 않았습니다. 노트를 집으면 종이가 가장 먼저 느껴집니다.",
+   "노트는 서울에서 한 권씩 손으로 접고 실로 꿰맸습니다. 속지는 저희 노트에 늘 넣는 종이로, 만년필 잉크를 잘 받는 무지입니다."
+  ],
+  "facts": [
+   [
+    "표지",
+    "차 종이 滌煩紙 / 파인 그린 甘潤 · 200 g/m²"
+   ],
+   [
+    "만든 곳",
+    "CYP · 중국 상하이"
+   ],
+   [
+    "속지",
+    "백색 무지 필기용지 · 105 g/m²"
+   ]
+  ]
+ },
+ "en": {
+  "title": "Tea Paper",
+  "label": "The cover paper",
+  "state": "review",
+  "body": [
+   "This cover is Tea Paper, 滌煩紙. It is made in Shanghai by CYP, a maker of fine papers. By the maker’s account, 滌煩 (dí fán), “what washes worries away”, is an old name for tea; half of the fibre comes from used milk cartons and paper cups, and what is left over from tea production is added to the sheet.",
+   "We found it in Taipei in November 2026. This colour is called 甘潤, Pine Green. Look closely at the piece on the front: the small flecks are tea.",
+   "So we print nothing on it. The paper is the first thing you feel.",
+   "Each notebook is folded and sewn by hand in Seoul. Inside are the pages of all our notebooks: a blank paper that takes ink well."
+  ],
+  "facts": [
+   [
+    "Cover",
+    "Tea Paper 滌煩紙 / Pine Green 甘潤 · 200 g/m²"
+   ],
+   [
+    "Made by",
+    "CYP · Shanghai, China"
+   ],
+   [
+    "Pages",
+    "Blank white writing paper · 105 g/m²"
+   ]
+  ]
+ },
+ "fr": {
+  "title": "Papier de thé",
+  "label": "Le papier de la couverture",
+  "state": "review",
+  "body": [
+   "Cette couverture est en papier de thé, 滌煩紙. Il est fabriqué à Shanghai par CYP, une maison de papiers fins. Selon son fabricant, 滌煩 (dí fán), « ce qui lave les soucis », est un ancien nom du thé ; la moitié des fibres vient de briques de lait et de gobelets usagés, et l’on y ajoute ce qui reste de la fabrication du thé.",
+   "Nous l’avons trouvé à Taipei, en novembre 2026. Cette couleur s’appelle 甘潤, Pine Green. Regardez de près le morceau au recto : les petits points sont du thé.",
+   "Nous n’imprimons donc rien dessus. C’est le papier que l’on sent en premier.",
+   "Chaque cahier est plié et cousu à la main, à Séoul. À l’intérieur, ce sont les pages de tous nos cahiers : un papier qui aime l’encre."
+  ],
+  "facts": [
+   [
+    "Couverture",
+    "papier de thé 滌煩紙 / Pine Green 甘潤 · 200 g/m²"
+   ],
+   [
+    "Fabricant",
+    "CYP · Shanghai, Chine"
+   ],
+   [
+    "Pages",
+    "Papier à écrire blanc uni · 105 g/m²"
+   ]
+  ]
+ },
+ "zh-Hans": {
+  "title": "涤烦纸",
+  "label": "封面的纸",
+  "state": "review",
+  "body": [
+   "封面是一张茶纸，名叫涤烦纸。它由上海的艺术纸公司 CYP（长谊）制造。据厂方介绍，“涤烦”取自古人对茶的雅称，意思是洗去烦忧；纸浆有一半来自回收的牛奶盒和纸杯，纸里还加入了制茶时剩下的茶叶碎料。",
+   "2026年11月，我们在台北遇到了这张纸。这个颜色叫“甘润”。凑近看正面那片纸：上面的小点就是茶叶。",
+   "所以，封面上我们什么也没有印。拿起笔记本，最先感受到的就是这张纸。",
+   "每一本都在首尔手工折页、穿线缝成。内页是我们所有笔记本都用的纸：空白无格，很适合钢笔书写。"
+  ],
+  "facts": [
+   [
+    "封面",
+    "涤烦纸 / 甘润 Pine Green · 200 g/m²"
+   ],
+   [
+    "纸厂",
+    "CYP 长谊 · 中国上海"
+   ],
+   [
+    "内页",
+    "白色无格书写纸 · 105 g/m²"
+   ]
+  ]
+ },
+ "zh-Hant": {
+  "title": "滌煩紙",
+  "label": "封面的紙",
+  "state": "review",
+  "body": [
+   "封面是一張茶紙，名叫滌煩紙。它由上海的美術紙公司 CYP（長誼）製造。據廠方介紹，「滌煩」取自古人對茶的雅稱，意思是洗去煩憂；紙漿有一半來自回收的牛奶盒和紙杯，紙裡還加入了製茶時剩下的茶葉碎料。",
+   "2026年11月，我們在台北遇到了這張紙。這個顏色叫「甘潤」。湊近看正面那片紙：上面的小點就是茶葉。",
+   "所以，封面上我們什麼也沒有印。拿起筆記本，最先感受到的就是這張紙。",
+   "每一本都在首爾手工摺頁、穿線縫成。內頁是我們所有筆記本都用的紙：空白無格，很適合鋼筆書寫。"
+  ],
+  "facts": [
+   [
+    "封面",
+    "滌煩紙 / 甘潤 Pine Green · 200 g/m²"
+   ],
+   [
+    "紙廠",
+    "CYP 長誼 · 中國上海"
+   ],
+   [
+    "內頁",
+    "白色無格書寫紙 · 105 g/m²"
+   ]
+  ]
+ }
+}

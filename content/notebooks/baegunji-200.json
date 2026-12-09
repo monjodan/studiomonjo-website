@@ -1,0 +1,136 @@
+{
+ "kind": "paper",
+ "source": "Written for this page on 10 December 2026 from the In the Paper receipt of 30 November (one sheet, 200 g/m²). The maker is not confirmed and is not named.",
+ "card": "no card yet",
+ "front": {
+  "place": "한국 · KOREA",
+  "name": "백운지",
+  "latin": "Baegunji",
+  "maker": "200 g/m²"
+ },
+ "ko": {
+  "title": "백운지",
+  "label": "표지의 종이",
+  "state": "review",
+  "body": [
+   "이 표지는 백운지입니다. 저희가 쓰는 두 가지 백운지 가운데 더 두꺼운 쪽으로, 200 g/m²입니다.",
+   "2026년 11월 서울에서 찾았습니다.",
+   "표지에는 아무것도 인쇄하지 않았습니다. 노트를 집으면 종이가 가장 먼저 느껴집니다.",
+   "노트는 서울에서 한 권씩 손으로 접고 실로 꿰맸습니다. 속지는 저희 노트에 늘 넣는 종이로, 만년필 잉크를 잘 받는 무지입니다."
+  ],
+  "facts": [
+   [
+    "표지",
+    "백운지 · 200 g/m²"
+   ],
+   [
+    "찾은 곳",
+    "한국 서울"
+   ],
+   [
+    "속지",
+    "백색 무지 필기용지 · 105 g/m²"
+   ]
+  ]
+ },
+ "en": {
+  "title": "Baegunji",
+  "label": "The cover paper",
+  "state": "review",
+  "body": [
+   "This cover is Baegunji, a hanji. Of our two Baegunji papers it is the heavier: 200 g/m².",
+   "We found it in Seoul in November 2026.",
+   "We print nothing on it. The paper is the first thing you feel.",
+   "Each notebook is folded and sewn by hand in Seoul. Inside are the pages of all our notebooks: a blank paper that takes ink well."
+  ],
+  "facts": [
+   [
+    "Cover",
+    "Baegunji · 200 g/m²"
+   ],
+   [
+    "Found in",
+    "Seoul, Korea"
+   ],
+   [
+    "Pages",
+    "Blank white writing paper · 105 g/m²"
+   ]
+  ]
+ },
+ "fr": {
+  "title": "Baegunji",
+  "label": "Le papier de la couverture",
+  "state": "review",
+  "body": [
+   "Cette couverture est en Baegunji, un hanji. De nos deux Baegunji, c’est le plus épais : 200 g/m².",
+   "Nous l’avons trouvé à Séoul en novembre 2026.",
+   "Nous n’imprimons rien dessus. C’est le papier que l’on sent en premier.",
+   "Chaque cahier est plié et cousu à la main, à Séoul. À l’intérieur, ce sont les pages de tous nos cahiers : un papier qui aime l’encre."
+  ],
+  "facts": [
+   [
+    "Couverture",
+    "Baegunji · 200 g/m²"
+   ],
+   [
+    "Trouvé à",
+    "Séoul, Corée"
+   ],
+   [
+    "Pages",
+    "Papier à écrire blanc uni · 105 g/m²"
+   ]
+  ]
+ },
+ "zh-Hans": {
+  "title": "백운지 Baegunji",
+  "label": "封面的纸",
+  "state": "review",
+  "body": [
+   "封面用的是 백운지（Baegunji），一种韩纸。在我们用的两种 Baegunji 里，这一种更厚：200 g/m²。",
+   "我们于 2026 年 11 月在首尔找到它。",
+   "封面上我们什么也没有印。拿起笔记本，最先感受到的就是这张纸。",
+   "每一本都在首尔手工折页、穿线缝成。内页是我们所有笔记本都用的纸：空白无格，很适合钢笔书写。"
+  ],
+  "facts": [
+   [
+    "封面",
+    "백운지 Baegunji · 200 g/m²"
+   ],
+   [
+    "发现于",
+    "韩国首尔"
+   ],
+   [
+    "内页",
+    "白色无格书写纸 · 105 g/m²"
+   ]
+  ]
+ },
+ "zh-Hant": {
+  "title": "백운지 Baegunji",
+  "label": "封面的紙",
+  "state": "review",
+  "body": [
+   "封面用的是 백운지（Baegunji），一種韓紙。在我們用的兩種 Baegunji 裡，這一種更厚：200 g/m²。",
+   "我們於 2026 年 11 月在首爾找到它。",
+   "封面上我們什麼也沒有印。拿起筆記本，最先感受到的就是這張紙。",
+   "每一本都在首爾手工摺頁、穿線縫成。內頁是我們所有筆記本都用的紙：空白無格，很適合鋼筆書寫。"
+  ],
+  "facts": [
+   [
+    "封面",
+    "백운지 Baegunji · 200 g/m²"
+   ],
+   [
+    "發現於",
+    "韓國首爾"
+   ],
+   [
+    "內頁",
+    "白色無格書寫紙 · 105 g/m²"
+   ]
+  ]
+ }
+}

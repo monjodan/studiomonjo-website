@@ -1,0 +1,57 @@
+/* The list of notebook pages, for the studio's eyes only: each notebook, its address, the code to print, its languages. */
+:root{
+  --navy:#16243F; --deep:#0b1322; --panel:#0e1830; --paper:#f3f5f8; --mist:rgba(243,245,248,.70); --faint:rgba(243,245,248,.46);
+  --hair:rgba(243,245,248,.18); --seal:#B0392E; --ink:#0D1E33;
+  --serif:"Gowun Batang","Iowan Old Style",Georgia,serif;
+  --sans:"Gowun Dodum","Avenir Next","Helvetica Neue",Arial,sans-serif;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{background:var(--deep);-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--deep);color:var(--paper);font-family:var(--sans);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:900px;margin-inline:auto;padding-inline:20px}
+.head{padding-top:clamp(34px,7vw,72px)}
+.eye{margin:0 0 16px;font:400 12px/1.4 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--mist)}
+h1{margin:0 0 16px;font:400 clamp(34px,5.4vw,58px)/1.08 var(--serif);letter-spacing:-.014em;text-wrap:balance}
+.lead{margin:0 0 22px;max-width:36em;font:400 17px/1.6 var(--serif);color:rgba(243,245,248,.9)}
+.count{display:flex;flex-wrap:wrap;gap:6px 26px;margin:0 0 18px;color:var(--mist);font-size:15px}
+.count span{white-space:nowrap}
+:lang(ko){word-break:keep-all}
+.count b{font:400 26px/1 var(--serif);color:var(--paper);margin-right:7px;font-variant-numeric:tabular-nums}
+.key{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;margin:0;font-size:13.5px;color:var(--faint)}
+h2{margin:clamp(40px,6vw,64px) 0 6px;font:400 clamp(22px,2.6vw,28px)/1.25 var(--serif)}
+.look{margin-top:30px;padding:18px 20px 20px;border:1px solid var(--hair);border-radius:4px;background:rgba(243,245,248,.035)}
+.look h2{margin:0 0 8px;font:400 12px/1.3 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--mist)}
+.look ul{margin:0;padding-left:1.1em;display:grid;gap:7px;font-size:15px;color:rgba(243,245,248,.88)}
+
+.row{display:grid;grid-template-columns:76px minmax(0,1fr) 112px;gap:6px 22px;align-items:start;padding-block:24px;border-top:1px solid var(--hair)}
+h2 + .row{border-top:0}
+.thumb{background:#fff;border-radius:2px;padding:6px;aspect-ratio:5/7;display:flex;align-items:center;justify-content:center}
+.thumb img{display:block;max-width:100%;max-height:100%}
+.missing .thumb{background:none;border:1px dashed var(--hair)}
+h3{margin:0;font:400 21px/1.3 var(--serif)}
+h3 span{margin-left:8px;font-size:16px;color:var(--mist)}
+.sub{margin:2px 0 0;font-size:13.5px;color:var(--faint)}
+.addr{margin:10px 0 8px}
+.open{font:400 16px/1.4 ui-monospace,"SF Mono",Menlo,monospace;letter-spacing:-.01em;text-decoration:none;box-shadow:0 1px 0 var(--seal);overflow-wrap:anywhere}
+.open.none{box-shadow:none;color:var(--faint)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px}
+.chip{display:inline-block;padding:3px 10px 4px;border-radius:999px;font:400 12.5px/1.4 var(--sans);white-space:nowrap}
+.chip.printed,.chip.approved{background:var(--paper);color:var(--ink)}
+.chip.review{border:1px dashed var(--mist);color:var(--mist)}
+.gap{color:#e8a39c}
+dl{margin:0;display:grid;gap:3px;font-size:13.5px;color:var(--mist)}
+dl div{display:grid;grid-template-columns:8.2em minmax(0,1fr);gap:12px}
+dt{color:var(--faint)}
+dd{margin:0}
+dd a{text-underline-offset:3px}
+.qr{display:block;background:#fff;border-radius:3px;line-height:0}
+.qr svg{display:block;width:100%;height:auto}
+.foot{padding-block:34px 70px;margin-top:20px;border-top:1px solid var(--hair);font-size:13px;color:var(--faint)}
+@media (max-width:620px){
+  .row{grid-template-columns:56px minmax(0,1fr)}
+  .side{grid-column:2}
+  .qr{width:104px;margin-top:8px}
+  dl div{grid-template-columns:7.2em minmax(0,1fr)}
+}

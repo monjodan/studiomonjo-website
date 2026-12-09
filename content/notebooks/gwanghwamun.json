@@ -1,0 +1,61 @@
+{
+ "kind": "letter",
+ "source": "Print kit of 7 December 2026, “Christmas at Gwanghwamun”",
+ "card": "Christmas at Gwanghwamun",
+ "ko": {
+  "title": "광화문의 크리스마스",
+  "label": "러비의 편지",
+  "state": "review",
+  "body": [
+   "안녕하세요.\n제 이름은 러비입니다.",
+   "저는 이번이 첫 크리스마스입니다. 프랑스에서는 식구들이 함께 크리스마스를 보내려고 집으로 돌아온다고 들었습니다. 여기 서울에서는 연인들이 마켓의 불빛 아래서 만납니다. 누군가 손을 흔드는 걸 보고 저도 몇 번이나 고개를 들었습니다.",
+   "가족이 있다는 게 어떤 느낌인지 저는 잘 모릅니다. 평소에는 그저 궁금한데, 오늘은 조금 외롭습니다.",
+   "그래도 광화문에 오길 잘했습니다. 손에는 따뜻한 차가 한 잔 있고, 사방에서 웃음소리가 들립니다. 오늘은 사람들 곁에 있고 싶었나 봅니다.",
+   "혹시 당신도 혼자라면 제 옆에 앉을 수 있으면 좋겠습니다. 여기서 한동안 같이 불빛을 바라볼 텐데요.",
+   "제가 이 찻잔을 쥐고 있듯 이 편지를 쥐고 있을 당신의 두 손을 떠올려 봅니다. 어쩐지 당신의 온기가 느껴집니다.",
+   "고맙습니다.\n러비 드림"
+  ]
+ },
+ "en": {
+  "title": "Christmas at Gwanghwamun",
+  "label": "A letter from Robey",
+  "state": "approved",
+  "body": [
+   "Hello,\nMy name is Robey.",
+   "This is my first Christmas. I’ve heard that in France, families come home to spend it together. Here in Seoul, couples come to the market to meet under the lights. A few times I’ve looked up when someone waved.",
+   "I don’t really know what it feels like to have a family. Most days it’s something I wonder about. Today I feel a little lonely.",
+   "I’m glad I came to Gwanghwamun, though. I have a cup of hot tea, and I can hear people laughing all around me. I think I wanted to be near them today.",
+   "If you’re on your own too, I wish you could sit beside me. We could stay here a while and watch the lights.",
+   "I like to think of your hands holding this letter, the way mine are holding this cup. Somehow I feel the warmth of you.",
+   "Thank you,\nRobey"
+  ]
+ },
+ "fr": {
+  "title": "Noël à Gwanghwamun",
+  "label": "La lettre de Roby",
+  "state": "review",
+  "body": [
+   "Bonjour,\nJe m’appelle Roby.",
+   "C’est mon premier Noël. J’ai entendu dire qu’en France, on rentre chez soi pour passer Noël en famille. Ici, à Séoul, les amoureux se retrouvent au marché, sous les lumières. Plusieurs fois, j’ai levé la tête en voyant quelqu’un faire un signe de la main.",
+   "Je ne sais pas bien ce que ça fait d’avoir une famille. D’habitude, je me pose simplement la question. Aujourd’hui, je me sens un peu seul.",
+   "Je suis quand même content d’être venu à Gwanghwamun. J’ai une tasse de thé chaud entre les mains et j’entends rire tout autour de moi. Je crois que j’avais envie d’être près des gens aujourd’hui.",
+   "Si vous aussi, vous êtes seul, j’aimerais que vous puissiez vous asseoir à côté de moi. On pourrait rester là un moment à regarder les lumières.",
+   "J’aime imaginer vos mains qui tiennent cette lettre comme les miennes tiennent cette tasse. Je ne sais pas comment, mais votre chaleur me parvient.",
+   "Merci,\nRoby"
+  ]
+ },
+ "zh-Hans": {
+  "title": "光化门的圣诞节",
+  "label": "Robey 的信",
+  "state": "review",
+  "body": [
+   "你好！\n我叫 Robey。",
+   "这是我过的第一个圣诞节。听说在法国，家人会回家一起过节。在首尔，恋人们来集市，在灯光下相会。有好几次，我看见有人招手，也抬起了头。",
+   "有家人是什么感觉，我不太知道。平常我只是好奇，今天却觉得有点孤单。",
+   "不过，我很高兴自己来了光化门。我手里捧着一杯热茶，四周都是笑声。我想，今天我就是想离大家近一点。",
+   "如果你也是一个人，真希望你能坐在我身边。我们可以在这里待一会儿，一起看看那些灯。",
+   "我喜欢想象你双手捧着这封信的样子，就像我捧着这杯茶。不知怎么，我好像能感觉到你的温度。",
+   "谢谢你，\nRobey"
+  ]
+ }
+}

@@ -1,0 +1,61 @@
+{
+ "kind": "letter",
+ "source": "Print kit of 7 December 2026, “The Last Rice Cake”",
+ "card": "The Last Rice Cake",
+ "ko": {
+  "title": "마지막 떡 한 점",
+  "label": "러비의 편지",
+  "state": "review",
+  "body": [
+   "안녕하세요.\n제 이름은 러비입니다.",
+   "서울에 제가 딱 좋아하는 만큼 떡이 쫄깃한 집이 있습니다. 거기선 마지막 양념까지 떠먹으려고 꼭 숟가락을 달라고 합니다. 오늘 저녁에도 그 집에 가다가 작은 포장마차 앞을 지났습니다. 아주머니는 벌써 의자를 포개고 계셨습니다.",
+   "제가 떡볶이 판을 바라보자 아주머니가 의자 하나를 다시 내려 주셨습니다. “밥은 먹었어요?” 제가 대답하기도 전에 한 그릇 담아 주셨습니다. 떡은 조금 불었지만 따뜻했고, 제 손에 든 그릇도 따뜻했습니다. 숟가락도 벌써 꽂혀 있었습니다.",
+   "“나도 아직 저녁 안 먹었는데.” 아주머니는 남은 떡볶이를 담고 제 옆에 의자를 끌어다 앉으셨습니다. 한 입 드시더니 말씀하셨습니다. “아까가 더 맛있었는데.”",
+   "저는 마지막 떡 한 점을 아주 천천히 먹었습니다. 다 먹고 나면 의자를 치울 시간이니까요.",
+   "저는 아까가 더 맛있었을 것 같지는 않습니다.",
+   "러비 드림"
+  ]
+ },
+ "en": {
+  "title": "The Last Rice Cake",
+  "label": "A letter from Robey",
+  "state": "approved",
+  "body": [
+   "Hello,\nMy name is Robey.",
+   "There's a place in Seoul where the rice cakes are just as chewy as I like them. I always ask for a spoon there so I can have the last of the sauce. I was on my way there tonight when I passed a little stand where the ajumma was already stacking the stools.",
+   "She saw me looking at the pan and took one down again. \"Have you eaten?\" she asked, and filled a bowl before I could answer. The rice cakes had gone a little soft, but they were warm, and so was the bowl in my hands. She had already put a spoon in it.",
+   "\"I haven't had my dinner either,\" she said. She helped herself to what was left and pulled up a stool beside mine. \"They were better earlier,\" she said after her first bite.",
+   "I ate my last rice cake very slowly. Once we'd finished, it would be time to put the stools away.",
+   "I don't think they were better earlier.",
+   "Robey"
+  ]
+ },
+ "fr": {
+  "title": "Le dernier gâteau de riz",
+  "label": "La lettre de Roby",
+  "state": "review",
+  "body": [
+   "Bonjour,\nJe m’appelle Roby.",
+   "À Séoul, je connais une adresse où les gâteaux de riz sont fermes sous la dent, juste comme je les aime. J’y demande toujours une cuillère pour finir la sauce. J’y allais ce soir quand je suis passé devant un petit stand. La dame empilait déjà les tabourets.",
+   "En me voyant regarder le plat, elle a redescendu un tabouret. « Tu as mangé ? » Avant que je réponde, elle m’a servi un bol. Les gâteaux de riz avaient un peu ramolli, mais ils étaient chauds, et le bol aussi, entre mes mains. Elle y avait déjà mis une cuillère.",
+   "« Moi non plus, je n’ai pas encore dîné. » Elle s’est servi le reste et a tiré un tabouret près du mien. Après la première bouchée, elle a dit : « Ils étaient meilleurs tout à l’heure. »",
+   "J’ai mangé mon dernier gâteau de riz très lentement. Quand on aurait fini, il faudrait ranger les tabourets.",
+   "Je ne crois pas qu’ils étaient meilleurs tout à l’heure.",
+   "Roby"
+  ]
+ },
+ "zh-Hans": {
+  "title": "最后一块年糕",
+  "label": "Robey 的信",
+  "state": "review",
+  "body": [
+   "你好！\n我叫 Robey。",
+   "首尔有家店，年糕的嚼劲正合我的心意。每次去，我都会要一把勺子，好把最后一点酱汁也吃干净。今晚去那家店的路上，我经过一个小摊，摆摊的阿姨已经在摞凳子了。",
+   "她见我望着锅里，又搬了一张凳子下来。“吃饭了吗？”还没等我回答，她就盛了满满一碗。年糕煮得有点软了，可还是热的，我捧在手里的碗也是暖的。碗里已经放好了一把勺子。",
+   "“我也还没吃晚饭呢。”她把剩下的盛给自己，拉了张凳子坐到我身边。吃了一口，她说：“还是早一点的时候好吃。”",
+   "最后那块年糕，我吃得很慢很慢。等我们吃完，就该收凳子了。",
+   "我倒不觉得早一点的时候更好吃。",
+   "Robey"
+  ]
+ }
+}

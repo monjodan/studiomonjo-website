@@ -1,0 +1,136 @@
+{
+ "kind": "paper",
+ "source": "Paper card texts of 8 December 2026, 1-hanji.txt",
+ "card": "1 Hanji (Giselle)",
+ "front": {
+  "place": "한국 전주 · JEONJU, KOREA",
+  "name": "한지",
+  "latin": "Hanji",
+  "maker": "천양피앤비 · Chunyang P&B"
+ },
+ "ko": {
+  "title": "한지",
+  "label": "표지의 종이",
+  "state": "review",
+  "body": [
+   "이 표지는 한지입니다. 전주의 한지 회사 천양피앤비에서 만들었습니다. 최장윤 창업주가 1966년에 한지 공장을 열었고, 지금은 아들 최영재 대표가 이끌며 대표의 딸이 3대째 가업을 잇고 있습니다.",
+   "처음 손에 든 순간, 참 좋은 종이라고 느꼈습니다. 도톰하고, 종이 속에 긴 섬유가 그대로 보입니다. 앞면에 붙인 조각의 찢은 가장자리를 보세요.",
+   "그래서 표지에는 아무것도 인쇄하지 않았습니다. 노트를 집으면 종이가 가장 먼저 느껴집니다.",
+   "노트는 서울에서 한 권씩 손으로 접고 실로 꿰맸습니다. 속지는 한지가 아니라 저희 노트에 늘 넣는 종이로, 만년필 잉크를 잘 받는 무지입니다."
+  ],
+  "facts": [
+   [
+    "표지",
+    "한지 · 240 g/m²"
+   ],
+   [
+    "만든 곳",
+    "천양피앤비 · 한국 전주"
+   ],
+   [
+    "속지",
+    "백색 무지 필기용지 · 105 g/m²"
+   ]
+  ]
+ },
+ "en": {
+  "title": "Hanji",
+  "label": "The cover paper",
+  "state": "review",
+  "body": [
+   "This cover is hanji, the Korean paper of paper-mulberry bark. It comes from Chunyang P&B, a hanji company in Jeonju. Choi Jangyun opened his paper factory there in 1966; his son, Choi Youngjae, leads it today, and his granddaughter is the third generation.",
+   "We found it excellent the moment we held it: thick, with long fibres you can see in the sheet. Look at the torn edge of the piece on the front.",
+   "So we print nothing on it. The paper is the first thing you feel.",
+   "Each notebook is folded and sewn by hand in Seoul. Inside are the pages of all our notebooks: a blank paper that takes ink well."
+  ],
+  "facts": [
+   [
+    "Cover",
+    "Hanji · 240 g/m²"
+   ],
+   [
+    "Made by",
+    "Chunyang P&B · Jeonju, Korea"
+   ],
+   [
+    "Pages",
+    "Blank white writing paper · 105 g/m²"
+   ]
+  ]
+ },
+ "fr": {
+  "title": "Hanji",
+  "label": "Le papier de la couverture",
+  "state": "review",
+  "body": [
+   "Cette couverture est en hanji, le papier coréen d’écorce de mûrier. Elle vient de Chunyang P&B, une papeterie de Jeonju. Choi Jangyun y a ouvert sa fabrique de hanji en 1966 ; son fils, Choi Youngjae, la dirige aujourd’hui, et sa petite-fille est la troisième génération.",
+   "Nous l’avons trouvé excellent dès que nous l’avons eu en main : épais, avec de longues fibres que l’on voit dans la feuille. Regardez le bord déchiré du morceau au recto.",
+   "Nous n’imprimons donc rien dessus. C’est le papier que l’on sent en premier.",
+   "Chaque cahier est plié et cousu à la main, à Séoul. À l’intérieur, ce sont les pages de tous nos cahiers : un papier qui aime l’encre."
+  ],
+  "facts": [
+   [
+    "Couverture",
+    "Hanji · 240 g/m²"
+   ],
+   [
+    "Fabricant",
+    "Chunyang P&B · Jeonju, Corée"
+   ],
+   [
+    "Pages",
+    "Papier à écrire blanc uni · 105 g/m²"
+   ]
+  ]
+ },
+ "zh-Hans": {
+  "title": "韩纸",
+  "label": "封面的纸",
+  "state": "review",
+  "body": [
+   "封面是一张韩纸，也就是韩国用楮树皮造的纸。它来自全州的韩纸公司 Chunyang P&B（天阳）。1966年，创办人 Choi Jangyun 在全州开设韩纸厂；如今由儿子 Choi Youngjae 主持，孙女已是第三代。",
+   "第一次拿在手里，我们就觉得这是一张非常好的纸：厚实，纸里的长纤维清晰可见。请看正面那片纸撕开的边缘。",
+   "所以，封面上我们什么也没有印。拿起笔记本，最先感受到的就是这张纸。",
+   "每一本都在首尔手工折页、穿线缝成。内页是我们所有笔记本都用的纸：空白无格，很适合钢笔书写。"
+  ],
+  "facts": [
+   [
+    "封面",
+    "韩纸 · 240 g/m²"
+   ],
+   [
+    "纸厂",
+    "Chunyang P&B · 韩国全州"
+   ],
+   [
+    "内页",
+    "白色无格书写纸 · 105 g/m²"
+   ]
+  ]
+ },
+ "zh-Hant": {
+  "title": "韓紙",
+  "label": "封面的紙",
+  "state": "review",
+  "body": [
+   "封面是一張韓紙，也就是韓國用楮樹皮造的紙。它來自全州的韓紙公司 Chunyang P&B（天陽）。1966年，創辦人 Choi Jangyun 在全州開設韓紙廠；如今由兒子 Choi Youngjae 主持，孫女已是第三代。",
+   "第一次拿在手裡，我們就覺得這是一張非常好的紙：厚實，紙裡的長纖維清晰可見。請看正面那片紙撕開的邊緣。",
+   "所以，封面上我們什麼也沒有印。拿起筆記本，最先感受到的就是這張紙。",
+   "每一本都在首爾手工摺頁、穿線縫成。內頁是我們所有筆記本都用的紙：空白無格，很適合鋼筆書寫。"
+  ],
+  "facts": [
+   [
+    "封面",
+    "韓紙 · 240 g/m²"
+   ],
+   [
+    "紙廠",
+    "Chunyang P&B · 韓國全州"
+   ],
+   [
+    "內頁",
+    "白色無格書寫紙 · 105 g/m²"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,136 @@
+{
+  "about": [
+    "The list of the notebooks we make, and the page each one has on the website.",
+    "One entry per notebook. Its code is its address: studiomonjo.com/n/<code>/. The address is printed on the card, so a code never changes and is never used again for another notebook. A notebook that stops being made keeps its entry and its page: change its status.",
+    "A paper that comes in several colours has one entry and one page for all of them.",
+    "The words of each page are in content/notebooks/<code>.json, one block per language. The code to print, as a drawing, is content/notebooks/qr/<code>.svg.",
+    "scripts/build-notebooks.py makes the pages and checks this list against the Robey and editions pages of the website: a notebook shown there without an entry here stops the build, unless it is named under shown_without_a_page."
+  ],
+  "address": "https://studiomonjo.com/n/",
+  "shop": "https://smartstore.naver.com/studiomonjo",
+  "languages": {
+    "ko": "한국어",
+    "en": "English",
+    "fr": "Français",
+    "zh-Hans": "简体中文",
+    "zh-Hant": "繁體中文"
+  },
+  "lines": {
+    "robey": {"name": "Robey Notebooks", "short": "Robey", "page": "robey"},
+    "paper": {"name": "Unique and Limited editions", "short": "Editions", "page": "editions"}
+  },
+  "shown_without_a_page": {
+    "robey": {
+      "wall": "The fortress wall. Jordan, 10 December 2026: no page for this one."
+    }
+  },
+  "notebooks": [
+    {
+      "code": "namsan", "line": "robey", "status": "on sale", "sold": "Naver shop, our table",
+      "name": "Namsan", "name_ko": "남산", "site": "namsan", "sheet": "Robey Édition 006",
+      "picture": "namsan.webp",
+      "alt": "Robey climbs a long flight of steps towards the tower on Namsan.",
+      "where": "서울 · SEOUL · 2026"
+    },
+    {
+      "code": "coex", "line": "robey", "status": "on sale", "sold": "Naver shop, our table",
+      "name": "The COEX library", "name_ko": "별마당도서관", "site": "coex", "sheet": "Robey Édition 003",
+      "picture": "coex.webp",
+      "alt": "Robey sits reading at the foot of a tall curved wall of books, beside a small lamp.",
+      "where": "서울 · SEOUL · 2026"
+    },
+    {
+      "code": "jamsil", "line": "robey", "status": "on sale", "sold": "Naver shop, our table",
+      "name": "Seokchon Lake", "name_ko": "석촌호수", "site": "seokchon", "sheet": "Robey Édition 005",
+      "picture": "jamsil.webp",
+      "alt": "Robey sits on a wooden deck by the lake, looking across the water at a very tall tower.",
+      "where": "서울 · SEOUL · 2026"
+    },
+    {
+      "code": "gwanghwamun", "line": "robey", "status": "not on the website yet", "sold": null,
+      "name": "Christmas at Gwanghwamun", "name_ko": "광화문의 크리스마스", "site": null, "sheet": null,
+      "picture": "gwanghwamun.webp",
+      "alt": "Robey sits on a bench with a cup of tea beside a market hut, the gate of Gwanghwamun in the distance.",
+      "where": "서울 · SEOUL · 2026"
+    },
+    {
+      "code": "rice-cake", "line": "robey", "status": "not on the website yet", "sold": null,
+      "name": "The Last Rice Cake", "name_ko": "마지막 떡 한 점", "site": null, "sheet": null,
+      "picture": "rice-cake.webp",
+      "alt": "Robey sits on a stool at a food stand at night, a bowl in his hands, beside the woman who runs it.",
+      "where": "서울 · SEOUL · 2026"
+    },
+    {
+      "code": "ink-dried", "line": "robey", "status": "not on the website yet", "sold": null,
+      "name": "While the Ink Dried", "name_ko": "먹이 마르는 동안", "site": null, "sheet": null,
+      "picture": "ink-dried.webp",
+      "alt": "Robey sits beside an old man in front of a long sheet of paper with four large brushed characters.",
+      "where": "서울 · SEOUL · 2026"
+    },
+    {
+      "code": "petals", "line": "robey", "status": "no longer available", "sold": null,
+      "name": "Petals at the Window", "name_ko": "창가의 꽃잎", "site": "petals", "sheet": "Robey Édition 001",
+      "picture": "petals.webp",
+      "alt": "Robey sits under a window while red petals fall from a branch.",
+      "where": "서울 · SEOUL · 2026"
+    },
+    {
+      "code": "balloon", "line": "robey", "status": "no longer available", "sold": null,
+      "name": "The Orange Balloon", "name_ko": "주황색 풍선", "site": "balloon", "sheet": "Robey Édition 002",
+      "picture": "balloon.webp",
+      "alt": "Robey holds the string of an orange balloon.",
+      "where": "서울 · SEOUL · 2026"
+    },
+    {
+      "code": "tree", "line": "robey", "status": "no longer available", "sold": null,
+      "name": "Under the Tree", "name_ko": "나무 아래", "site": "tree", "sheet": "Robey Édition 004",
+      "picture": "tree.webp",
+      "alt": "Robey sits under a leaning tree as its leaves fall.",
+      "where": "서울 · SEOUL · 2026"
+    },
+    {
+      "code": "hanji", "line": "paper", "status": "at our table", "sold": "our table, Instagram",
+      "name": "Hanji", "name_ko": "한지", "site": "hanji", "sheet": null,
+      "picture": "hanji.webp",
+      "alt": "A piece of the hanji sheet."
+    },
+    {
+      "code": "baegunji-170", "line": "paper", "status": "at our table", "sold": "our table, Instagram",
+      "name": "Baegunji 170", "name_ko": "백운지 170", "site": "baegunji", "sheet": null,
+      "colours": "white, ivory and grey share this page"
+    },
+    {
+      "code": "baegunji-200", "line": "paper", "status": "not on the website yet", "sold": null,
+      "name": "Baegunji 200", "name_ko": "백운지 200", "site": null, "sheet": null,
+      "note": "Baegunji 200: taken to be the cloud hanji of 200 g/m² bought at In the Paper on 30 November. Its maker is not confirmed, and its words are a first draft."
+    },
+    {
+      "code": "tea", "line": "paper", "status": "at our table", "sold": "our table, Instagram",
+      "name": "Tea Paper", "name_ko": "滌煩紙", "site": "tea", "sheet": null,
+      "picture": "tea.webp",
+      "alt": "A piece of the tea paper, pine green."
+    },
+    {
+      "code": "coffee", "line": "paper", "status": "at our table", "sold": "our table, Instagram",
+      "name": "Coffee Paper", "name_ko": "醇·萃", "site": "coffee", "sheet": null,
+      "picture": "coffee.webp",
+      "alt": "A piece of the coffee paper, brown."
+    },
+    {
+      "code": "somokushi", "line": "paper", "status": "at our table", "sold": "our table, Instagram",
+      "name": "Somokushi", "name_ko": "草木紙", "site": "somokushi", "sheet": null,
+      "picture": "somokushi.webp",
+      "alt": "A piece of the Somokushi sheet, black."
+    },
+    {
+      "code": "linen-red", "line": "paper", "status": "not on the website yet", "sold": null,
+      "name": "Red Linen", "name_ko": "레드 리넨", "site": null, "sheet": null,
+      "note": "Red Linen: the words follow the English linen card of 8 December, with the red in place of the white. The other four languages are new."
+    },
+    {
+      "code": "leather", "line": "paper", "status": "not on the website yet", "sold": null,
+      "name": "Leather paper", "name_ko": "카브라", "site": null, "sheet": null,
+      "note": "Leather paper: taken to be the burgundy Cabra sheet bought at In the Paper on 30 November. What it is made of is not confirmed, so the page does not say. Its words are a first draft."
+    }
+  ]
+}

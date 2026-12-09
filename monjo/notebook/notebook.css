@@ -1,0 +1,104 @@
+/* One notebook's page: the card that travels with it, then its words in the reader's language.
+   Reached from the card itself, on a phone, so it is one column first; from 900 px the card stays beside the words.
+   Navy, white, the red of the seal. Robey's greeting and signature are the pen hand; the rest reads like the printed card. */
+:root{
+  --navy:#16243F; --deep:#0b1322; --paper:#f3f5f8; --mist:rgba(243,245,248,.70); --faint:rgba(243,245,248,.46);
+  --hair:rgba(243,245,248,.18); --seal:#B0392E; --ink:#0D1E33;
+  --serif:"Gowun Batang","Iowan Old Style",Georgia,serif;
+  --sans:"Gowun Dodum","Avenir Next","Helvetica Neue",Arial,sans-serif;
+  --pen:"Nanum Pen Script","Bradley Hand","Segoe Print",cursive;
+  color-scheme:dark;
+}
+.text:lang(zh-Hans){--serif:"Noto Serif SC","Songti SC","STSong","Source Han Serif SC",serif;--sans:"PingFang SC","Noto Sans SC","Microsoft YaHei",sans-serif;--pen:"Kaiti SC","STKaiti","KaiTi","Noto Serif SC",serif}
+.text:lang(zh-Hant){--serif:"Noto Serif TC","Songti TC","LiSong Pro","Source Han Serif TC",serif;--sans:"PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif;--pen:"Kaiti TC","BiauKai","DFKai-SB","Noto Serif TC",serif}
+*{box-sizing:border-box}
+html{background:var(--deep);-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--deep);color:var(--paper);font-family:var(--sans);font-size:16px;line-height:1.62;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+img{max-width:100%}
+[hidden]{display:none!important}
+:focus-visible{outline:2px solid var(--paper);outline-offset:3px;border-radius:2px}
+.wrap{max-width:1080px;margin-inline:auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+
+.top{padding-top:20px}
+.top .wrap{display:flex;align-items:baseline;justify-content:space-between;gap:16px}
+.mark{font:400 21px/1.2 var(--serif);letter-spacing:.03em;text-decoration:none;white-space:nowrap}
+.line{font:400 13px/1.2 var(--sans);letter-spacing:.02em;color:var(--mist);text-decoration:none;white-space:nowrap}
+.line:hover{color:var(--paper)}
+.line .short{display:none}
+@media (max-width:560px){.line .full{display:none}.line .short{display:inline}}
+
+.page{display:grid;grid-template-columns:minmax(0,1fr);gap:8px;padding-block:22px 72px}
+
+/* the card, as it is printed: white linen, navy ink */
+.card{margin:0;padding:24px 20px 26px;background:#fff;color:var(--ink);border-radius:3px;text-align:center;box-shadow:0 22px 60px rgba(0,0,0,.42)}
+.card .house{margin:0 0 16px;font:400 10px/1 var(--sans);letter-spacing:.34em}
+.card img{display:block;margin-inline:auto;width:auto;height:auto;max-height:min(44vh,400px)}
+.card .piece{max-height:min(30vh,250px);margin-top:16px;box-shadow:0 6px 18px rgba(13,30,51,.22)}
+.card .piece + figcaption{margin-top:22px}
+.card .where{display:block;margin:18px 0 10px;font:400 10px/1.3 var(--sans);letter-spacing:.3em}
+.card h1{margin:0;font:600 30px/1.2 "Noto Serif KR",var(--serif);letter-spacing:-.01em;word-break:keep-all}
+.card h1 span{display:block;margin-top:3px;font:400 19px/1.3 var(--sans);letter-spacing:0}
+.card .by{display:block;margin-top:13px;font:400 10.5px/1.4 var(--sans);letter-spacing:.06em;color:rgba(13,30,51,.72)}
+.card.bare{padding-block:34px 36px}
+.card.bare .where{margin-top:0}
+
+/* the languages this page speaks: stays in reach while reading */
+.langs{position:sticky;top:0;z-index:5;display:flex;gap:0 18px;margin:18px -20px 0;padding:6px 20px;overflow-x:auto;scrollbar-width:none;
+  background:var(--deep);border-bottom:1px solid var(--hair)}
+.langs::-webkit-scrollbar{display:none}
+.langs a{flex:none;padding:9px 1px;font:400 15px/1.7 var(--sans);text-decoration:none;color:var(--mist);white-space:nowrap}
+.langs a:hover{color:var(--paper)}
+.langs a[aria-current=true]{color:var(--paper)}
+.langs a[aria-current=true] span{box-shadow:0 2px 0 var(--seal)}
+
+/* the words */
+.text{padding-top:34px;max-width:33em;scroll-margin-top:64px}
+.text:lang(ko){word-break:keep-all}
+.eye{margin:0 0 14px;font:400 12px/1.3 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--mist)}
+.eye:lang(ko),.eye:lang(zh-Hans),.eye:lang(zh-Hant){font-size:13px;letter-spacing:.08em}
+.text h2{margin:0 0 28px;font:400 clamp(34px,4.4vw,52px)/1.12 var(--serif);letter-spacing:-.012em;text-wrap:balance}
+.text p{margin:0 0 1.15em;font:400 18px/1.8 var(--serif);color:rgba(243,245,248,.92);white-space:pre-line}
+.text:lang(zh-Hans) p,.text:lang(zh-Hant) p{line-height:1.95;letter-spacing:.02em}
+.text p.hello,.text p.sign{font:400 31px/1.18 var(--pen);color:var(--paper);letter-spacing:.005em}
+.text p.hello{margin-bottom:.7em}
+.text p.sign{margin-top:1.3em}
+.text:lang(zh-Hans) p.hello,.text:lang(zh-Hans) p.sign,.text:lang(zh-Hant) p.hello,.text:lang(zh-Hant) p.sign{font-size:23px;line-height:1.5}
+.facts{margin:30px 0 0;padding:0;border-top:1px solid var(--hair)}
+.facts div{display:grid;grid-template-columns:minmax(0,6.5em) minmax(0,1fr);gap:2px 18px;padding-block:11px;border-bottom:1px solid var(--hair);font-size:15px}
+.facts dt{color:var(--faint)}
+.facts dd{margin:0}
+
+/* one language at a time once the script has chosen; every language, one after the other, without it */
+html:not([data-l]) .text + .text{margin-top:44px;border-top:1px solid var(--hair)}
+html[data-l] .text{display:none}
+/* a change of language is a new sheet arriving; the first one is simply there */
+@keyframes arrive{from{opacity:0;transform:translateY(8px)}}
+.text.arriving{animation:arrive .4s ease}
+
+.after{display:flex;flex-wrap:wrap;gap:8px 26px;margin-top:46px;padding-top:20px;border-top:1px solid var(--hair);max-width:33em;font-size:14.5px;color:var(--mist)}
+.after a{text-decoration:none;padding-block:6px}
+.after a:hover{color:var(--paper)}
+.after .go{color:var(--paper)}
+.after .go i{font-style:normal;margin-left:7px;color:var(--faint)}
+.after .sp{margin-left:auto}
+
+.preview{background:var(--seal);color:#fff;font:400 13px/1.4 var(--sans);padding:8px 0}
+.preview a{color:#fff}
+
+@media (min-width:900px){
+  .top{padding-top:30px}
+  .page{grid-template-columns:minmax(0,5fr) minmax(0,6fr);column-gap:clamp(44px,7vw,104px);align-items:start;padding-block:46px 120px}
+  .card{position:sticky;top:36px;padding:34px 30px 36px}
+  .card img{max-height:min(58vh,600px)}
+  .card .piece{max-height:min(38vh,340px)}
+  .card h1{font-size:36px}
+  .card h1 span{font-size:22px}
+  .langs{position:static;flex-wrap:wrap;margin:0;padding:0 0 4px;background:none;overflow:visible}
+  .text{padding-top:40px}
+  .text p{font-size:19px}
+  .text p.hello,.text p.sign{font-size:34px}
+}
+@media (prefers-reduced-motion:reduce){
+  .text.arriving{animation:none}
+}

@@ -1,0 +1,58 @@
+{
+ "kind": "letter",
+ "source": "Jamsil card, production print kit of 2 December 2026",
+ "card": "005 — Jamsil",
+ "ko": {
+  "title": "잠실",
+  "label": "러비의 편지",
+  "state": "printed",
+  "body": [
+   "안녕하세요.\n제 이름은 러비입니다.",
+   "어느 날, 아주 높은 탑이 보이는 호숫가에 앉았습니다. 처음에는 모두 그 탑을 보러 온 줄 알았습니다.",
+   "그런데 조금 앉아 있으니 다른 풍경이 보였습니다. 제 옆에서는 바둑을 두는 사람들이 있었고, 조금 떨어진 곳에서는 장기를 두며 웃음이 이어졌습니다. 누군가는 달리고, 누군가는 산책을 하고, 또 누군가는 아무 말 없이 호수를 바라보고 있었습니다.",
+   "그제야 알았습니다. 사람들이 좋아하는 곳은 멋진 풍경 때문만은 아니었습니다. 좋은 시간이 자꾸 쌓이는 곳이어서, 다시 찾아오게 되는 것이었습니다.",
+   "저는 아직 글을 쓸 줄 모릅니다. 하지만 빈 노트도 그런 장소를 닮았다고 생각합니다. 처음에는 조용하지만, 하루하루가 쌓이다 보면 다시 펼쳐 보고 싶은 시간이 되어 있으니까요.",
+   "이제부터는 이 노트도 당신에게 그런 곳이 되었으면 좋겠습니다."
+  ]
+ },
+ "en": {
+  "title": "Jamsil",
+  "label": "A letter from Robey",
+  "state": "printed",
+  "body": [
+   "Hello,\nMy name is Robey.",
+   "One day I sat down by a lake where I could see a very tall tower. At first I thought everyone had come to see it.",
+   "But after I’d sat there a while, I began to notice other things. Beside me, some people were playing Go. A little farther off, people were laughing over a game of Korean chess. Some were running, some were out for a walk, and some just looked out over the lake without saying a word.",
+   "That’s when I understood. A beautiful view is only part of what makes people love a place. They come back because of all the good times they’ve had there.",
+   "I still don’t know how to write. But I think a blank notebook is a little like that place. At first it’s quiet. Then, day by day, its pages fill with moments you’ll want to turn back to.",
+   "I hope this notebook becomes a place like that for you, too."
+  ]
+ },
+ "fr": {
+  "title": "Jamsil",
+  "label": "La lettre de Roby",
+  "state": "printed",
+  "body": [
+   "Bonjour,\nJe m’appelle Roby.",
+   "Un jour, je me suis assis au bord du lac, juste en face d’une immense tour qui semblait toucher le ciel. Je pensais que tout le monde venait ici pour la regarder.",
+   "Mais personne ne regardait vraiment la tour.",
+   "À côté de moi, des personnes jouaient au go. D’autres couraient, se promenaient ou profitaient simplement de la fin de la journée.",
+   "Je me suis demandé si les lieux les plus célèbres le deviennent vraiment pour leurs bâtiments… ou pour tous les petits moments qu’ils accueillent.",
+   "Je ne sais toujours pas écrire. Mais j’aime penser qu’un cahier vide ressemble un peu à cet endroit. D’abord silencieux, il se remplit peu à peu de souvenirs, de rencontres et de pensées que l’on aura plaisir à retrouver.",
+   "Aujourd’hui, ce cahier est le vôtre. J’espère qu’il deviendra, lui aussi, un endroit où il fait bon revenir."
+  ]
+ },
+ "zh-Hans": {
+  "title": "蚕室",
+  "label": "Robey 的信",
+  "state": "printed",
+  "body": [
+   "你好！\n我叫 Robey。",
+   "有一天，我坐在湖边，从那里能看到一座很高很高的塔。起初，我以为大家都是来看那座塔的。",
+   "坐了一会儿，我才留意到别的景象。我身旁有人在下围棋。稍远一点，有人在下韩国象棋，不时传来笑声。有人跑步，有人散步，还有人一声不响地望着湖面。",
+   "这时我才明白，人们喜欢一个地方，不光是因为风景好。他们在这里度过的好时光越来越多，就总想再回来。",
+   "我还不会写字。可我觉得，一本空白的笔记本也有点像这样的地方。起初它静悄悄的。日子一天天过去，那些想再回味的时光，就留在了一页页纸上。",
+   "希望从今往后，这本笔记本对你来说，也能成为这样的地方。"
+  ]
+ }
+}

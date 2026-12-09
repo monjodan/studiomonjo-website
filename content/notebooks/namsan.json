@@ -1,0 +1,60 @@
+{
+ "kind": "letter",
+ "source": "Print kit of 7 December 2026, “Namsan Seoul Tower”",
+ "card": "006 — Namsan Seoul Tower",
+ "ko": {
+  "title": "남산을 오르며",
+  "label": "러비의 편지",
+  "state": "printed",
+  "body": [
+   "안녕하세요.\n제 이름은 러비입니다.",
+   "어느 날, 높은 탑이 있는 산을 천천히 걸어 올라갔습니다. 계단은 생각보다 길었습니다. 그런데 이상하게도 아무도 서두르지 않았습니다. 잠시 쉬어 가는 사람도 있었고, 뒤를 돌아 도시를 바라보는 사람도 있었습니다.",
+   "그 모습을 보며 문득 이런 생각이 들었습니다. 높은 곳에 오른다는 건 꼭 빨리 도착하는 일이 아닐지도 모르겠다고.",
+   "한 걸음씩 걸어온 시간을 돌아보는 일인지도 모르겠다고.",
+   "저는 아직 글을 쓸 줄 모릅니다. 하지만 빈 노트도 이 계단과 닮았다고 생각합니다.",
+   "처음에는 첫 장만 보이지만, 어느새 한 장 한 장이 지나온 시간을 담고 있으니까요.",
+   "이제부터는 이 노트가 당신의 시간을 담아갈 차례입니다."
+  ]
+ },
+ "en": {
+  "title": "Climbing Namsan",
+  "label": "A letter from Robey",
+  "state": "review",
+  "body": [
+   "Hello,\nMy name is Robey.",
+   "One day I walked slowly up a mountain with a tall tower at the top. There were more steps than I’d expected. The strange thing was that nobody was in a hurry. Some stopped for a rest. Others turned around to look at the city.",
+   "Watching them, I wondered if climbing somewhere high was really about getting there quickly after all.",
+   "Maybe it was a chance to look back on the time you’d spent getting there, one step at a time.",
+   "I don’t know how to write yet. But I think an empty notebook is a little like those steps.",
+   "At first you can only see the first page. Then, almost without your noticing, page after page holds a little of the time that’s gone by.",
+   "Now it’s your turn to fill this notebook with moments of your own."
+  ]
+ },
+ "fr": {
+  "title": "En montant à Namsan",
+  "label": "La lettre de Roby",
+  "state": "printed",
+  "body": [
+   "Bonjour,\nJe m’appelle Roby.",
+   "Un jour, j’ai décidé de suivre un petit sentier qui montait vers une grande tour. Les marches semblaient ne jamais finir.",
+   "Pourtant, personne ne paraissait pressé. Certains s’arrêtaient pour reprendre leur souffle, d’autres simplement pour regarder la ville derrière eux.",
+   "Je me demandais pourquoi les humains aiment tant grimper. Est-ce pour arriver quelque part… ou pour découvrir ce qu’ils n’auraient jamais vu autrement ?",
+   "Je ne connais pas encore tous les chemins. Mais j’ai l’impression qu’un cahier vide ressemble un peu à cet escalier. Au début, on ne voit que la première page. Puis, ligne après ligne, on finit par regarder le chemin parcouru avec un peu plus de tendresse.",
+   "Aujourd’hui, ce cahier est le vôtre. J’espère qu’il vous accompagnera vers un endroit que vous n’aviez pas prévu de découvrir."
+  ]
+ },
+ "zh-Hans": {
+  "title": "登南山",
+  "label": "Robey 的信",
+  "state": "review",
+  "body": [
+   "你好！\n我叫 Robey。",
+   "有一天，我慢慢爬上一座山，山顶有一座高塔。台阶比我想的还要长。奇怪的是，谁也不着急。有人停下来歇一歇，也有人回头看看身后的城市。",
+   "看着他们，我忽然想到，往高处爬，也许并不是为了早点到达。",
+   "也许是为了回头看看，自己是怎样一步一步走过来的。",
+   "我还不会写字。可我觉得，一本空白的笔记本也有点像这些台阶。",
+   "起初，你只看得见第一页。不知不觉间，一页又一页，留下的都是你走过的时光。",
+   "现在，该轮到这本笔记本，来装下属于你的时光了。"
+  ]
+ }
+}

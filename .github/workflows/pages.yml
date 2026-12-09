@@ -32,6 +32,7 @@ jobs:
           python3 scripts/test-package-pages.py
           python3 scripts/package-pages.py
           python3 scripts/build-monjo.py
+          python3 scripts/build-notebooks.py
 
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5

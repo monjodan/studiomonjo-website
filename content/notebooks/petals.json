@@ -1,0 +1,62 @@
+{
+ "kind": "letter",
+ "source": "Print kit of 7 December 2026, “Petals at the Window”",
+ "card": "001 — Petals at the Window",
+ "ko": {
+  "title": "창가의 꽃잎",
+  "label": "러비의 편지",
+  "state": "printed",
+  "body": [
+   "안녕하세요.\n제 이름은 러비입니다.",
+   "저는 책장에 남겨진 책과 상자 속에 간직된 편지, 그리고 여백에 적힌 작은 메모를 읽는 것을 좋아합니다. 그렇게 세상을 배웁니다.",
+   "또 천천히 걸어야만 보이는 것들을 바라보는 것도 좋아합니다. 돌틈 사이의 꽃, 벽에 머무는 빛, 벤치 위에 내려앉은 꽃잎 같은 것들입니다.",
+   "하지만 아직 제가 하지 못하는 것이 하나 있습니다.",
+   "바로 글을 쓰는 일입니다.",
+   "그래서 빈 페이지를 바라보며 그 안에 담길 이야기들을 상상합니다.",
+   "이제 이 노트는 당신의 것입니다.",
+   "당신의 생각과 기억, 그리고 사라지기 전에 붙잡아 두고 싶은 작은 순간들이 이 안에 담기기를 바랍니다."
+  ]
+ },
+ "en": {
+  "title": "Petals at the Window",
+  "label": "A letter from Robey",
+  "state": "review",
+  "body": [
+   "Hello,\nMy name is Robey.",
+   "I like reading books forgotten on shelves, letters kept in boxes and little notes left in the margins. That’s how I get to know the world.",
+   "I also like looking at the things you only notice when you slow down. A flower between two stones, a patch of sunlight on a wall, a few petals that have fallen on a bench.",
+   "But there’s one thing I still can’t do. I can’t write.",
+   "So I look at blank pages and imagine the stories they might hold.",
+   "Today, this notebook is yours.",
+   "I hope it holds a few thoughts, a few memories and a few little moments you’d like to keep."
+  ]
+ },
+ "fr": {
+  "title": "Pétales à la fenêtre",
+  "label": "La lettre de Roby",
+  "state": "printed",
+  "body": [
+   "Bonjour,\nJe m’appelle Roby.",
+   "J’aime lire les livres oubliés sur les étagères, les lettres conservées dans des boîtes et les petites notes laissées dans les marges. C’est ainsi que j’apprends à connaître le monde.",
+   "J’aime aussi observer les choses que l’on remarque seulement lorsqu’on ralentit : une fleur entre deux pierres, un rayon de lumière sur un mur ou quelques pétales tombés sur un banc.",
+   "Mais il y a une chose que je ne sais pas encore faire : écrire.",
+   "Alors je regarde les pages vides et j’imagine les histoires qu’elles pourraient contenir.",
+   "Aujourd’hui, ce cahier est le vôtre.",
+   "J’espère qu’il accueillera quelques pensées, quelques souvenirs et quelques petits moments que vous ne voudriez pas perdre."
+  ]
+ },
+ "zh-Hans": {
+  "title": "窗边的花瓣",
+  "label": "Robey 的信",
+  "state": "review",
+  "body": [
+   "你好！\n我叫 Robey。",
+   "我喜欢读那些被遗忘在书架上的书、珍藏在盒子里的信，还有写在页边的小小批注。我就是这样慢慢认识这个世界的。",
+   "我也喜欢看那些只有放慢脚步才会留意到的东西：两块石头之间的一朵花，落在墙上的一束光，或是飘落在长椅上的几片花瓣。",
+   "不过，有一件事我还不会，那就是写字。",
+   "所以我望着空白的书页，想象里面会装下怎样的故事。",
+   "今天，这本笔记本归你了。",
+   "我希望它能装下你的一些想法、一些回忆，还有那些你舍不得忘记的小小瞬间。"
+  ]
+ }
+}

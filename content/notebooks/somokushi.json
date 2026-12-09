@@ -1,0 +1,136 @@
+{
+ "kind": "paper",
+ "source": "Paper card texts of 8 December 2026, 4-somokushi.txt",
+ "card": "4 Somokushi (Shikkoku black)",
+ "front": {
+  "place": "日本 静岡 · SHIZUOKA, JAPAN",
+  "name": "草木紙",
+  "latin": "Somokushi",
+  "maker": "特種東海製紙 · Tokushu Tokai Paper"
+ },
+ "ko": {
+  "title": "소모쿠시",
+  "label": "표지의 종이",
+  "state": "review",
+  "body": [
+   "이 표지는 소모쿠시(草木紙), ‘풀과 나무의 종이’입니다. 1926년부터 특수지를 만들어 온 일본의 도쿠슈 도카이 제지에서 ‘Kami Lab.’이라는 이름으로 만들었습니다. 종이를 디자인한 가미야마 히사테루는 이 한 장에서 산과 나무, 바위와 강이 있는 풍경이 보이기를 바랐습니다.",
+   "2026년 11월 타이베이에서 이 종이를 만났습니다. 이 검정은 칠흑(漆黑), 옻칠의 검은빛입니다. 앞면에 붙인 조각을 가까이 들여다보세요. 표면에 잔잔한 굴곡이 있습니다.",
+   "그래서 표지에는 아무것도 인쇄하지 않았습니다. 노트를 집으면 종이가 가장 먼저 느껴집니다.",
+   "노트는 서울에서 한 권씩 손으로 접고 실로 꿰맸습니다. 속지는 저희 노트에 늘 넣는 종이로, 만년필 잉크를 잘 받는 무지입니다."
+  ],
+  "facts": [
+   [
+    "표지",
+    "소모쿠시 草木紙 / 칠흑 漆黑 · 232 g/m²"
+   ],
+   [
+    "만든 곳",
+    "도쿠슈 도카이 제지 / 일본 시즈오카현"
+   ],
+   [
+    "속지",
+    "백색 무지 필기용지 · 105 g/m²"
+   ]
+  ]
+ },
+ "en": {
+  "title": "Somokushi",
+  "label": "The cover paper",
+  "state": "review",
+  "body": [
+   "This cover is Somokushi, 草木紙, literally “paper of grasses and trees”. It is made in Japan, under the name Kami Lab., by Tokushu Tokai Paper, whose speciality papers go back to 1926. Kamiyama Hisateru designed it to show a landscape: mountains, trees, rocks, rivers.",
+   "We found it in Taipei in November 2026. This black is called 漆黑, shikkoku: the black of lacquer. Look at the piece on the front: its surface rises and falls.",
+   "So we print nothing on it. The paper is the first thing you feel.",
+   "Each notebook is folded and sewn by hand in Seoul. Inside are the pages of all our notebooks: a blank paper that takes ink well."
+  ],
+  "facts": [
+   [
+    "Cover",
+    "Somokushi 草木紙 / Shikkoku black 漆黑 · 232 g/m²"
+   ],
+   [
+    "Made by",
+    "Tokushu Tokai Paper / Shizuoka, Japan"
+   ],
+   [
+    "Pages",
+    "Blank white writing paper · 105 g/m²"
+   ]
+  ]
+ },
+ "fr": {
+  "title": "Somokushi",
+  "label": "Le papier de la couverture",
+  "state": "review",
+  "body": [
+   "Cette couverture est en Somokushi, 草木紙, mot à mot « papier des herbes et des arbres ». Il est fabriqué au Japon, sous le nom Kami Lab., par Tokushu Tokai Paper, dont les papiers fins remontent à 1926. Kamiyama Hisateru y a voulu un paysage : montagnes, arbres, rochers, rivières.",
+   "Nous l’avons trouvé à Taipei, en novembre 2026. Ce noir s’appelle 漆黑, shikkoku : le noir de la laque. Regardez le morceau au recto : sa surface a du relief.",
+   "Nous n’imprimons donc rien dessus. C’est le papier que l’on sent en premier.",
+   "Chaque cahier est plié et cousu à la main, à Séoul. À l’intérieur, ce sont les pages de tous nos cahiers : un papier qui aime l’encre."
+  ],
+  "facts": [
+   [
+    "Couverture",
+    "Somokushi 草木紙 / Shikkoku 漆黑, noir · 232 g/m²"
+   ],
+   [
+    "Fabricant",
+    "Tokushu Tokai Paper / Shizuoka, Japon"
+   ],
+   [
+    "Pages",
+    "Papier à écrire blanc uni · 105 g/m²"
+   ]
+  ]
+ },
+ "zh-Hans": {
+  "title": "草木纸",
+  "label": "封面的纸",
+  "state": "review",
+  "body": [
+   "封面是一张草木纸（Somokushi）。它是日本特种东海制纸旗下 Kami Lab. 品牌的纸；这家公司的特种纸始于1926年。设计者神山久辉希望人们能在一张纸上看见山水：山、树、石、河。",
+   "2026年11月，我们在台北遇到了这张纸。这种黑叫“漆黑”，是黑漆的颜色。凑近看正面那片纸，就能看见纸面的起伏。",
+   "所以，封面上我们什么也没有印。拿起笔记本，最先感受到的就是这张纸。",
+   "每一本都在首尔手工折页、穿线缝成。内页是我们所有笔记本都用的纸：空白无格，很适合钢笔书写。"
+  ],
+  "facts": [
+   [
+    "封面",
+    "草木纸 Somokushi / 漆黑 · 232 g/m²"
+   ],
+   [
+    "纸厂",
+    "特种东海制纸 · 日本静冈"
+   ],
+   [
+    "内页",
+    "白色无格书写纸 · 105 g/m²"
+   ]
+  ]
+ },
+ "zh-Hant": {
+  "title": "草木紙",
+  "label": "封面的紙",
+  "state": "review",
+  "body": [
+   "封面是一張草木紙（Somokushi）。它是日本特種東海製紙旗下 Kami Lab. 品牌的紙；這家公司的特種紙始於1926年。設計者神山久輝希望人們能在一張紙上看見山水：山、樹、石、河。",
+   "2026年11月，我們在台北遇到了這張紙。這種黑叫「漆黑」，是黑漆的顏色。湊近看正面那片紙，就能看見紙面的起伏。",
+   "所以，封面上我們什麼也沒有印。拿起筆記本，最先感受到的就是這張紙。",
+   "每一本都在首爾手工摺頁、穿線縫成。內頁是我們所有筆記本都用的紙：空白無格，很適合鋼筆書寫。"
+  ],
+  "facts": [
+   [
+    "封面",
+    "草木紙 Somokushi / 漆黑 · 232 g/m²"
+   ],
+   [
+    "紙廠",
+    "特種東海製紙 · 日本靜岡"
+   ],
+   [
+    "內頁",
+    "白色無格書寫紙 · 105 g/m²"
+   ]
+  ]
+ }
+}

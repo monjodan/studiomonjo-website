@@ -1,0 +1,60 @@
+{
+ "kind": "letter",
+ "source": "Print kit of 7 December 2026, “Under the Tree”",
+ "card": "004 — Under the Tree",
+ "ko": {
+  "title": "나무 아래",
+  "label": "러비의 편지",
+  "state": "printed",
+  "body": [
+   "안녕하세요.\n제 이름은 러비입니다.",
+   "어느 오후, 나무 아래에 앉았습니다. 처음에는 떨어지는 나뭇잎을 하나씩 세고 있었습니다. 그런데 어느 순간부터는 세는 일을 잊어버렸습니다.",
+   "바람은 천천히 불고, 그림자는 조금씩 움직였습니다. 나뭇잎은 계속 떨어졌지만, 저는 시간이 얼마나 흘렀는지도 모른 채 그 자리에 앉아 있었습니다. 자리에서 일어났을 때는 해가 이미 많이 기울어 있었습니다.",
+   "아마 그날이 처음이었던 것 같습니다. 시간을 세지 않아도 괜찮다는 걸 알게 된 날.",
+   "저는 아직 글을 쓸 줄 모릅니다. 하지만 빈 노트도 그 오후를 닮았다고 생각합니다. 조용히 펼쳐 두기만 해도, 생각은 저마다의 속도로 천천히 찾아오니까요.",
+   "이제부터는 이 노트에서도 시간이 천천히 흘러가기를 바랍니다."
+  ]
+ },
+ "en": {
+  "title": "Under the Tree",
+  "label": "A letter from Robey",
+  "state": "review",
+  "body": [
+   "Hello,\nMy name is Robey.",
+   "One afternoon I sat down under a tree and watched the leaves fall. At first, I counted them.",
+   "Then I’m not quite sure what happened.",
+   "The wind blew gently. The shadows shifted. The leaves kept falling, but I’d forgotten to count them.",
+   "When I got up, the sun was already lower in the sky. I think it was the first time I’d ever lost track of time.",
+   "I still can’t write. But I like to think a blank notebook is a little like that afternoon. It invites us to slow down long enough for a few thoughts to settle on the page, all on their own.",
+   "Today, this notebook is yours. I hope time passes as gently here as it did under that tree."
+  ]
+ },
+ "fr": {
+  "title": "Sous l’arbre",
+  "label": "La lettre de Roby",
+  "state": "printed",
+  "body": [
+   "Bonjour,\nJe m’appelle Roby.",
+   "Un après-midi, je me suis assis sous un arbre. Je regardais les feuilles tomber. Au début, je les comptais.",
+   "Puis je ne sais plus très bien ce qui s’est passé.",
+   "Le vent soufflait doucement. Les ombres changeaient de place. Les feuilles continuaient de tomber, mais j’avais oublié de les compter.",
+   "Quand je me suis relevé, le soleil était déjà plus bas. Je crois que c’était la première fois que je perdais la notion du temps.",
+   "Je ne sais toujours pas écrire. Mais j’aime penser qu’un cahier vide ressemble un peu à cet après-midi. Il nous invite à ralentir assez longtemps pour que quelques pensées viennent s’y déposer, sans qu’on les appelle.",
+   "Aujourd’hui, ce cahier est le vôtre. J’espère que le temps y passera aussi doucement que sous cet arbre."
+  ]
+ },
+ "zh-Hans": {
+  "title": "树下",
+  "label": "Robey 的信",
+  "state": "review",
+  "body": [
+   "你好！\n我叫 Robey。",
+   "有一天下午，我坐在一棵树下，看叶子一片片落下来。起初，我还数着它们。",
+   "后来是怎么回事，我也说不清了。",
+   "风轻轻地吹，影子慢慢地挪。叶子还在落，可我已经忘了数。",
+   "等我站起来，太阳已经低了许多。我想，那是我第一次忘了时间。",
+   "我还是不会写字。可我觉得，一本空白的笔记本有点像那个下午。它让人慢下来。过一会儿，都不用去想，就有几个念头自己落在纸上。",
+   "今天，这本笔记本归你了。希望时间在这里流过，也像在那棵树下一样轻缓。"
+  ]
+ }
+}
