@@ -9,6 +9,7 @@ Robey Notebooks
   namsan.svg        https://studiomonjo.com/n/namsan/               Namsan · 남산
   coex.svg          https://studiomonjo.com/n/coex/                 The COEX library · 별마당도서관
   jamsil.svg        https://studiomonjo.com/n/jamsil/               Seokchon Lake · 석촌호수
+  wall.svg          https://studiomonjo.com/n/wall/                 The fortress wall · 한양도성
   gwanghwamun.svg   https://studiomonjo.com/n/gwanghwamun/          Christmas at Gwanghwamun · 광화문의 크리스마스
   rice-cake.svg     https://studiomonjo.com/n/rice-cake/            The Last Rice Cake · 마지막 떡 한 점
   ink-dried.svg     https://studiomonjo.com/n/ink-dried/            While the Ink Dried · 먹이 마르는 동안

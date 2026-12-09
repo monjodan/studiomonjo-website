@@ -19,11 +19,7 @@
     "robey": {"name": "Robey Notebooks", "short": "Robey", "page": "robey"},
     "paper": {"name": "Unique and Limited editions", "short": "Editions", "page": "editions"}
   },
-  "shown_without_a_page": {
-    "robey": {
-      "wall": "The fortress wall. Jordan, 10 December 2026: no page for this one."
-    }
-  },
+  "shown_without_a_page": {},
   "notebooks": [
     {
       "code": "namsan", "line": "robey", "status": "on sale", "sold": "Naver shop, our table",
@@ -47,6 +43,15 @@
       "picture": "jamsil.webp",
       "alt": "Robey sits on a wooden deck by the lake, looking across the water at a very tall tower.",
       "where": "서울 · SEOUL · 2026"
+    },
+    {
+      "code": "wall", "line": "robey", "status": "on sale", "sold": "our table, Instagram",
+      "name": "The fortress wall", "name_ko": "한양도성", "site": "wall", "sheet": null,
+      "picture": "wall.webp",
+      "alt": "Robey sits on the old fortress wall with a sketchbook on his knees, the city of small houses below and Namsan tower far off.",
+      "where": "서울 · SEOUL · 2026",
+      "format": "A6 landscape, the sketch notebook",
+      "note": "The fortress wall: Korean and French are the insert’s own words. The English title “As I See It”, the English letter and the Chinese are new."
     },
     {
       "code": "gwanghwamun", "line": "robey", "status": "not on the website yet", "sold": null,

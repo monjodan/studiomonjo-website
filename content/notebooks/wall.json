@@ -1,0 +1,57 @@
+{
+ "kind": "letter",
+ "source": "Insert of the landscape notebook, Jordan’s text of 16 October 2026 (Stories/Sketch_Insert_FR-KO.txt)",
+ "card": "A6 landscape insert · Comme je la vois",
+ "ko": {
+  "title": "러비, 그림을 배우다",
+  "label": "러비의 편지",
+  "state": "approved",
+  "body": [
+   "안녕하세요.\n제 이름은 러비입니다.",
+   "그림을 배우고 싶습니다. 그런데 그린다는 게 무엇인지 아직 잘 모르겠습니다. 보이는 것을 그대로 옮겨야 하는 걸까요. 그렇다면 어떻게 해야 할까요. 저는 당신과 같은 것을 보고 있을까요. 색은 모두에게 같은 색일까요.",
+   "오래된 담 위에 앉아 도시를 바라봅니다. 창문마다 하나의 삶을 상상합니다. 누군가는 밥을 먹고, 누군가는 춤을 추고, 누군가는 저처럼 창밖을 봅니다. 그 사람들도 제가 알아차린 것을 알아차릴까요.",
+   "저는 도시를 제가 보는 대로 그리려 합니다. 당신이 보는 도시와는 다를지도 모릅니다. 하지만 그림이란 어쩌면 그런 것인지도 모르겠습니다. 다른 사람이 보는 것이 아니라, 내가 본 것을 남기는 일.",
+   "저는 아직 글을 쓸 줄 모르고, 그림도 서툽니다. 그래도 언젠가는 저도 그림 그리는 사람이 될 수 있을지 모릅니다.",
+   "이제 이 노트는 당신의 것입니다. 당신이 보는 도시는 어떤 모습일지, 궁금합니다."
+  ]
+ },
+ "en": {
+  "title": "As I See It",
+  "label": "A letter from Robey",
+  "state": "review",
+  "body": [
+   "Hello,\nMy name is Robey.",
+   "I want to learn to draw. I’m not sure what it means yet. Do I need to reproduce exactly what I see? And how? Do I see the same thing as you? Are the colours the same for everyone?",
+   "Sitting on an old wall, I look at the city. Behind every window I imagine a life. Someone is eating. Someone is dancing. Someone is looking out, like me. Do they notice what I notice?",
+   "I will draw the city as I see it. It may not look like yours. But maybe that’s what drawing is for: keeping what we see, not what other people see.",
+   "I still don’t know how to write, and I can barely draw. But one day, who knows, maybe I can become an artist too.",
+   "Today, this notebook is yours. I’d like to know what the city looks like, seen by you."
+  ]
+ },
+ "fr": {
+  "title": "Comme je la vois",
+  "label": "La lettre de Roby",
+  "state": "approved",
+  "body": [
+   "Bonjour,\nJe m’appelle Roby.",
+   "Je voudrais apprendre à dessiner. Je ne sais pas encore ce que cela veut dire. Faut-il reproduire exactement ce que l’on voit ? Et comment ? Est-ce que je vois la même chose que vous ? Les couleurs sont-elles les mêmes pour tout le monde ?",
+   "Assis sur un vieux mur, je regarde la ville. Derrière chaque fenêtre, j’imagine une vie. Quelqu’un mange. Quelqu’un danse. Quelqu’un regarde dehors, comme moi. Remarquent-ils ce que je remarque ?",
+   "Je vais dessiner la ville comme je la vois. Elle ne ressemblera peut-être pas à la vôtre. Mais c’est peut-être à cela que sert le dessin : garder ce que nous voyons, et non ce que les autres voient.",
+   "Je ne sais toujours pas écrire, et je dessine à peine. Mais un jour, qui sait, je serai peut-être un artiste, moi aussi.",
+   "Aujourd’hui, ce carnet est le vôtre. J’aimerais savoir à quoi ressemble la ville, vue par vous."
+  ]
+ },
+ "zh-Hans": {
+  "title": "我眼中的城市",
+  "label": "Robey 的信",
+  "state": "review",
+  "body": [
+   "你好！\n我叫 Robey。",
+   "我想学画画。可是，画画到底是什么，我还不太明白。是要把看到的东西原样画下来吗？那又该怎么画呢？我看到的，和你看到的一样吗？颜色对每个人来说，都是同一种颜色吗？",
+   "我坐在一堵老墙上，望着这座城市。每一扇窗后面，我都想象着一种生活。有人在吃饭，有人在跳舞，有人像我一样望着窗外。他们会留意到我留意到的东西吗？",
+   "我要照我看到的样子来画这座城市。它也许和你眼中的城市不一样。不过，画画也许就是为了这个：留下我们自己看到的，而不是别人看到的。",
+   "我还不会写字，画也画得不好。可是说不定有一天，我也能成为一个画画的人。",
+   "现在，这本笔记本是你的了。我很想知道，在你眼里，这座城市是什么样子。"
+  ]
+ }
+}

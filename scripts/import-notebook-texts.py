@@ -8,12 +8,15 @@ content/notebooks/<code>.json. Run it again when a card's words change:
 
     python3 scripts/import-notebook-texts.py            # writes the files and says what it found
     python3 scripts/import-notebook-texts.py --pictures # also cuts the paintings and the paper pieces (needs Pillow and pdftoppm)
+    python3 scripts/import-notebook-texts.py --pictures wall   # only that notebook's picture
 
 Nothing here is published by itself: scripts/build-notebooks.py makes the pages.
 
 Where the words come from (9 December 2026):
   Robey, eight letters   Print Layouts/Robey/Winter editions — production print kit — 2026-12-07/Start here.html
   Robey, Jamsil          Print Layouts/Robey/Story Card/Jamsil — … /source/*.py (the card he called "perfect" on 2 December)
+  Robey, fortress wall   Stories/Sketch_Insert_FR-KO.txt: the landscape notebook's insert, French and Korean in Jordan's
+                         words of 16 October. Its English and Chinese are kept by hand in content/notebooks/wall.json.
   Paper notebooks        Print Layouts/Studio Monjo/Paper Card/Paper cards — multilingual reprints — 2026-12-08/source/texts
 
 Three papers have no card yet (10 December 2026): baegunji-200, linen-red and leather. Their words were written
@@ -35,6 +38,8 @@ PICTURES = ROOT / 'media' / 'web' / 'monjo' / 'n'
 DRIVE = Path.home() / 'Library/CloudStorage/GoogleDrive-jordan@studiomonjo.com/Shared drives/Studio Monjo — Operations/03 Products/Notebooks/Print Layouts'
 KIT = DRIVE / 'Robey' / 'Winter editions — production print kit — 2026-12-07'
 JAMSIL = DRIVE / 'Robey' / 'Story Card'
+SKETCH = DRIVE.parent / 'Stories' / 'Sketch_Insert_FR-KO.txt'
+SKETCH_COVERS = KIT / 'Notebook covers' / 'Sketch — landscape — two painting-only covers.pdf'
 PAPERS = DRIVE / 'Studio Monjo' / 'Paper Card' / 'Paper cards — multilingual reprints — 2026-12-08' / 'source'
 
 # the name in the print kit -> the notebook's code, and how far each language has got.
@@ -118,6 +123,26 @@ def jamsil():
     return {'jamsil': letter}
 
 
+def wall():
+    """The landscape notebook: Robey on the old fortress wall. Korean and French as printed on its insert."""
+    text = SKETCH.read_text(encoding='utf-8')
+    french = text.split('FRANÇAIS — PAGE 2', 1)[1].split('한국어 — PAGE 3', 1)[0]
+    korean = text.split('한국어 — PAGE 3', 1)[1]
+    file = OUT / 'wall.json'
+    kept = json.loads(file.read_text(encoding='utf-8')) if file.is_file() else {}
+    letter = {'kind': 'letter', 'source': 'Insert of the landscape notebook, Jordan’s text of 16 October 2026 (Stories/Sketch_Insert_FR-KO.txt)',
+              'card': 'A6 landscape insert · Comme je la vois'}
+    for lang, title, body in (('ko', '러비, 그림을 배우다', korean), ('fr', 'Comme je la vois', french)):
+        lines = [line.strip() for line in body.strip().splitlines() if line.strip()]
+        # his own words, so approved; the greeting is two lines of one paragraph, as on every letter
+        letter[lang] = {'title': title, 'label': LABEL[lang], 'state': 'approved', 'body': [lines[0] + '\n' + lines[1]] + lines[2:]}
+    ordered = {k: letter[k] for k in ('kind', 'source', 'card', 'ko')}
+    for lang in ('en', 'fr', 'zh-Hans'):
+        if lang in letter or lang in kept:
+            ordered[lang] = letter.get(lang) or kept[lang]
+    return {'wall': ordered}
+
+
 def papers():
     found = {}
     for path in sorted((PAPERS / 'texts').glob('*.txt')):
@@ -160,12 +185,22 @@ def trimmed(image, pad=0.035):
     return image.crop((max(0, box[0] - air), max(0, box[1] - air), min(image.width, box[2] + air), min(image.height, box[3] + air)))
 
 
-def pictures():
+def pictures(only=()):
     from PIL import Image
     PICTURES.mkdir(parents=True, exist_ok=True)
     names = {code: folder for code, _, folder in LETTERS.values()} | {'jamsil': '005 — Jamsil'}
     with tempfile.TemporaryDirectory() as scratch:
+        if not only or 'wall' in only:
+            # the landscape cover sheet carries the painting twice, one above the other: the upper one
+            subprocess.run(['pdftoppm', '-r', '400', '-png', '-f', '1', '-l', '1', '-singlefile', str(SKETCH_COVERS), f'{scratch}/wall'], check=True)
+            sheet = Image.open(f'{scratch}/wall.png')
+            image = trimmed(sheet.crop((0, 0, sheet.width, sheet.height // 2)))
+            image.thumbnail((1500, 1100), Image.LANCZOS)
+            image.save(PICTURES / 'wall.webp', quality=84, method=6)
+            print(f'  painting  wall.webp  {image.width} × {image.height}')
         for code, name in sorted(names.items()):
+            if only and code not in only:
+                continue
             sheet = KIT / 'A6 artwork prints' / f'{name}.pdf'
             subprocess.run(['pdftoppm', '-r', '300', '-png', '-f', '1', '-l', '1', '-singlefile', str(sheet), f'{scratch}/{code}'], check=True)
             image = trimmed(Image.open(f'{scratch}/{code}.png'))
@@ -173,7 +208,7 @@ def pictures():
             image.save(PICTURES / f'{code}.webp', quality=84, method=6)
             print(f'  painting  {code}.webp  {image.width} × {image.height}')
     for piece in sorted((PAPERS / 'specimens').glob('*.png')):
-        if piece.stem == 'seal':
+        if piece.stem == 'seal' or (only and piece.stem not in only):
             continue
         image = Image.open(piece)
         image.thumbnail((900, 900), Image.LANCZOS)
@@ -183,18 +218,18 @@ def pictures():
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument('--pictures', action='store_true', help='also cut the paintings and the paper pieces')
+    parser.add_argument('--pictures', nargs='*', metavar='CODE', help='also cut the paintings and the paper pieces; with codes, only those')
     args = parser.parse_args()
     if not KIT.is_dir():
         sys.exit(f'The shared drive is not there: {KIT}')
     OUT.mkdir(parents=True, exist_ok=True)
-    found = {**kit_letters(), **jamsil(), **papers()}
+    found = {**kit_letters(), **jamsil(), **wall(), **papers()}
     for code, words in sorted(found.items()):
         (OUT / f'{code}.json').write_text(json.dumps(words, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
         langs = [k for k in words if isinstance(words[k], dict) and 'body' in words[k]]
         print(f'{code:12} {words["kind"]:7} {", ".join(f"{l} ({words[l]['state']})" for l in langs)}')
-    if args.pictures:
-        pictures()
+    if args.pictures is not None:
+        pictures(tuple(args.pictures))
 
 
 if __name__ == '__main__':
