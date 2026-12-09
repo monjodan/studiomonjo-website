@@ -30,14 +30,16 @@
       "name": "Namsan", "name_ko": "남산", "site": "namsan", "sheet": "Robey Édition 006",
       "picture": "namsan.webp",
       "alt": "Robey climbs a long flight of steps towards the tower on Namsan.",
-      "where": "서울 · SEOUL · 2026"
+      "where": "서울 · SEOUL · 2026",
+      "note": "Namsan: a new English letter was saved in Stories on 10 December, kept “for now”. The page still shows the earlier letter in all four languages."
     },
     {
       "code": "coex", "line": "robey", "status": "on sale", "sold": "Naver shop, our table",
       "name": "The COEX library", "name_ko": "별마당도서관", "site": "coex", "sheet": "Robey Édition 003",
       "picture": "coex.webp",
       "alt": "Robey sits reading at the foot of a tall curved wall of books, beside a small lamp.",
-      "where": "서울 · SEOUL · 2026"
+      "where": "서울 · SEOUL · 2026",
+      "note": "The COEX library: Jordan chose a new English letter on 10 December. It exists in English only, so the page still shows the earlier letter in all four languages."
     },
     {
       "code": "jamsil", "line": "robey", "status": "on sale", "sold": "Naver shop, our table",
