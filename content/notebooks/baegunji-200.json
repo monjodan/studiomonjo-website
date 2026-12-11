@@ -1,31 +1,31 @@
 {
  "kind": "paper",
- "source": "Written for this page on 10 December 2026 from the In the Paper receipt of 30 November (one sheet, 200 g/m²). The maker is not confirmed and is not named.",
- "card": "no card yet",
+ "source": "Studio Monjo illustrated card, 11 December 2026. Hanji House, project 322, identifies the range. Chunyang P&B lists the 200 g/m² paper and the history of its Wanju mill.",
+ "card": "Pure Cloud 200",
  "front": {
-  "place": "한국 · KOREA",
-  "name": "백운지",
-  "latin": "Baegunji",
-  "maker": "200 g/m²"
+  "place": "한국 완주 · WANJU, KOREA",
+  "name": "순수운용지",
+  "latin": "Pure Cloud",
+  "maker": "천양피앤비 · Chunyang P&B"
  },
  "ko": {
-  "title": "백운지",
+  "title": "순수운용지",
   "label": "표지의 종이",
   "state": "review",
   "body": [
-   "이 표지는 백운지입니다. 저희가 쓰는 두 가지 백운지 가운데 더 두꺼운 쪽으로, 200 g/m²입니다.",
-   "2026년 11월 서울에서 찾았습니다.",
-   "표지에는 아무것도 인쇄하지 않았습니다. 노트를 집으면 종이가 가장 먼저 느껴집니다.",
-   "노트는 서울에서 한 권씩 손으로 접고 실로 꿰맸습니다. 속지는 저희 노트에 늘 넣는 종이로, 만년필 잉크를 잘 받는 무지입니다."
+   "흰 종이에 흰 선을 그리려면 어떻게 해야 할까요?",
+   "노트 표지에 빛을 비스듬히 비춰 보세요. 살짝 솟은 흰 섬유 한 올이 가느다란 그림자를 드리웁니다. 그 한 올을 카드 앞면에 옮겨 그렸습니다.",
+   "1982년 전북 완주에 한지 공장 천양제지가 문을 열었습니다. 그 뒤를 이은 천양피앤비가 완주군 소양면에서 기계로 떠낸 순수운용지를 이 노트의 표지로 골랐습니다.",
+   "서울에서 한 권씩 손으로 접고 실로 꿰맸습니다. 매끈한 속지 위로 펜이 부드럽게 움직입니다."
   ],
   "facts": [
    [
     "표지",
-    "백운지 · 200 g/m²"
+    "순수운용지 · 200 g/m²"
    ],
    [
-    "찾은 곳",
-    "한국 서울"
+    "만든 곳",
+    "천양피앤비 · 한국 완주"
    ],
    [
     "속지",
@@ -34,23 +34,23 @@
   ]
  },
  "en": {
-  "title": "Baegunji",
+  "title": "Pure Cloud",
   "label": "The cover paper",
   "state": "review",
   "body": [
-   "This cover is Baegunji, a hanji. Of our two Baegunji papers it is the heavier: 200 g/m².",
-   "We found it in Seoul in November 2026.",
-   "We print nothing on it. The paper is the first thing you feel.",
-   "Each notebook is folded and sewn by hand in Seoul. Inside are the pages of all our notebooks: a blank paper that takes ink well."
+   "How do you draw a white line on white paper?",
+   "Let the light fall across the cover from one side. A single white fibre rises just enough to cast a fine shadow. That’s the fibre I painted on the front of your card.",
+   "In 1982, Chunyang Paper opened a mill in Wanju County to make hanji, Korea’s traditional paper. Chunyang P&B carries on that work in Soyang, in the same county. For this cover I chose Pure Cloud, a hanji made on the mill’s paper machine.",
+   "In Seoul, I fold and sew each notebook by hand. The pages are smooth, so your pen glides over them."
   ],
   "facts": [
    [
     "Cover",
-    "Baegunji · 200 g/m²"
+    "Pure Cloud · 200 g/m²"
    ],
    [
-    "Found in",
-    "Seoul, Korea"
+    "Made by",
+    "Chunyang P&B · Wanju, Korea"
    ],
    [
     "Pages",
@@ -59,23 +59,23 @@
   ]
  },
  "fr": {
-  "title": "Baegunji",
+  "title": "Pure Cloud",
   "label": "Le papier de la couverture",
   "state": "review",
   "body": [
-   "Cette couverture est en Baegunji, un hanji. De nos deux Baegunji, c’est le plus épais : 200 g/m².",
-   "Nous l’avons trouvé à Séoul en novembre 2026.",
-   "Nous n’imprimons rien dessus. C’est le papier que l’on sent en premier.",
-   "Chaque cahier est plié et cousu à la main, à Séoul. À l’intérieur, ce sont les pages de tous nos cahiers : un papier qui aime l’encre."
+   "Comment tracer une ligne blanche sur du papier blanc ?",
+   "Tenez la couverture à la lumière rasante. Une fibre blanche dépasse à peine du papier et dessine une ombre fine. C’est cette fibre que j’ai peinte au recto de votre carte.",
+   "En 1982, la papeterie Chunyang a ouvert ses portes à Wanju, en Corée, pour y fabriquer du hanji, le papier traditionnel coréen. Chunyang P&B perpétue ce savoir-faire à Soyang, dans le même district. Pour la couverture de ce cahier, j’ai choisi Pure Cloud, un hanji que la papeterie fabrique à la machine.",
+   "À Séoul, je plie et je couds chaque cahier à la main. La plume glisse doucement sur les pages lisses."
   ],
   "facts": [
    [
     "Couverture",
-    "Baegunji · 200 g/m²"
+    "Pure Cloud · 200 g/m²"
    ],
    [
-    "Trouvé à",
-    "Séoul, Corée"
+    "Fabricant",
+    "Chunyang P&B · Wanju, Corée"
    ],
    [
     "Pages",
@@ -84,23 +84,23 @@
   ]
  },
  "zh-Hans": {
-  "title": "백운지 Baegunji",
+  "title": "순수운용지 Pure Cloud",
   "label": "封面的纸",
   "state": "review",
   "body": [
-   "封面用的是 백운지（Baegunji），一种韩纸。在我们用的两种 Baegunji 里，这一种更厚：200 g/m²。",
-   "我们于 2026 年 11 月在首尔找到它。",
-   "封面上我们什么也没有印。拿起笔记本，最先感受到的就是这张纸。",
-   "每一本都在首尔手工折页、穿线缝成。内页是我们所有笔记本都用的纸：空白无格，很适合钢笔书写。"
+   "怎样在白纸上画一条白线？",
+   "让光从一侧斜斜地照在笔记本的封面上。一缕白色纤维微微隆起，投下一道细细的影子。我把这缕纤维画在了卡片的正面。",
+   "1982 年，天阳造纸在韩国全罗北道完州郡开办了一家韩纸厂。如今，Chunyang P&B 在完州郡所阳面延续着这门手艺。我为这本笔记本选的封面纸，正是厂里用机器抄制的韩纸「순수운용지」（Pure Cloud）。",
+   "在首尔，我亲手为每一本笔记本折页、穿线、装订。内页细腻平滑，笔尖在纸上轻轻滑过。"
   ],
   "facts": [
    [
     "封面",
-    "백운지 Baegunji · 200 g/m²"
+    "순수운용지 Pure Cloud · 200 g/m²"
    ],
    [
-    "发现于",
-    "韩国首尔"
+    "纸厂",
+    "Chunyang P&B · 韩国完州"
    ],
    [
     "内页",
@@ -109,23 +109,23 @@
   ]
  },
  "zh-Hant": {
-  "title": "백운지 Baegunji",
+  "title": "순수운용지 Pure Cloud",
   "label": "封面的紙",
   "state": "review",
   "body": [
-   "封面用的是 백운지（Baegunji），一種韓紙。在我們用的兩種 Baegunji 裡，這一種更厚：200 g/m²。",
-   "我們於 2026 年 11 月在首爾找到它。",
-   "封面上我們什麼也沒有印。拿起筆記本，最先感受到的就是這張紙。",
-   "每一本都在首爾手工摺頁、穿線縫成。內頁是我們所有筆記本都用的紙：空白無格，很適合鋼筆書寫。"
+   "怎麼在白紙上畫一條白線？",
+   "讓光從一側斜斜地照在筆記本的封面上。一縷白色纖維微微隆起，投下一道細細的影子。我把這縷纖維畫在了卡片的正面。",
+   "1982 年，天陽造紙在韓國全羅北道完州郡開了一家韓紙廠。如今，Chunyang P&B 在完州郡所陽面延續著這門手藝。我為這本筆記本挑的封面紙，正是廠裡用機器抄製的韓紙「순수운용지」（Pure Cloud）。",
+   "在首爾，我親手為每一本筆記本摺頁、穿線、裝訂。內頁細緻平滑，筆尖在紙上輕輕滑過。"
   ],
   "facts": [
    [
     "封面",
-    "백운지 Baegunji · 200 g/m²"
+    "순수운용지 Pure Cloud · 200 g/m²"
    ],
    [
-    "發現於",
-    "韓國首爾"
+    "紙廠",
+    "Chunyang P&B · 韓國完州"
    ],
    [
     "內頁",

@@ -20,7 +20,7 @@ Robey Notebooks
 Unique and Limited editions
   hanji.svg         https://studiomonjo.com/n/hanji/                Hanji · 한지
   baegunji-170.svg  https://studiomonjo.com/n/baegunji-170/         Baegunji 170 · 백운지 170
-  baegunji-200.svg  https://studiomonjo.com/n/baegunji-200/         Baegunji 200 · 백운지 200
+  baegunji-200.svg  https://studiomonjo.com/n/baegunji-200/         Pure Cloud 200 · 순수운용지 200
   tea.svg           https://studiomonjo.com/n/tea/                  Tea Paper · 滌煩紙
   coffee.svg        https://studiomonjo.com/n/coffee/               Coffee Paper · 醇·萃
   somokushi.svg     https://studiomonjo.com/n/somokushi/            Somokushi · 草木紙
