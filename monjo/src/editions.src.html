@@ -5,7 +5,8 @@
 /*SHARED_CSS*/
 /* Unique and Limited editions (26 November: the paper notebooks, A5 only; limited editions join them when they are finished).
    Five covers, each one bare paper from one maker. For each: a piece of the sheet, large; who made it and where;
-   what the maker says, said as the maker's account; the facts. The notebooks themselves are not photographed yet. */
+   what the maker says, said as the maker's account; the facts. Hanji, Baegunji (white) and Somokushi are photographed
+   (7 December); Tea and Coffee still show the maker's colour sample and a render. */
 .two{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(24px,5vw,76px);align-items:start}
 .rev > :first-child{order:2}
 .have{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,5vw,80px);align-items:start}
@@ -24,13 +25,6 @@
 .thumbs button[aria-pressed=true]{opacity:1;border-color:var(--paper)}
 .thumbs img{display:block;width:100%;height:100%;object-fit:cover}
 .strips{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(6px,1vw,14px)}
-.sw{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));aspect-ratio:3/4}
-.sw span{display:flex;align-items:flex-end;justify-content:center;padding-bottom:14px}
-.sw b{font:400 12px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:rgba(22,36,63,.62)}
-.strips .sw{aspect-ratio:3/5}
-.strips .sw span{padding:0}
-.strips .sw b{display:none}
-.sheet.solo{grid-template-columns:minmax(0,3fr) minmax(0,2fr)}
 .strips a{display:block;min-width:0;text-decoration:none}
 .strips img{display:block;width:100%;height:auto;aspect-ratio:3/5;object-fit:cover;transition:transform 1.1s cubic-bezier(.2,.6,.2,1)}
 .strips a:hover img{transform:scale(1.03)}
@@ -75,11 +69,11 @@
       <p class="p">Each cover is one paper, from one maker. Inside are the same blank pages as in all our notebooks, folded and sewn by hand in Seoul. These are made in Standard size, A5.</p>
     </div>
     <nav class="strips" aria-label="The five papers">
-      <a href="#hanji"><div><img src="photo/paper-hanji.jpg" alt="A piece of ivory hanji: long pale fibres run through the sheet."></div><span>Hanji</span></a>
-      <a href="#baegunji"><div><div class="sw" role="img" aria-label="Three plain swatches side by side: white, ivory and grey."><span style="background:#f6f5f1"><b>White</b></span><span style="background:#ece4d0"><b>Ivory</b></span><span style="background:#b7b8b8"><b>Grey</b></span></div></div><span>Baegunji</span></a>
+      <a href="#hanji"><div><img src="photo/paper-hanji.jpg" alt="The hanji cover, close: a cream sheet with thin brown fibres curling through it."></div><span>Hanji</span></a>
+      <a href="#baegunji"><div><img src="photo/paper-baegunji.jpg" alt="The white Baegunji cover, close: long bright threads lie in the sheet and catch the light."></div><span>Baegunji</span></a>
       <a href="#tea"><div><img src="photo/paper-tea.jpg" alt="A sample of a dark olive green paper with a fine grain."></div><span>Tea Paper</span></a>
       <a href="#coffee"><div><img src="photo/paper-coffee.jpg" alt="A sample of a dark brown paper with a slanting grain."></div><span>Coffee Paper</span></a>
-      <a href="#somokushi"><div><img src="photo/paper-somokushi.jpg" alt="A piece of charcoal black paper with an uneven, stony surface."></div><span>Somokushi</span></a>
+      <a href="#somokushi"><div><img src="photo/paper-somokushi.jpg" alt="The Somokushi cover, close: a charcoal black surface, finely pebbled."></div><span>Somokushi</span></a>
     </nav>
   </div>
 </section>
@@ -87,8 +81,8 @@
 <section class="band paper" id="hanji">
   <div class="wrap two">
     <div class="sheet">
-      <figure class="ph piece"><img src="photo/paper-hanji.jpg" alt="A piece of ivory hanji: long pale fibres run through the sheet." loading="lazy"><figcaption>A piece of the sheet, from a photograph.</figcaption></figure>
-      <figure class="ph stand"><img src="img/nb-paper-hanji.webp" alt="A notebook with a bare Hanji cover, standing a little turned. A render." loading="lazy"><figcaption>The notebook: a render, until it is photographed.</figcaption></figure>
+      <figure class="ph piece"><img src="photo/paper-hanji.jpg" alt="The hanji cover, close: a cream sheet with thin brown fibres curling through it." loading="lazy"><figcaption>The cover, close.</figcaption></figure>
+      <figure class="ph stand"><img src="photo/cover-hanji.webp" alt="A notebook with a bare hanji cover, seen from above: cream paper, rounded corners and a tan thread along the spine." loading="lazy"><figcaption>The notebook.</figcaption></figure>
     </div>
     <div class="tell">
       <p class="eye">Jeonju, Korea · Chunyang P&B</p>
@@ -111,8 +105,9 @@
 </section>
 <section class="band paper" id="baegunji">
   <div class="wrap two">
-    <div class="sheet solo">
-      <figure class="ph piece"><div class="sw" role="img" aria-label="Three plain swatches side by side: white, ivory and grey."><span style="background:#f6f5f1"><b>White</b></span><span style="background:#ece4d0"><b>Ivory</b></span><span style="background:#b7b8b8"><b>Grey</b></span></div><figcaption>The three colours as plain swatches, until the sheets are photographed.</figcaption></figure>
+    <div class="sheet">
+      <figure class="ph piece"><img src="photo/paper-baegunji.jpg" alt="The white Baegunji cover, close: long bright threads lie in the sheet and catch the light." loading="lazy"><figcaption>The cover in white, close.</figcaption></figure>
+      <figure class="ph stand"><img src="photo/cover-baegunji.webp" alt="A notebook with a bare white Baegunji cover, seen from above: long bright threads run down the sheet." loading="lazy"><figcaption>The notebook, in white.</figcaption></figure>
     </div>
     <div class="tell">
       <p class="eye">Jeonju, Korea · Gogam Hanji & Paper</p>
@@ -186,8 +181,8 @@
 <section class="band paper" id="somokushi">
   <div class="wrap two">
     <div class="sheet">
-      <figure class="ph piece"><img src="photo/paper-somokushi.jpg" alt="A piece of charcoal black paper with an uneven, stony surface." loading="lazy"><figcaption>A piece of the sheet, from a photograph.</figcaption></figure>
-      <figure class="ph stand"><img src="img/nb-paper-somokushi.webp" alt="A notebook with a bare Somokushi cover, standing a little turned. A render." loading="lazy"><figcaption>The notebook: a render, until it is photographed.</figcaption></figure>
+      <figure class="ph piece"><img src="photo/paper-somokushi.jpg" alt="The Somokushi cover, close: a charcoal black surface, finely pebbled." loading="lazy"><figcaption>The cover, close.</figcaption></figure>
+      <figure class="ph stand"><img src="photo/cover-somokushi.webp" alt="A notebook with a bare black Somokushi cover, seen from above: a pale thread shows along the spine." loading="lazy"><figcaption>The notebook.</figcaption></figure>
     </div>
     <div class="tell">
       <p class="eye">Shizuoka, Japan · Tokushu Tokai Paper</p>
@@ -241,12 +236,12 @@
       <summary>About this prototype</summary>
       <ul>
         <li>26 November: this page is now “Unique and Limited editions”, as Jordan named the section. It holds the paper notebooks, made in A5 (Standard) only; Robey is A6 only. The limited editions join them when he has finished them: the line under “Limited editions” is mine.</li>
-        <li>Baegunji is the second hanji he asked for (170 g/m², three colours). Its words come from the paper card written on 26 November; “three generations” is the maker's account. No sheet is photographed, so the three colours are plain swatches and their exact tones are my guess. Whether it is a hanji in the strict sense is not established: the seller calls the family 인견한지 and does not publish the fibres.</li>
-        <li>No photograph exists yet of a notebook with one of these covers. The large pictures are pieces of the sheets: hanji and Somokushi are cut from photographs of the real sheets, Tea and Coffee are the maker's printed colour samples. The small notebooks are renders that use those same pieces.</li>
+        <li>Baegunji is the second hanji he asked for (170 g/m², three colours). Its words come from the paper card written on 26 November; “three generations” is the maker's account. Only the white is photographed; ivory and grey are named, not shown. Whether it is a hanji in the strict sense is not established: the seller calls the family 인견한지 and does not publish the fibres.</li>
+        <li>12 December: Hanji, Baegunji and Somokushi now show Jordan's photographs of 7 December (L1002156, L1002157, L1002158 in his Photos library): the large picture is a piece of the cover at close range, the small one is the notebook cut out of its navy paper (make_papers.py; nothing recoloured). Cream with brown fibres is the hanji and white with long threads the Baegunji: Jordan confirmed it on 12 December, and chose the cut-out over the photograph left on its navy paper, after seeing the Hanji both ways. Whether the white one is Gogam's 170 g/m² or Chunyang's Pure Cloud 200 is not established either. Tea and Coffee are not photographed: the maker's printed colour sample and a render, as before.</li>
         <li>The hanji text is the one Jordan chose on 16 November. The three other texts are the drafts written for the paper cards, with every claim of the maker kept as the maker's account. Two sentences that speak of the card itself were left out.</li>
         <li>Still open, from the paper checks: the weights of the three sheets bought in Taipei, his own reason for choosing each, whether flecks show, Jeonju or Wanju for the hanji, and whether the makers agree to be named.</li>
         <li>No price is shown: ₩28,000 and ₩32,000 are both on file and neither is decided. The card is a design; none is printed.</li>
-        <li>Photographs to make: each notebook standing and lying on the navy cloth; each cover in low side light; the torn edge of each sheet, close; a hand holding each; the card beside its notebook.</li>
+        <li>Photographs still to make: the Tea and Coffee notebooks; Baegunji in ivory and grey; each notebook standing; each cover in low side light; the torn edge of each sheet, close; a hand holding each; the card beside its notebook.</li>
         <li>My wording, to check: “Five papers, left bare”, the sentences under it, and “Being finished”.</li>
       </ul>
     </details>
