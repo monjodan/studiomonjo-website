@@ -512,18 +512,25 @@
  "meta": {
   "home_title": "서울에서 손으로 접고 꿰맨 노트 | Studio Monjo",
   "home_text": "서울에서 손으로 접고 꿰맨 노트. 내지는 잉크를 잘 받는 무지입니다. 노트 한 권이 평평하게 펼쳐지고, 한 줄이 쓰이고, 낱낱이 풀리는 모습을 보세요.",
+  "home_card": "책상 위 남색 매트에 놓인 손으로 꿰맨 노트들, 만년필 한 자루와 빨간 실.",
   "robey_title": "러비 노트 · 서울의 러비 | Studio Monjo",
   "robey_text": "러비는 서울을 걸으며 발견한 것들을 간직합니다. 지도 위의 장소들은 저마다 손으로 꿰맨 노트가 되었고, 노트마다 그곳에서 온 편지가 함께 갑니다.",
+  "robey_card": "서울의 러비 노트 표지 네 가지: 남산, 한양도성, 별마당도서관, 석촌호수.",
   "editions_title": "유니크 & 한정 에디션 | Studio Monjo",
   "editions_text": "한 곳에서 만든 한 가지 종이를 표지로 쓰고 아무것도 인쇄하지 않은, 손으로 꿰맨 A5 노트. 전주의 종이 두 가지, 차 종이, 커피 종이, 일본의 종이.",
+  "editions_card": "나란히 놓인 표지 종이 네 가지: 한지, 차 종이, 커피 종이, 소모쿠시.",
   "objects_title": "액세서리 & 유니크 오브제 | Studio Monjo",
   "objects_text": "저희 노트에 맞춘 두 가지 크기의 천 노트 커버, 미니 노트, 미니 메모 패드. 저희 테이블에서 직접 보실 수 있습니다.",
+  "objects_card": "펼친 노트 커버.",
   "story_title": "스튜디오 이야기 · 저희가 노트를 만드는 이유 | Studio Monjo",
   "story_text": "서울에서 손으로 노트를 접고 꿰매는 이유, 저희가 고른 종이, 그리고 노트를 만드는 사람의 이야기.",
+  "story_card": "무지 노트에 만년필로 글을 쓰는 모습.",
   "dates_title": "일정 · 서울의 마켓과 페어 | Studio Monjo",
   "dates_text": "저희 노트를 직접 손에 들어 보고, 펜으로 종이를 써 보고, 만드는 과정을 물어보실 수 있는 마켓과 페어.",
+  "dates_card": "저녁 마켓에 세워 둔 러비 노트들.",
   "company-editions_title": "기업 에디션 · 귀사의 이야기를 손으로 꿰맵니다 | Studio Monjo",
-  "company-editions_text": "회사의 이름과 이야기를 담아 서울에서 손으로 엮는 노트, 20권부터. 표지에는 로고나 오리지널 일러스트를, 카드에는 회사의 이야기를 담습니다."
+  "company-editions_text": "회사의 이름과 이야기를 담아 서울에서 손으로 엮는 노트, 20권부터. 표지에는 로고나 오리지널 일러스트를, 카드에는 회사의 이야기를 담습니다.",
+  "company-editions_card": "스튜디오 몬조의 자체 에디션, 스탠다드와 포켓."
  },
  "notes": [
   "DOUBLED KOREAN ON THE PAGE (builder): the English pages print a Korean or own-script gloss next to some names. After translation these read twice unless the gloss is dropped on the Korean page: map label 'Seoul' + tspan.m-ko 서울 (서울 서울); editions h2 span.own 한지 + 'Hanji' (한지 한지) and 백운지 + 'Baegunji' (백운지 백운지). Tea, coffee and Somokushi are fine (滌煩紙 차 종이, 醇·萃 커피 종이, 草木紙 소모쿠시).",

@@ -33,6 +33,7 @@ import importlib.util
 import json
 import re
 import shutil
+import subprocess
 import sys
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -46,31 +47,33 @@ LOCALES = ('en', 'ko')     # French keeps its current pages until the new ones a
 KO_FILE = ROOT / 'monjo' / 'ko.json'       # every sentence of the new pages in Korean, keyed by its English
 SPOKEN = ('alt', 'aria-label', 'data-cap', 'title')
 
-# route -> source, title, description, and whether French and Korean have a page of the same role
+# route -> source, title, description, what the picture sent with a link shows (read aloud by screen readers; in Korean
+# under meta in monjo/ko.json), and the French page of the same role, if there is one
 PAGES = {
     '': dict(src='home', title='Studio Monjo · Notebooks folded and sewn by hand in Seoul',
              text='Notebooks folded and sewn by hand in Seoul, with blank pages of a paper that takes ink well. Watch one open flat, take a line, and come apart.',
-             alt=''),
+             card='Hand-sewn notebooks on a navy desk mat, with a fountain pen and a spool of red thread.', alt=''),
     'robey': dict(src='robey', title='Robey Notebooks · Robey in Seoul | Studio Monjo',
                   text='Robey wanders Seoul and keeps what he finds. Each place on his map became a hand-sewn notebook, and each notebook leaves with a letter from that place.',
-                  alt=None),
+                  card='Four notebook covers of Robey in Seoul: Namsan, the fortress wall, the COEX library and Seokchon Lake.',
+                  alt='notebooks'),
     'editions': dict(src='editions', title='Unique and Limited editions | Studio Monjo',
                      text='Hand-sewn A5 notebooks with a bare cover in one paper from one maker: two papers from Jeonju, a tea paper, a coffee paper, a paper from Japan.',
-                     alt=None),
+                     card='Four cover papers side by side: Hanji, Tea Paper, Coffee Paper and Somokushi.', alt=None),
     'objects': dict(src='objects', title='Accessories and Unique Objects | Studio Monjo',
                     text='A fabric sleeve for our notebooks in two sizes, a mini notebook and a mini block of notes. They are seen in person, at our table.',
-                    alt=None),
+                    card='The sleeve, open.', alt=None),
     'story': dict(src='story', title='Our story · Why we make notebooks | Studio Monjo',
                   text='Why we fold and sew notebooks by hand in Seoul, the paper we picked, and the person who makes them.',
-                  alt=None),
+                  card='Writing with a fountain pen in a blank notebook.', alt='about'),
     'dates': dict(src='dates', title='Find us · Markets and fairs in Seoul | Studio Monjo',
                   text='The markets and fairs where you can hold our notebooks, try the paper with a pen and ask us how they are made.',
-                  alt='dates'),
+                  card='Robey notebooks on their stands at an evening market.', alt='dates'),
     # 3 December 2026: the company page, from the Corporate Editions deck of that day. The address stays the one the decks print.
     'company-editions': dict(src='company', title='Company editions · Your story, sewn by hand | Studio Monjo',
                              text='Hand-bound notebooks that carry your company’s name and its story, made in Seoul from 20 copies. '
                                   'Your logo or an original illustration on the cover, and your story on a card.',
-                             alt='company-editions'),
+                             card='Studio Monjo’s own edition, in Standard and Pocket.', alt='company-editions'),
 }
 # English addresses that existed before and now lead to their new page
 MOVED = {'notebooks': 'robey', 'about': 'story', 'workshops': 'story'}
@@ -330,10 +333,11 @@ def head(route, page, locale='en', ko=None):
     tail = f'{route}/' if route else ''
     url = f'{BASE}/{locale}/{tail}'
     image = f'{BASE}{MEDIA_URL}/og/{route or "home"}.jpg'           # 1200 x 630, made by --sync
-    title, text = page['title'], page['text']
+    title, text, card = page['title'], page['text'], page['card']
     if locale == 'ko' and ko:
         key = route or 'home'
         title, text = ko['meta'].get(f'{key}_title', title), ko['meta'].get(f'{key}_text', text)
+        card = ko['meta'].get(f'{key}_card', card)
     alternates = ''.join(f'<link rel="alternate" hreflang="{lang}" href="{BASE}/{lang}/{tail}">\n' for lang in LOCALES)
     if page['alt'] is not None:                       # French has a page of the same role, in the earlier design
         alternates += f'<link rel="alternate" hreflang="fr" href="{BASE}/fr/{page["alt"] + "/" if page["alt"] else ""}">\n'
@@ -355,14 +359,17 @@ def head(route, page, locale='en', ko=None):
 <meta property="og:type" content="website">
 <meta property="og:url" content="{url}">
 <meta property="og:image" content="{image}">
+<meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="{escape(card)}">
 <meta property="og:locale" content="{'ko_KR' if locale == 'ko' else 'en_US'}">
-<meta property="og:locale:alternate" content="{'en_US' if locale == 'ko' else 'ko_KR'}">
+<meta property="og:locale:alternate" content="{'en_US' if locale == 'ko' else 'ko_KR'}">{chr(10) + '<meta property="og:locale:alternate" content="fr_FR">' if page['alt'] is not None else ''}
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{escape(title)}">
 <meta name="twitter:description" content="{escape(text)}">
 <meta name="twitter:image" content="{image}">
+<meta name="twitter:image:alt" content="{escape(card)}">
 {facts(route, locale, title, text, url, image, ko)}
 <link rel="icon" type="image/png" sizes="32x32" href="/media/web/branding/favicon-32.png">
 <link rel="apple-touch-icon" href="/media/web/branding/apple-touch-icon.png">
@@ -409,7 +416,7 @@ def build_page(route, page, parts, anchors, sizes, cal, film, locale='en', ko=No
     tail = f'{route}/' if route else ''
     other = ('<a href="/ko/%s" lang="ko" hreflang="ko">한국어</a>' % tail) if locale == 'en' else ('<a href="/en/%s" lang="en" hreflang="en">English</a>' % tail)
     text = text.replace('<li>For companies</li>', f'<li><a href="/{locale}/company-editions/">For companies</a></li>')
-    text = text.replace('<li>Français · 한국어</li>', f'<li>{other} · <a href="/fr/" lang="fr" hreflang="fr">Français</a></li>')
+    text = text.replace('<li>Français · 한국어</li>', f'<li>{other} · <a href="/fr/{page["alt"] + "/" if page["alt"] else ""}" lang="fr" hreflang="fr">Français</a></li>')
     text = re.sub(r'\s*<(\w+)\b[^>]*\bdata-only="(?!%s")[a-z]+"[^>]*>.*?</\1>' % locale, '', text, flags=re.S)
     text = re.sub(r' data-only="[a-z]+"', '', text)
     text = text.replace('value="company-editions-en"', f'value="company-editions-{locale}"')     # which page an enquiry came from
@@ -437,6 +444,39 @@ def redirect(to, locale='en'):
 </body>
 </html>
 '''
+
+
+def front_door():
+    """The page at studiomonjo.com/ itself. The earlier build writes it: it sends each visitor on to their language, but the
+    apps that draw a preview of a link (KakaoTalk, Messages, LinkedIn) stop there and read its own lines. So it carries the
+    English home page's title, words and picture, and no longer those of the walk it replaced."""
+    path = SITE / 'index.html'
+    doc = path.read_text(encoding='utf-8')
+    home = (SITE / 'en' / 'index.html').read_text(encoding='utf-8')
+    lines = [r'<title>.*?</title>', r'<meta name="description" content="[^"]*">', r'<meta name="theme-color" content="[^"]*">']
+    lines += [r'<meta property="og:%s" content="[^"]*">' % n for n in ('title', 'description', 'image', 'image:alt')]
+    lines += [r'<meta name="twitter:%s" content="[^"]*">' % n for n in ('title', 'description', 'image', 'image:alt')]
+    for line in lines:
+        new = re.search(line, home, flags=re.S)
+        doc, n = re.subn(line, lambda _: new.group(0), doc, count=1, flags=re.S) if new else (doc, 0)
+        if n != 1:
+            sys.exit(f'The page at / has changed shape: no line like {line}')
+    who = json.dumps({'@context': 'https://schema.org', '@graph': identity('en')}, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
+    doc = re.sub(r'<script type="application/ld\+json">.*?</script>', lambda _: f'<script type="application/ld+json">{who}</script>', doc, count=1, flags=re.S)
+    doc = re.sub(r'(<h1>[^<]*</h1><p>)[^<]*(</p>)', lambda m: m.group(1) + escape(PAGES['']['text']) + m.group(2), doc, count=1)
+    path.write_text(doc, encoding='utf-8')
+
+
+def french():
+    """The French pages are the earlier build's. Where they name an English or Korean page that has moved (the language links in
+    the head, which search engines read, and the language menu), they name the page it moved to."""
+    for path in sorted((SITE / 'fr').rglob('index.html')):
+        doc = new = path.read_text(encoding='utf-8')
+        for locale in LOCALES:
+            for old, to in MOVED.items():
+                new = new.replace(f'{BASE}/{locale}/{old}/', f'{BASE}/{locale}/{to}/').replace(f'"/{locale}/{old}/', f'"/{locale}/{to}/')
+        if new != doc:
+            path.write_text(new, encoding='utf-8')
 
 
 class Refs(HTMLParser):
@@ -492,6 +532,23 @@ def check(written, film):
             have = len(list((SITE / 'media/web/monjo/film' / cut).glob(f'{layer}[0-9][0-9][0-9].jpg')))
             if have != n:
                 problems.append(f'film/{cut}: {have} "{layer}" sheets for {frames} pictures, expected {n}')
+    # What a link shows when it is sent: the bare address shows the English home page, and every page's picture exists.
+    # No page gives, as itself in another language, an address that only forwards.
+    said = lambda doc, name: (re.search(r'<meta (?:property|name)="%s" content="([^"]*)"' % name, doc) or [None] * 2)[1]
+    door, home = (SITE / 'index.html').read_text(encoding='utf-8'), (SITE / 'en' / 'index.html').read_text(encoding='utf-8')
+    for name in ('og:title', 'og:description', 'og:image', 'og:image:alt', 'twitter:image'):
+        if not said(home, name) or said(door, name) != said(home, name):
+            problems.append(f'/: {name} is not the one of the English home page')
+    inside = lambda url: SITE / url[len(BASE):].lstrip('/')
+    for path in sorted(SITE.rglob('index.html')):
+        doc, rel = path.read_text(encoding='utf-8'), path.relative_to(SITE).as_posix()[:-len('index.html')]
+        for url in re.findall(r'<link rel="alternate" hreflang="[^"]+" href="([^"]+)"', doc):
+            target = inside(url) / 'index.html'
+            if not target.is_file() or 'http-equiv="refresh"' in target.read_text(encoding='utf-8'):
+                problems.append(f'/{rel}: its language link {url} is not a page')
+        for url in re.findall(r'<meta property="og:image" content="([^"]+)"', doc):
+            if not inside(url).is_file():
+                problems.append(f'/{rel}: the picture sent with its link is missing, {url}')
     manifest = json.loads((ROOT / 'content' / 'naver-media.json').read_text())['assets']
     lost = [a for a in manifest if not (SITE / a).is_file()]
     if lost:
@@ -587,6 +644,15 @@ English and Korean share the same pages. French still shows the earlier design o
     (SITE / 'llms-full.txt').write_text('\n'.join(full), encoding='utf-8')
 
 
+def changed(*files):
+    """The day these files last changed, from the repository's history; nothing when there is no history to read."""
+    try:
+        day = subprocess.run(['git', 'log', '-1', '--format=%cs', '--', *files], cwd=ROOT, capture_output=True, text=True, timeout=30).stdout.strip()
+    except (OSError, subprocess.SubprocessError):
+        return None
+    return day if re.fullmatch(r'\d{4}-\d\d-\d\d', day) else None
+
+
 def sitemap():
     path = SITE / 'sitemap.xml'
     text = path.read_text(encoding='utf-8')
@@ -603,8 +669,18 @@ def sitemap():
         if loc not in seen:
             seen.add(loc)
             blocks.append(block)
+    # Each address says when its page last changed: the day its source did, not the day the earlier pages were made.
+    dated = []
+    for block in blocks + re.findall(r'  <url>.*?</url>\n', extra, flags=re.S):
+        locale, _, route = re.search(r'<loc>(.*?)</loc>', block).group(1)[len(BASE) + 1:].rstrip('/').partition('/')
+        if locale in LOCALES and route in PAGES:
+            files = [f'monjo/src/{PAGES[route]["src"]}.src.html'] + (['monjo/ko.json'] if locale == 'ko' else [])
+        else:
+            files = [f'{locale}/{route + "/" if route else ""}index.html']
+        day = changed(*files, *(['content/events.json'] if route == 'dates' else []))
+        dated.append(re.sub(r'<lastmod>.*?</lastmod>', f'<lastmod>{day}</lastmod>', block) if day else block)
     start = text.index('  <url>')
-    path.write_text(text[:start] + ''.join(blocks) + extra + '</urlset>\n', encoding='utf-8')
+    path.write_text(text[:start] + ''.join(dated) + '</urlset>\n', encoding='utf-8')
 
 
 def main():
@@ -636,6 +712,8 @@ def main():
             out = SITE / locale / old / 'index.html'
             out.parent.mkdir(parents=True, exist_ok=True)
             out.write_text(redirect(new, locale), encoding='utf-8')
+    french()
+    front_door()
     sitemap()
     llms(ko)
     problems = check(written, film)

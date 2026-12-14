@@ -277,9 +277,11 @@ def page(book, listing, preview=False):
 <link rel="canonical" href="{url}">
 <meta property="og:site_name" content="{BRAND}">
 <meta property="og:title" content="{escape(titles[start])}">
+<meta property="og:description" content="{escape(words[start]["label"])} · {escape(words[start]["title"])}. {BRAND}, Seoul.">
 <meta property="og:type" content="article">
 <meta property="og:url" content="{url}">
 <meta property="og:image" content="{image}">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" sizes="32x32" href="{home}/media/web/branding/favicon-32.png">
 <link rel="apple-touch-icon" href="{home}/media/web/branding/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
