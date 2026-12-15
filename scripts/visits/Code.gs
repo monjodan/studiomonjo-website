@@ -158,11 +158,12 @@ function setup() {
   var w = "Visits!B:B,A2:A400";                    // "in that week"
   var count = function (rest) { return 'COUNTIFS(' + w + (rest ? ',' + rest : '') + ')'; };
   var each = function (inner) { return '=ARRAYFORMULA(IF(A2:A400="",,' + inner + '))'; };
+  var before = 'COUNTIFS(Visits!B:B,A2:A400-7,Visits!E:E,1)';   // visits seven days earlier, not the next line down: a week with no rows has no line
   var from = function (name) { return each(count('Visits!E:E,1,Visits!F:F,"' + name + '"')); };
   var weeks = [
     ['Week of', '=IFERROR(SORT(UNIQUE(FILTER(Visits!B2:B,Visits!B2:B<>"")),1,FALSE),)', 'yyyy-mm-dd'],
     ['Visits', each(count('Visits!E:E,1')), '0'],
-    ['Against the week before', each('IFERROR(B2:B400/B3:B401-1,)'), '+0%;-0%;0%'],
+    ['Against the week before', each('IFERROR(B2:B400/' + before + '-1,)'), '+0%;-0%;0%'],
     ['Pages seen', each(count('Visits!C:C,"view"')), '0'],
     ['From Instagram', from('instagram'), '0'],
     ['From Naver', from('naver'), '0'],
@@ -189,6 +190,7 @@ function setup() {
   sheet.setFrozenColumns(1);
   sheet.getRange('A1').setNote('Each week runs Monday to Sunday, Seoul time. The first line is the week still running, so it is lower than a full week until Sunday.');
   sheet.getRange('B1').setNote('A visit is counted when someone arrives on the site from elsewhere. It counts arrivals, not people: the same person coming twice is two visits.');
+  sheet.getRange('C1').setNote('Compared with the calendar week just before. Empty when that week had no visits.');
   sheet.getRange('K1').setNote('Arrivals on a notebook page (/n/…). Only the card leads to those pages.');
 
   var since = '"&TEXT(TODAY()-55,"yyyy-mm-dd")&"';   // the last eight weeks

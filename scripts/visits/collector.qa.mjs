@@ -164,4 +164,45 @@ ok('it only receives: asking it for anything returns "ok"', () => {
   assert.equal(c.world.doPost({}).text, 'ok');
 });
 
+// A stand-in spreadsheet that remembers what setup() does to each tab.
+function workbook() {
+  const tabs = {};
+  const tab = name => {
+    const log = { cleared: 0, removed: 0, formulas: {}, headings: [] };
+    const range = (...at) => {
+      const r = {};
+      for (const m of ['setNumberFormat', 'setFontWeight', 'setWrap', 'setNote']) r[m] = () => r;
+      r.setValues = v => { log.headings = v[0]; return r; };
+      r.setFormula = f => { log.formulas[at[0]] = f; return r; };
+      r.setFormulas = f => { f[0].forEach((one, i) => { log.formulas[i] = one; }); return r; };
+      return r;
+    };
+    return { log, getRange: range, clear: () => { log.cleared++; }, setFrozenRows() {}, setFrozenColumns() {}, getLastRow: () => 5 };
+  };
+  const ss = {
+    setSpreadsheetTimeZone() {}, setSpreadsheetLocale() {},
+    getSheetByName: name => tabs[name] || null,
+    insertSheet: name => (tabs[name] = tab(name)),
+    deleteSheet: sheet => { sheet.log.removed++; },
+    getSheets: () => Object.values(tabs),
+  };
+  return { ss, tabs };
+}
+
+ok('making the tabs again keeps the visits, and each week is compared with the calendar week before', () => {
+  const { world } = collector();
+  const { ss, tabs } = workbook();
+  world.SpreadsheetApp = { getActiveSpreadsheet: () => ss };
+  world.setup();
+  world.setup();
+  assert.equal(tabs.Visits.log.cleared, 0);
+  assert.equal(tabs.Visits.log.removed, 0);
+  assert.deepEqual(Object.keys(tabs.Visits.log.formulas), []);
+  const { headings, formulas } = tabs.Weeks.log;
+  const compared = formulas[headings.indexOf('Against the week before')];
+  assert.match(compared, /COUNTIFS\(Visits!B:B,A2:A400-7,Visits!E:E,1\)/);   // seven days earlier
+  assert.doesNotMatch(compared, /B3:B401/);                                  // never the next line down
+  assert.equal(compared, '=ARRAYFORMULA(IF(A2:A400="",,IFERROR(B2:B400/COUNTIFS(Visits!B:B,A2:A400-7,Visits!E:E,1)-1,)))');
+});
+
 console.log(`\n${checks} checks passed.`);
