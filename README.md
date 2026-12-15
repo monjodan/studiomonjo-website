@@ -135,6 +135,18 @@ The sitemap contains the 15 canonical pages and reciprocal language alternates. 
 
 `robots.txt` permits search crawlers, including AI search crawlers. `/llms.txt` is an optional factual guide; `/llms-full.txt` is generated from visible editorial page text so it stays in sync. These files are conveniences for systems that use them, not a Google ranking feature: [Google’s current AI search guidance](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) applies ordinary search fundamentals. Publishing does not guarantee indexing or AI citations. The deployed sitemap can also be submitted in the studio’s verified webmaster accounts.
 
+## Counting visits
+
+The studio counts its visits itself, with no outside service. Each page sends one short note (the page, the site the visitor came from, their language and time zone, phone or computer) to a small Apps Script that writes it as a row of the studio's own Google Sheet, where a tab adds the rows up week by week. No cookie, nothing kept on the visitor's device, no name and no address.
+
+- `scripts/visits/visits.js`: what runs on the pages. It also notes a link followed out of the site (the Naver shop, Instagram), a date added to a calendar, a company enquiry sent, and an address that was not found.
+- `scripts/visits/Code.gs`: the collector. It lives in the Sheet's own Apps Script project, apart from the Control Room, with access to that one spreadsheet only. Its header says how to install it; a change to it has to be pasted there and deployed again, a push does not do it.
+- `scripts/visits/collector.qa.mjs`: the collector's checks (`node scripts/visits/collector.qa.mjs`), run at each deploy.
+- `scripts/count-visits.py`: the last build step. It adds the lines to every page of `_site`; a page that only forwards carries them inside itself, ahead of the forwarding.
+- `content/visits.json`: the collector's address. While it is empty nothing is added and nothing is counted.
+
+A visit is counted when someone arrives from elsewhere; it counts arrivals, not people. Weeks run Monday to Sunday, Seoul time. To keep a device of the studio out of the count, open any page on it once with `?count=off` (`?count=on` to be counted again). Automated browsers and search robots are not counted.
+
 ## Design and content references
 
 The walk with Robey (28 September 2026) replaced the filmed homepage and gave every page its paper, navy linen and pen hand; the design prototype and its review notes are in `../prototypes/monjo-slow/`. The earlier September 2026 revision draws on the approved 15 September Incheon Illustration Korea copy, the September LinkedIn visual system, July partner/corporate decks, and the studio’s writing platform. The palette is navy `#16243F`, white `#FFFFFF`, deep ink `#131A2A` and restrained red `#B0392E`, on paper and navy linen textures. Robey speaks in Nanum Pen Script; the studio speaks in Gowun Batang, with Gowun Dodum for small labels.

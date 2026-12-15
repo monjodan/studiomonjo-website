@@ -37,6 +37,8 @@ jobs:
           python3 scripts/package-pages.py
           python3 scripts/build-monjo.py
           python3 scripts/build-notebooks.py
+          node scripts/visits/collector.qa.mjs
+          python3 scripts/count-visits.py
 
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
