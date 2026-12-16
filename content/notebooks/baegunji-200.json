@@ -1,6 +1,6 @@
 {
  "kind": "paper",
- "source": "Studio Monjo illustrated card, 11 December 2026. Hanji House, project 322, identifies the range. Chunyang P&B lists the 200 g/m² paper and the history of its Wanju mill.",
+ "source": "Studio Monjo illustrated card, 11 December 2026. Hanji House, project 322, identifies the range. Chunyang P&B lists the 200 g/m² paper and the history of its Wanju mill. Japanese and Russian written from the English on 16 December 2026.",
  "card": "Pure Cloud 200",
  "front": {
   "place": "한국 완주 · WANJU, KOREA",
@@ -83,6 +83,31 @@
    ]
   ]
  },
+ "ja": {
+  "title": "Pure Cloud",
+  "label": "表紙の紙",
+  "state": "review",
+  "body": [
+   "白い紙に白い線を引くには、どうすればいいでしょう。",
+   "表紙に、横から光をあててみてください。白い繊維が一本、わずかに浮き上がって、細い影を落とします。カードの表に描いたのは、その一本です。",
+   "1982年、Chunyang Paper は完州（ワンジュ）郡に、韓国の伝統的な紙、韓紙をつくる工場を開きました。Chunyang P&B はその仕事を、同じ郡のソヤンで受けついでいます。この表紙には、工場の抄紙機ですいた韓紙、Pure Cloud を選びました。",
+   "ソウルで、一冊ずつ手で折り、糸で綴じています。中の紙はなめらかで、ペンがすっとすべります。"
+  ],
+  "facts": [
+   [
+    "表紙",
+    "Pure Cloud · 200 g/m²"
+   ],
+   [
+    "製造",
+    "Chunyang P&B · 韓国・完州"
+   ],
+   [
+    "本文用紙",
+    "白無地の筆記用紙 · 105 g/m²"
+   ]
+  ]
+ },
  "zh-Hans": {
   "title": "순수운용지 Pure Cloud",
   "label": "封面的纸",
@@ -130,6 +155,31 @@
    [
     "內頁",
     "白色無格書寫紙 · 105 g/m²"
+   ]
+  ]
+ },
+ "ru": {
+  "title": "Pure Cloud",
+  "label": "Бумага обложки",
+  "state": "review",
+  "body": [
+   "Как провести белую линию на белой бумаге?",
+   "Пусть свет ляжет на обложку сбоку. Одно белое волокно чуть приподнимается и отбрасывает тонкую тень. Это волокно я и нарисовал на лицевой стороне вашей карточки.",
+   "В 1982 году компания Chunyang Paper открыла в уезде Ванджу фабрику, чтобы делать ханджи, традиционную корейскую бумагу. Chunyang P&B продолжает это дело в Сояне, в том же уезде. Для этой обложки я выбрал Pure Cloud, ханджи, которую делают на бумагоделательной машине фабрики.",
+   "В Сеуле я складываю и сшиваю каждую тетрадь вручную. Страницы гладкие, и перо легко скользит по ним."
+  ],
+  "facts": [
+   [
+    "Обложка",
+    "Pure Cloud · 200 г/м²"
+   ],
+   [
+    "Производитель",
+    "Chunyang P&B · Ванджу, Корея"
+   ],
+   [
+    "Страницы",
+    "Белая бумага для письма, без линовки · 105 г/м²"
    ]
   ]
  }

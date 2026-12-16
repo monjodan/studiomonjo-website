@@ -4,9 +4,12 @@
 Each notebook leaves with a card: Robey's letter, or the story of the cover's paper. The same words
 are shown on the notebook's own page (studiomonjo.com/n/<code>/), in every language they exist in.
 This script reads them where the cards are made, on the shared drive, and writes
-content/notebooks/<code>.json. Run it again when a card's words change:
+content/notebooks/<code>.json. A page that already has its words is left alone: several were revised after the
+layouts below were made (the Korean of 11 December 2026, the COEX and Namsan letters of 15 December). Name a code
+to bring its words in again from the layout:
 
-    python3 scripts/import-notebook-texts.py            # writes the files and says what it found
+    python3 scripts/import-notebook-texts.py            # writes the pages that have no words yet
+    python3 scripts/import-notebook-texts.py --again tea  # replaces that page's words by the layout's
     python3 scripts/import-notebook-texts.py --pictures # also cuts the paintings and the paper pieces (needs Pillow and pdftoppm)
     python3 scripts/import-notebook-texts.py --pictures wall   # only that notebook's picture
 
@@ -137,7 +140,7 @@ def wall():
         # his own words, so approved; the greeting is two lines of one paragraph, as on every letter
         letter[lang] = {'title': title, 'label': LABEL[lang], 'state': 'approved', 'body': [lines[0] + '\n' + lines[1]] + lines[2:]}
     ordered = {k: letter[k] for k in ('kind', 'source', 'card', 'ko')}
-    for lang in ('en', 'fr', 'zh-Hans'):
+    for lang in ('en', 'fr', 'ja', 'zh-Hans', 'ru'):
         if lang in letter or lang in kept:
             ordered[lang] = letter.get(lang) or kept[lang]
     return {'wall': ordered}
@@ -219,12 +222,19 @@ def pictures(only=()):
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument('--pictures', nargs='*', metavar='CODE', help='also cut the paintings and the paper pieces; with codes, only those')
+    parser.add_argument('--again', nargs='+', metavar='CODE', default=[], help='replace the words of these pages by the layout’s')
     args = parser.parse_args()
     if not KIT.is_dir():
         sys.exit(f'The shared drive is not there: {KIT}')
     OUT.mkdir(parents=True, exist_ok=True)
     found = {**kit_letters(), **jamsil(), **wall(), **papers()}
     for code, words in sorted(found.items()):
+        if (OUT / f'{code}.json').is_file() and code not in args.again:
+            print(f'{code:12} kept as it is')
+            continue
+        if (OUT / f'{code}.json').is_file():             # Japanese and Russian exist only here, not on the card layouts
+            kept = json.loads((OUT / f'{code}.json').read_text(encoding='utf-8'))
+            words.update({lang: kept[lang] for lang in ('ja', 'ru') if lang in kept and lang not in words})
         (OUT / f'{code}.json').write_text(json.dumps(words, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
         langs = [k for k in words if isinstance(words[k], dict) and 'body' in words[k]]
         print(f'{code:12} {words["kind"]:7} {", ".join(f"{l} ({words[l]['state']})" for l in langs)}')

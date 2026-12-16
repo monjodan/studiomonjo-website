@@ -1,6 +1,6 @@
 {
  "kind": "letter",
- "source": "Print kit of 7 December 2026, “Petals at the Window”",
+ "source": "Print kit of 7 December 2026, “Petals at the Window”. Japanese and Russian written from the English on 16 December 2026.",
  "card": "001 — Petals at the Window",
  "ko": {
   "title": "창가의 꽃잎",
@@ -14,7 +14,8 @@
    "바로 글을 쓰는 일입니다.",
    "그래서 빈 페이지를 바라보며 그 안에 담길 이야기들을 상상합니다.",
    "이제 이 노트는 당신의 것입니다.",
-   "당신의 생각과 기억, 그리고 사라지기 전에 붙잡아 두고 싶은 작은 순간들이 이 안에 담기기를 바랍니다."
+   "당신의 생각과 기억, 그리고 사라지기 전에 붙잡아 두고 싶은 작은 순간들이 이 안에 담기기를 바랍니다.",
+   "러비 드림"
   ]
  },
  "en": {
@@ -28,7 +29,8 @@
    "But there’s one thing I still can’t do. I can’t write.",
    "So I look at blank pages and imagine the stories they might hold.",
    "Today, this notebook is yours.",
-   "I hope it holds a few thoughts, a few memories and a few little moments you’d like to keep."
+   "I hope it holds a few thoughts, a few memories and a few little moments you’d like to keep.",
+   "Robey"
   ]
  },
  "fr": {
@@ -42,7 +44,23 @@
    "Mais il y a une chose que je ne sais pas encore faire : écrire.",
    "Alors je regarde les pages vides et j’imagine les histoires qu’elles pourraient contenir.",
    "Aujourd’hui, ce cahier est le vôtre.",
-   "J’espère qu’il accueillera quelques pensées, quelques souvenirs et quelques petits moments que vous ne voudriez pas perdre."
+   "J’espère qu’il accueillera quelques pensées, quelques souvenirs et quelques petits moments que vous ne voudriez pas perdre.",
+   "Roby"
+  ]
+ },
+ "ja": {
+  "title": "窓辺の花びら",
+  "label": "Robey からの手紙",
+  "state": "review",
+  "body": [
+   "こんにちは。\nぼくは Robey です。",
+   "棚の上で忘れられた本や、箱にしまわれた手紙、余白に残された小さなメモを読むのが好きです。ぼくはそうやって、世界を知っていきます。",
+   "ゆっくり歩くときにだけ気づくものを見るのも好きです。石と石のあいだに咲いた花、壁にさした日の光、ベンチに落ちた何枚かの花びら。",
+   "でも、ぼくにはまだできないことが、ひとつあります。文章を書くことです。",
+   "だから、まっさらなページを見ながら、そこに書かれるかもしれない物語を想像します。",
+   "今日から、このノートはあなたのものです。",
+   "あなたの考えや思い出、とっておきたい小さな時間が、ここに残りますように。",
+   "Robey"
   ]
  },
  "zh-Hans": {
@@ -56,7 +74,23 @@
    "不过，有一件事我还不会，那就是写字。",
    "所以我望着空白的书页，想象里面会装下怎样的故事。",
    "今天，这本笔记本归你了。",
-   "我希望它能装下你的一些想法、一些回忆，还有那些你舍不得忘记的小小瞬间。"
+   "我希望它能装下你的一些想法、一些回忆，还有那些你舍不得忘记的小小瞬间。",
+   "Robey"
+  ]
+ },
+ "ru": {
+  "title": "Лепестки у окна",
+  "label": "Письмо от Роби",
+  "state": "review",
+  "body": [
+   "Здравствуйте!\nМеня зовут Роби.",
+   "Я люблю читать книги, забытые на полках, письма, которые хранят в коробках, и маленькие заметки на полях. Так я узнаю мир.",
+   "Ещё я люблю смотреть на то, что замечаешь, только когда не спешишь. Цветок между двумя камнями, пятно солнца на стене, несколько лепестков, упавших на скамейку.",
+   "Но одного я пока не умею. Я не умею писать.",
+   "Поэтому я смотрю на пустые страницы и представляю истории, которые могли бы в них жить.",
+   "Сегодня эта тетрадь ваша.",
+   "Надеюсь, в ней найдётся место для нескольких мыслей, нескольких воспоминаний и маленьких мгновений, которые вам захочется сохранить.",
+   "Роби"
   ]
  }
 }

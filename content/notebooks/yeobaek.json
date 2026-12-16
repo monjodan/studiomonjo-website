@@ -1,0 +1,88 @@
+{
+ "kind": "letter",
+ "source": "English chosen by Jordan, 15 December 2026, from his idea (the empty part gives “space for the rest to exist”); Korean, French and Chinese written from it. Master: Stories/Yeobaek_FR-KO.md. Japanese and Russian written from the English on 16 December 2026.",
+ "ko": {
+  "title": "여백",
+  "label": "러비의 편지",
+  "state": "review",
+  "body": [
+   "안녕하세요.\n제 이름은 러비입니다.",
+   "오늘 거의 하얀 그림을 보았습니다. 작은 산 하나와 빨간 점 하나, 그것뿐이었습니다. 저는 덜 그린 그림인 줄 알고 머릿속으로 마저 그려 보았습니다. 나무를 심고, 강을 내고, 집을 몇 채 짓고, 새도 잔뜩 그려 넣었습니다.",
+   "그랬더니 산이 보이지 않았습니다.",
+   "그래서 하나씩 다시 지웠습니다. 새는 맨 마지막에 지웠습니다. 산은 그대로 있었습니다.",
+   "옆에 서 계신 여자분께 화가가 왜 이렇게 하얗게 남겨 두었는지 여쭤보았습니다. “그게 여백이에요.” 그분이 말씀하셨습니다. “산을 위해 비워 둔 자리예요.”",
+   "여쭤보고 싶은 게 더 많았습니다. 질문은 다음으로 미뤄 두고, 우리는 말없이 그 앞에 서 있었습니다.",
+   "러비 드림"
+  ]
+ },
+ "en": {
+  "title": "Yeobaek",
+  "label": "A letter from Robey",
+  "state": "approved",
+  "body": [
+   "Hello,\nMy name is Robey.",
+   "Today I saw a painting that was almost all white. There was one small mountain, a red dot, and nothing else. I thought the painter hadn’t finished, so I finished it in my head. I added trees, a river, a few houses and a lot of birds.",
+   "Then I couldn’t find the mountain any more.",
+   "I took everything away again, one thing at a time. The birds went last. The mountain was still there.",
+   "I asked the woman next to me why the painter had left so much white. “That’s yeobaek,” she said. “It’s there for the mountain.”",
+   "I had many more questions. I kept them for later, and we stood there without talking.",
+   "Robey"
+  ]
+ },
+ "fr": {
+  "title": "Yeobaek",
+  "label": "La lettre de Roby",
+  "state": "review",
+  "body": [
+   "Bonjour,\nJe m’appelle Roby.",
+   "Aujourd’hui, j’ai vu un tableau presque tout blanc. Il y avait une petite montagne, un point rouge, et rien d’autre. J’ai cru que le peintre n’avait pas fini, alors j’ai terminé le tableau dans ma tête. J’ai ajouté des arbres, une rivière, quelques maisons et beaucoup d’oiseaux.",
+   "Après, je ne trouvais plus la montagne.",
+   "J’ai tout enlevé, une chose après l’autre. Les oiseaux en dernier. La montagne était toujours là.",
+   "J’ai demandé à la dame à côté de moi pourquoi le peintre avait laissé autant de blanc. « C’est le yeobaek, m’a-t-elle dit. Il est là pour la montagne. »",
+   "J’avais encore beaucoup de questions. Je les ai gardées pour plus tard, et nous sommes restés là sans parler.",
+   "Roby"
+  ]
+ },
+ "ja": {
+  "title": "余白",
+  "label": "Robey からの手紙",
+  "state": "review",
+  "body": [
+   "こんにちは。\nぼくは Robey です。",
+   "今日、ほとんど真っ白な絵を見ました。小さな山がひとつ、赤い点がひとつ、それだけでした。まだ描きかけなのだと思って、ぼくは頭の中で続きを描きました。木を植えて、川を流して、家を何軒か建てて、鳥もたくさん描きました。",
+   "そうしたら、山が見つからなくなりました。",
+   "それで、ひとつずつ消していきました。鳥は最後に消しました。山は、まだそこにありました。",
+   "となりにいた女の人に、画家はどうしてこんなに白いところを残したのですか、と聞きました。「それが余白よ」と、その人は言いました。「山のためにあるの」",
+   "聞きたいことは、まだたくさんありました。でも、それはあとにとっておいて、ぼくたちは何も話さずに、そこに立っていました。",
+   "Robey"
+  ]
+ },
+ "zh-Hans": {
+  "title": "余白",
+  "label": "Robey 的信",
+  "state": "review",
+  "body": [
+   "你好！\n我叫 Robey。",
+   "今天，我看到一幅几乎全白的画。画上只有一座小小的山，和一个红点。我以为画家还没画完，就在脑子里把它画完了。我添了树，添了一条河，几座房子，还有好多好多鸟。",
+   "结果，我找不到那座山了。",
+   "我又把它们一样一样拿走。鸟是最后拿走的。山还在那里。",
+   "我问旁边的一位女士，画家为什么留了这么多白。“这叫余白，”她说，“是留给山的。”",
+   "我还有很多问题。我把它们留到以后，我们就站在那里，谁也没有说话。",
+   "Robey"
+  ]
+ },
+ "ru": {
+  "title": "Yeobaek",
+  "label": "Письмо от Роби",
+  "state": "review",
+  "body": [
+   "Здравствуйте!\nМеня зовут Роби.",
+   "Сегодня я видел картину, почти совсем белую. На ней была одна маленькая гора, красная точка и больше ничего. Я подумал, что художник не закончил, и закончил картину сам, в голове. Я добавил деревья, реку, несколько домов и очень много птиц.",
+   "И больше не смог найти гору.",
+   "Тогда я всё убрал, одно за другим. Птиц последними. Гора была на месте.",
+   "Я спросил женщину рядом со мной, почему художник оставил столько белого. «Это yeobaek, — сказала она. — Это для горы».",
+   "У меня было ещё много вопросов. Я оставил их на потом, и мы стояли там молча.",
+   "Роби"
+  ]
+ }
+}

@@ -16,6 +16,7 @@ Robey Notebooks
   petals.svg        https://studiomonjo.com/n/petals/               Petals at the Window · 창가의 꽃잎
   balloon.svg       https://studiomonjo.com/n/balloon/              The Orange Balloon · 주황색 풍선
   tree.svg          https://studiomonjo.com/n/tree/                 Under the Tree · 나무 아래
+  yeobaek.svg       https://studiomonjo.com/n/yeobaek/              Yeobaek · 여백
 
 Unique and Limited editions
   hanji.svg         https://studiomonjo.com/n/hanji/                Hanji · 한지

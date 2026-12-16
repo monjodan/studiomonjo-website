@@ -1,6 +1,6 @@
 {
  "kind": "letter",
- "source": "Insert of the landscape notebook, Jordan’s text of 16 October 2026 (Stories/Sketch_Insert_FR-KO.txt)",
+ "source": "Insert of the landscape notebook, Jordan’s text of 16 October 2026 (Stories/Sketch_Insert_FR-KO.txt). Japanese and Russian written from the English on 16 December 2026.",
  "card": "A6 landscape insert · Comme je la vois",
  "ko": {
   "title": "러비, 그림을 배우다",
@@ -12,7 +12,8 @@
    "오래된 담 위에 앉아 도시를 바라봅니다. 창문마다 하나의 삶을 상상합니다. 누군가는 밥을 먹고, 누군가는 춤을 추고, 누군가는 저처럼 창밖을 봅니다. 그 사람들도 제가 알아차린 것을 알아차릴까요.",
    "저는 도시를 제가 보는 대로 그리려 합니다. 당신이 보는 도시와는 다를지도 모릅니다. 하지만 그림이란 어쩌면 그런 것인지도 모르겠습니다. 다른 사람이 보는 것이 아니라, 내가 본 것을 남기는 일.",
    "저는 아직 글을 쓸 줄 모르고, 그림도 서툽니다. 그래도 언젠가는 저도 그림 그리는 사람이 될 수 있을지 모릅니다.",
-   "이제 이 노트는 당신의 것입니다. 당신이 보는 도시는 어떤 모습일지, 궁금합니다."
+   "이제 이 노트는 당신의 것입니다. 당신이 보는 도시는 어떤 모습일지, 궁금합니다.",
+   "러비 드림"
   ]
  },
  "en": {
@@ -25,7 +26,8 @@
    "Sitting on an old wall, I look at the city. Behind every window I imagine a life. Someone is eating. Someone is dancing. Someone is looking out, like me. Do they notice what I notice?",
    "I will draw the city as I see it. It may not look like yours. But maybe that’s what drawing is for: keeping what we see, not what other people see.",
    "I still don’t know how to write, and I can barely draw. But one day, who knows, maybe I can become an artist too.",
-   "Today, this notebook is yours. I’d like to know what the city looks like, seen by you."
+   "Today, this notebook is yours. I’d like to know what the city looks like, seen by you.",
+   "Robey"
   ]
  },
  "fr": {
@@ -38,7 +40,22 @@
    "Assis sur un vieux mur, je regarde la ville. Derrière chaque fenêtre, j’imagine une vie. Quelqu’un mange. Quelqu’un danse. Quelqu’un regarde dehors, comme moi. Remarquent-ils ce que je remarque ?",
    "Je vais dessiner la ville comme je la vois. Elle ne ressemblera peut-être pas à la vôtre. Mais c’est peut-être à cela que sert le dessin : garder ce que nous voyons, et non ce que les autres voient.",
    "Je ne sais toujours pas écrire, et je dessine à peine. Mais un jour, qui sait, je serai peut-être un artiste, moi aussi.",
-   "Aujourd’hui, ce carnet est le vôtre. J’aimerais savoir à quoi ressemble la ville, vue par vous."
+   "Aujourd’hui, ce cahier est le vôtre. J’aimerais savoir à quoi ressemble la ville, vue par vous.",
+   "Roby"
+  ]
+ },
+ "ja": {
+  "title": "ぼくに見える街",
+  "label": "Robey からの手紙",
+  "state": "review",
+  "body": [
+   "こんにちは。\nぼくは Robey です。",
+   "絵を習いたいです。でも、絵を描くというのがどういうことなのか、まだよくわかりません。見えるものを、そのまま写せばいいのでしょうか。でも、どうやって。ぼくは、あなたと同じものを見ているのでしょうか。色は、だれにとっても同じ色なのでしょうか。",
+   "古い城壁の上にすわって、街をながめます。窓のひとつひとつに、だれかの暮らしを想像します。ごはんを食べている人。踊っている人。ぼくのように外をながめている人。その人たちも、ぼくが気づいたことに気づいているでしょうか。",
+   "ぼくは、ぼくに見えるままに街を描きます。あなたの街とは、ちがうかもしれません。でも、絵を描くというのは、そういうことなのかもしれません。ほかの人に見えるものではなく、自分に見えるものを残しておくこと。",
+   "ぼくはまだ文章が書けないし、絵もほとんど描けません。でも、いつかは、ぼくも絵描きになれるかもしれません。",
+   "今日から、このノートはあなたのものです。あなたの目には、街がどんなふうに見えるのか、知りたいです。",
+   "Robey"
   ]
  },
  "zh-Hans": {
@@ -51,7 +68,22 @@
    "我坐在一堵老墙上，望着这座城市。每一扇窗后面，我都想象着一种生活。有人在吃饭，有人在跳舞，有人像我一样望着窗外。他们会留意到我留意到的东西吗？",
    "我要照我看到的样子来画这座城市。它也许和你眼中的城市不一样。不过，画画也许就是为了这个：留下我们自己看到的，而不是别人看到的。",
    "我还不会写字，画也画得不好。可是说不定有一天，我也能成为一个画画的人。",
-   "现在，这本笔记本是你的了。我很想知道，在你眼里，这座城市是什么样子。"
+   "现在，这本笔记本是你的了。我很想知道，在你眼里，这座城市是什么样子。",
+   "Robey"
+  ]
+ },
+ "ru": {
+  "title": "Город, каким я его вижу",
+  "label": "Письмо от Роби",
+  "state": "review",
+  "body": [
+   "Здравствуйте!\nМеня зовут Роби.",
+   "Я хочу научиться рисовать. Я пока не совсем понимаю, что это значит. Нужно ли точно повторить то, что я вижу? И как? Вижу ли я то же, что и вы? Одинаковы ли цвета для всех?",
+   "Я сижу на старой стене и смотрю на город. За каждым окном я представляю себе чью-то жизнь. Кто-то ест. Кто-то танцует. Кто-то смотрит в окно, как я. Замечают ли они то же, что и я?",
+   "Я нарисую город таким, каким его вижу. Может быть, он не будет похож на ваш. Но, может быть, для того и рисуют: чтобы сохранить то, что видим мы, а не то, что видят другие.",
+   "Я всё ещё не умею писать и почти не умею рисовать. Но однажды, кто знает, может, и я стану художником.",
+   "Сегодня эта тетрадь ваша. Мне хотелось бы узнать, каким видите город вы.",
+   "Роби"
   ]
  }
 }

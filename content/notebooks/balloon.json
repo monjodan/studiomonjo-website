@@ -1,53 +1,65 @@
 {
  "kind": "letter",
- "source": "Print kit of 7 December 2026, “The Orange Balloon”",
+ "source": "English chosen by Jordan, 15 December 2026, from his idea (a balloon that could also be a moon; believing in our dreams); the last line is his. Korean, French and Chinese written from it. Master: Stories/Balloon_FR-KO.md. Japanese and Russian written from the English on 16 December 2026.",
  "card": "002 — The Orange Balloon",
  "ko": {
   "title": "주황색 풍선",
   "label": "러비의 편지",
-  "state": "printed",
+  "state": "review",
   "body": [
    "안녕하세요.\n제 이름은 러비입니다.",
-   "저는 떠다니는 것들을 좋아합니다.",
-   "바람에 실려 가는 씨앗과 하늘을 지나가는 구름, 그리고 예고 없이 찾아오는 생각들 말입니다.",
-   "가끔은 아주 평범한 것을 보며 다른 모습을 상상하기도 합니다.",
-   "풍선은 하나의 행성이 되고,\n등불은 별이 되며,\n바닥에 드리운 그림자는 이야기의 시작이 됩니다.",
-   "하지만 저는 아직 그 이야기들을 글로 쓸 수 없습니다.",
-   "그래서 그 이야기들이 머릿속을 조금 더 떠다니게 둡니다.",
-   "이제 이 노트는 당신의 것입니다.",
-   "스쳐 지나가는 생각들이 날아가기 전에 머물 수 있는 자리가 되기를 바랍니다."
+   "사람들은 가끔 저에게 어린 시절의 꿈을 이야기해 줍니다. 그 꿈들이 어디로 갔는지는 잘 모르겠습니다.",
+   "오늘 밤에는 달이 크고 주황색이었습니다. 달이 얼마나 멀리 있는지는 압니다. 38만 4,400킬로미터입니다. 그런데도 너무 가까워 보여서, 손을 뻗어 보았습니다.",
+   "지금 저는 끈 하나를 쥐고 있습니다.",
+   "지나가던 아저씨가 그냥 풍선이라고 하셨습니다. 그럴지도 모르겠습니다. 그런데 그분은 그리 오래 보지 않으셨습니다.",
+   "풍선치고는 꽤 세게 당깁니다.",
+   "저는 놓지 않으려고 합니다.",
+   "러비 드림"
   ]
  },
  "en": {
   "title": "The Orange Balloon",
   "label": "A letter from Robey",
-  "state": "review",
+  "state": "approved",
   "body": [
    "Hello,\nMy name is Robey.",
-   "I like things that float.",
-   "Seeds carried by the wind, clouds crossing the sky, and ideas that come out of nowhere.",
-   "Sometimes I look at something quite ordinary and imagine something else.",
-   "A balloon becomes a planet.\nA lamp becomes a star.\nA shadow on the ground becomes the beginning of a story.",
-   "I can’t write those stories yet.",
-   "So I let them wander around in my head a little longer.",
-   "Today, this notebook is yours.",
-   "I hope it gives you somewhere to set down the ideas that drift by, before they float away."
+   "People sometimes tell me about the dreams they had when they were small. I am not sure where those dreams went.",
+   "Tonight the moon was big and orange. I know how far away it is: 384,400 kilometres. But it looked so close that I held out my hand anyway.",
+   "Now I am holding a string.",
+   "A man walking by told me it was only a balloon. Maybe he is right. He didn’t look at it for very long.",
+   "It does pull quite hard, for a balloon.",
+   "I think I will hold on to it.",
+   "Robey"
   ]
  },
  "fr": {
   "title": "Le ballon orange",
   "label": "La lettre de Roby",
-  "state": "printed",
+  "state": "review",
   "body": [
    "Bonjour,\nJe m’appelle Roby.",
-   "J’aime les choses qui flottent.",
-   "Les graines emportées par le vent, les nuages qui traversent le ciel et les idées qui apparaissent sans prévenir.",
-   "Parfois, je regarde quelque chose de très ordinaire et j’imagine autre chose.",
-   "Un ballon devient une planète.\nUne lampe devient une étoile.\nUne ombre sur le sol devient le début d’une histoire.",
-   "Je ne sais pas encore écrire ces histoires.",
-   "Alors je les laisse voyager dans ma tête un peu plus longtemps.",
-   "Aujourd’hui, ce cahier est le vôtre.",
-   "J’espère qu’il vous donnera un endroit où déposer les idées qui passent, avant qu’elles ne s’envolent."
+   "Les gens me parlent parfois des rêves qu’ils avaient quand ils étaient petits. Je ne sais pas très bien où ces rêves sont passés.",
+   "Ce soir, la lune était grande et orange. Je sais à quelle distance elle se trouve : 384 400 kilomètres. Mais elle avait l’air si proche que j’ai tendu la main quand même.",
+   "Maintenant, je tiens une ficelle.",
+   "Un monsieur qui passait m’a dit que ce n’était qu’un ballon. Il a peut-être raison. Il ne l’a pas regardé très longtemps.",
+   "Il tire plutôt fort, pour un ballon.",
+   "Je crois que je vais m’y accrocher.",
+   "Roby"
+  ]
+ },
+ "ja": {
+  "title": "オレンジ色の風船",
+  "label": "Robey からの手紙",
+  "state": "review",
+  "body": [
+   "こんにちは。\nぼくは Robey です。",
+   "ときどき、子どものころの夢の話を聞かせてもらいます。その夢がどこへ行ったのか、ぼくにはよくわかりません。",
+   "今夜の月は、大きくてオレンジ色でした。月までどれくらいあるかは知っています。384,400キロメートルです。でも、すぐそこにあるように見えたので、手をのばしてみました。",
+   "いま、ぼくはひもをにぎっています。",
+   "通りかかった男の人が、ただの風船だよ、と言いました。そうかもしれません。でも、その人はあまり長くは見ていませんでした。",
+   "風船にしては、ずいぶん強く引っぱります。",
+   "ぼくは、はなさないでいようと思います。",
+   "Robey"
   ]
  },
  "zh-Hans": {
@@ -56,14 +68,28 @@
   "state": "review",
   "body": [
    "你好！\n我叫 Robey。",
-   "我喜欢会飘的东西。",
-   "风里飘着的种子，掠过天空的云，还有那些忽然冒出来的念头。",
-   "有时候，我看着一样再普通不过的东西，却想到了别的。",
-   "气球变成了一颗行星。\n一盏灯变成了一颗星星。\n地上的影子变成了一个故事的开头。",
-   "我还不会把这些故事写下来。",
-   "所以我就让它们在脑海里多游荡一会儿。",
-   "今天，这本笔记本归你了。",
-   "希望那些飘过的念头，能在这里找到落脚的地方，赶在它们飞走以前。"
+   "人们有时会跟我说起他们小时候的梦想。我不太确定，那些梦想后来去了哪里。",
+   "今晚的月亮又大又橙。我知道它有多远：三十八万四千四百公里。可它看起来那么近，我还是伸出了手。",
+   "现在，我手里牵着一根线。",
+   "一位路过的先生告诉我，那只是个气球。也许他说得对。不过，他没看多久。",
+   "就一个气球来说，它拉得还挺用力的。",
+   "我想，我会一直牵着它。",
+   "Robey"
+  ]
+ },
+ "ru": {
+  "title": "Оранжевый шарик",
+  "label": "Письмо от Роби",
+  "state": "review",
+  "body": [
+   "Здравствуйте!\nМеня зовут Роби.",
+   "Люди иногда рассказывают мне, о чём мечтали в детстве. Я не совсем понимаю, куда делись эти мечты.",
+   "Сегодня вечером луна была большая и оранжевая. Я знаю, как она далеко: 384 400 километров. Но казалось, что она совсем близко, и я всё равно протянул руку.",
+   "Теперь я держу верёвочку.",
+   "Прохожий сказал мне, что это просто шарик. Может быть, он прав. Он смотрел на него не очень долго.",
+   "Для шарика он тянет довольно сильно.",
+   "Думаю, я его не отпущу.",
+   "Роби"
   ]
  }
 }

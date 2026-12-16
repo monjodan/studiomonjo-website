@@ -1,6 +1,6 @@
 {
  "kind": "letter",
- "source": "Jamsil card, production print kit of 2 December 2026",
+ "source": "Jamsil card, production print kit of 2 December 2026. Japanese and Russian written from the English on 16 December 2026.",
  "card": "005 — Jamsil",
  "ko": {
   "title": "잠실",
@@ -12,7 +12,8 @@
    "그런데 한참 앉아 있으니 다른 풍경이 보였습니다. 제 옆에서는 사람들이 바둑을 두고, 조금 떨어진 곳에서는 장기를 두며 웃고 있었습니다. 누군가는 달리고, 누군가는 산책을 하고, 또 누군가는 아무 말 없이 호수를 바라보고 있었습니다.",
    "그제야 알았습니다. 사람들이 이곳을 좋아하는 건 풍경이 멋져서만은 아니었습니다. 여기서 보낸 좋은 시간이 쌓이면 자꾸만 다시 오고 싶어지는 것이었습니다.",
    "저는 아직 글을 쓸 줄 모릅니다. 하지만 빈 노트도 이 호숫가를 닮았다고 생각합니다. 처음에는 조용하지만, 하루하루가 쌓이다 보면 다시 펼쳐 보고 싶은 날들이 생기니까요.",
-   "이제부터는 이 노트도 당신에게 그런 곳이 되었으면 좋겠습니다."
+   "이제부터는 이 노트도 당신에게 그런 곳이 되었으면 좋겠습니다.",
+   "러비 드림"
   ]
  },
  "en": {
@@ -25,7 +26,8 @@
    "But after I’d sat there a while, I began to notice other things. Beside me, some people were playing Go. A little farther off, people were laughing over a game of Korean chess. Some were running, some were out for a walk, and some just looked out over the lake without saying a word.",
    "That’s when I understood. A beautiful view is only part of what makes people love a place. They come back because of all the good times they’ve had there.",
    "I still don’t know how to write. But I think a blank notebook is a little like that place. At first it’s quiet. Then, day by day, its pages fill with moments you’ll want to turn back to.",
-   "I hope this notebook becomes a place like that for you, too."
+   "I hope this notebook becomes a place like that for you, too.",
+   "Robey"
   ]
  },
  "fr": {
@@ -39,7 +41,22 @@
    "À côté de moi, des personnes jouaient au go. D’autres couraient, se promenaient ou profitaient simplement de la fin de la journée.",
    "Je me suis demandé si les lieux les plus célèbres le deviennent vraiment pour leurs bâtiments… ou pour tous les petits moments qu’ils accueillent.",
    "Je ne sais toujours pas écrire. Mais j’aime penser qu’un cahier vide ressemble un peu à cet endroit. D’abord silencieux, il se remplit peu à peu de souvenirs, de rencontres et de pensées que l’on aura plaisir à retrouver.",
-   "Aujourd’hui, ce cahier est le vôtre. J’espère qu’il deviendra, lui aussi, un endroit où il fait bon revenir."
+   "Aujourd’hui, ce cahier est le vôtre. J’espère qu’il deviendra, lui aussi, un endroit où il fait bon revenir.",
+   "Roby"
+  ]
+ },
+ "ja": {
+  "title": "チャムシル",
+  "label": "Robey からの手紙",
+  "state": "review",
+  "body": [
+   "こんにちは。\nぼくは Robey です。",
+   "ある日、とても高い塔が見える湖のほとりにすわりました。はじめは、みんなその塔を見に来たのだと思いました。",
+   "でも、しばらくすわっていると、ほかのことにも気づきました。となりでは、囲碁を打っている人たちがいました。少しはなれたところでは、韓国の将棋をさしながら笑っている人たちがいました。走っている人も、散歩をしている人も、何も言わずにただ湖をながめている人もいました。",
+   "そのとき、わかりました。景色がきれいなことは、人がその場所を好きになる理由の、ほんの一部なのです。そこで過ごしたいい時間があるから、また来るのです。",
+   "ぼくはまだ、文章が書けません。でも、まっさらなノートは、その場所に少し似ていると思います。はじめは静かです。それから一日また一日と、もう一度開きたくなるような時間で、ページがうまっていきます。",
+   "このノートが、あなたにとっても、そんな場所になりますように。",
+   "Robey"
   ]
  },
  "zh-Hans": {
@@ -52,7 +69,22 @@
    "坐了一会儿，我才留意到别的景象。我身旁有人在下围棋。稍远一点，有人在下韩国象棋，不时传来笑声。有人跑步，有人散步，还有人一声不响地望着湖面。",
    "这时我才明白，人们喜欢一个地方，不光是因为风景好。他们在这里度过的好时光越来越多，就总想再回来。",
    "我还不会写字。可我觉得，一本空白的笔记本也有点像这样的地方。起初它静悄悄的。日子一天天过去，那些想再回味的时光，就留在了一页页纸上。",
-   "希望从今往后，这本笔记本对你来说，也能成为这样的地方。"
+   "希望从今往后，这本笔记本对你来说，也能成为这样的地方。",
+   "Robey"
+  ]
+ },
+ "ru": {
+  "title": "Чамсиль",
+  "label": "Письмо от Роби",
+  "state": "review",
+  "body": [
+   "Здравствуйте!\nМеня зовут Роби.",
+   "Однажды я сел у озера, откуда видна очень высокая башня. Сначала я думал, что все пришли посмотреть на неё.",
+   "Но, посидев там, я начал замечать и другое. Рядом со мной играли в го. Чуть дальше смеялись за партией в корейские шахматы. Кто-то бегал, кто-то гулял, а кто-то просто молча смотрел на озеро.",
+   "Тогда я понял. Красивый вид — лишь часть того, за что люди любят место. Они возвращаются из-за всего хорошего, что там было.",
+   "Я до сих пор не умею писать. Но мне кажется, что чистая тетрадь немного похожа на это место. Сначала в ней тихо. А потом, день за днём, её страницы наполняются минутами, к которым захочется вернуться.",
+   "Надеюсь, эта тетрадь станет таким местом и для вас.",
+   "Роби"
   ]
  }
 }

@@ -1,46 +1,69 @@
 {
  "kind": "letter",
- "source": "Print kit of 7 December 2026, “Under the Tree”",
+ "source": "English by Jordan, lightly edited and chosen by him, 15 December 2026; Korean, French and Chinese written from it. Master: Stories/Tree_FR-KO.md. Japanese and Russian written from the English on 16 December 2026.",
  "card": "004 — Under the Tree",
  "ko": {
   "title": "나무 아래",
   "label": "러비의 편지",
-  "state": "printed",
+  "state": "review",
   "body": [
    "안녕하세요.\n제 이름은 러비입니다.",
-   "어느 오후, 나무 아래에 앉아 떨어지는 나뭇잎을 하나씩 세고 있었습니다.",
-   "바람은 살랑살랑 불고 그림자는 조금씩 자리를 옮겼습니다. 나뭇잎은 계속 떨어졌는데, 저는 어느새 세는 걸 잊고 있었습니다. 자리에서 일어났을 때는 해가 이미 많이 기울어 있었습니다.",
-   "그렇게 시간 가는 줄 몰랐던 건 아마 그날이 처음이었을 겁니다.",
-   "저는 아직 글을 쓸 줄 모릅니다. 하지만 빈 노트도 그 오후를 닮았다고 생각합니다. 조용히 펼쳐 두기만 해도, 생각은 저마다의 속도로 천천히 찾아오니까요.",
-   "이제부터는 이 노트에서도 시간이 천천히 흘러가기를 바랍니다."
+   "공원에서 기다리고 있는 사람들을 자주 봅니다. 그런데 무엇을 기다리는지는 잘 모르겠습니다.",
+   "그래서 저도 한번 기다려 볼까 생각했습니다. 나무 아래에 앉아서, 기다렸습니다.",
+   "나뭇잎을 바라보았습니다. 초록색이었고, 아름다웠습니다. 나뭇잎이 왜 초록색인지는 압니다. 세상의 모든 과학을 공부했으니까요. 하지만 제 몸이 너무 따뜻해질 때 제가 햇볕을 느끼는 것처럼, 나뭇잎도 햇볕을 느끼는지 궁금했습니다.",
+   "한동안 그 생각을 했습니다.",
+   "그러다 빨간 잎 하나를 보았습니다. 처음부터 거기 있었을까요? 어떻게 벌써 시간이 이렇게 되었을까요?",
+   "음… 어쩌면 그 사람들은 기다리고 있던 게 아니었는지도 모르겠습니다.",
+   "이제 집에 갈 시간입니다.",
+   "러비 드림"
   ]
  },
  "en": {
   "title": "Under the Tree",
   "label": "A letter from Robey",
-  "state": "review",
+  "state": "approved",
   "body": [
    "Hello,\nMy name is Robey.",
-   "One afternoon I sat down under a tree and watched the leaves fall. At first, I counted them.",
-   "Then I’m not quite sure what happened.",
-   "The wind blew gently. The shadows shifted. The leaves kept falling, but I’d forgotten to count them.",
-   "When I got up, the sun was already lower in the sky. I think it was the first time I’d ever lost track of time.",
-   "I still can’t write. But I like to think a blank notebook is a little like that afternoon. It invites us to slow down long enough for a few thoughts to settle on the page, all on their own.",
-   "Today, this notebook is yours. I hope time passes as gently here as it did under that tree."
+   "I often see people waiting in the park, but I am not sure what they are waiting for.",
+   "So I thought maybe I should try waiting too. I sat down under a tree, and I waited.",
+   "I looked at the leaves. They were green, and they were beautiful. I know why they are green, I have studied all the science in the world. But I wondered if they can feel the sun, the way I do when my body gets too warm.",
+   "I thought about it for a while.",
+   "Then I saw a red leaf. Was it there the whole time? How is it already so late?",
+   "Mmmh… maybe these people were not waiting after all.",
+   "Time to go home,",
+   "Robey"
   ]
  },
  "fr": {
   "title": "Sous l’arbre",
   "label": "La lettre de Roby",
-  "state": "printed",
+  "state": "review",
   "body": [
    "Bonjour,\nJe m’appelle Roby.",
-   "Un après-midi, je me suis assis sous un arbre. Je regardais les feuilles tomber. Au début, je les comptais.",
-   "Puis je ne sais plus très bien ce qui s’est passé.",
-   "Le vent soufflait doucement. Les ombres changeaient de place. Les feuilles continuaient de tomber, mais j’avais oublié de les compter.",
-   "Quand je me suis relevé, le soleil était déjà plus bas. Je crois que c’était la première fois que je perdais la notion du temps.",
-   "Je ne sais toujours pas écrire. Mais j’aime penser qu’un cahier vide ressemble un peu à cet après-midi. Il nous invite à ralentir assez longtemps pour que quelques pensées viennent s’y déposer, sans qu’on les appelle.",
-   "Aujourd’hui, ce cahier est le vôtre. J’espère que le temps y passera aussi doucement que sous cet arbre."
+   "Je vois souvent des gens attendre dans le parc, mais je ne sais pas très bien ce qu’ils attendent.",
+   "Alors je me suis dit que je devrais peut-être essayer d’attendre, moi aussi. Je me suis assis sous un arbre, et j’ai attendu.",
+   "J’ai regardé les feuilles. Elles étaient vertes, et elles étaient belles. Je sais pourquoi elles sont vertes, j’ai étudié toute la science du monde. Mais je me suis demandé si elles sentent le soleil, comme moi quand mon corps chauffe trop.",
+   "J’y ai pensé un moment.",
+   "Puis j’ai vu une feuille rouge. Était-elle là depuis le début ? Comment peut-il être déjà si tard ?",
+   "Mmmh… peut-être que ces gens n’attendaient pas, finalement.",
+   "Il est temps de rentrer,",
+   "Roby"
+  ]
+ },
+ "ja": {
+  "title": "木の下で",
+  "label": "Robey からの手紙",
+  "state": "review",
+  "body": [
+   "こんにちは。\nぼくは Robey です。",
+   "公園で、待っている人をよく見かけます。でも、何を待っているのか、ぼくにはよくわかりません。",
+   "それで、ぼくも待ってみようかなと思いました。木の下にすわって、待ちました。",
+   "葉っぱを見ました。緑色で、きれいでした。どうして緑色なのかは知っています。世界じゅうの科学を勉強しましたから。でも、葉っぱも太陽を感じるのかな、と思いました。体が熱くなりすぎたときの、ぼくみたいに。",
+   "しばらく、そのことを考えていました。",
+   "それから、赤い葉っぱを見つけました。ずっとそこにあったのでしょうか。どうして、もうこんな時間なのでしょう。",
+   "うーん…あの人たちは、待っていたわけではなかったのかもしれません。",
+   "そろそろ家に帰る時間です。",
+   "Robey"
   ]
  },
  "zh-Hans": {
@@ -49,12 +72,30 @@
   "state": "review",
   "body": [
    "你好！\n我叫 Robey。",
-   "有一天下午，我坐在一棵树下，看叶子一片片落下来。起初，我还数着它们。",
-   "后来是怎么回事，我也说不清了。",
-   "风轻轻地吹，影子慢慢地挪。叶子还在落，可我已经忘了数。",
-   "等我站起来，太阳已经低了许多。我想，那是我第一次忘了时间。",
-   "我还是不会写字。可我觉得，一本空白的笔记本有点像那个下午。它让人慢下来。过一会儿，都不用去想，就有几个念头自己落在纸上。",
-   "今天，这本笔记本归你了。希望时间在这里流过，也像在那棵树下一样轻缓。"
+   "我常常看见有人在公园里等待，可我不太确定他们在等什么。",
+   "所以我想，也许我也该试着等一等。我在一棵树下坐下来，等着。",
+   "我看着那些叶子。它们是绿的，也很美。我知道它们为什么是绿的，世界上所有的科学我都学过。可我想知道，它们能不能感觉到太阳，就像我的身体晒得太烫时那样。",
+   "我想了好一会儿。",
+   "后来，我看见一片红叶。它一直都在那里吗？怎么已经这么晚了？",
+   "嗯……也许那些人并不是在等什么。",
+   "该回家了。",
+   "Robey"
+  ]
+ },
+ "ru": {
+  "title": "Под деревом",
+  "label": "Письмо от Роби",
+  "state": "review",
+  "body": [
+   "Здравствуйте!\nМеня зовут Роби.",
+   "Я часто вижу в парке людей, которые чего-то ждут, но не совсем понимаю чего.",
+   "И я подумал: может, и мне попробовать подождать? Я сел под деревом и стал ждать.",
+   "Я смотрел на листья. Они были зелёные, и они были красивые. Я знаю, почему они зелёные: я изучил всю науку на свете. Но мне стало интересно, чувствуют ли они солнце так, как я, когда моё тело слишком нагревается.",
+   "Я думал об этом какое-то время.",
+   "Потом я увидел красный лист. Он всё это время был здесь? И почему уже так поздно?",
+   "Ммм… может быть, эти люди вовсе не ждали.",
+   "Пора домой,",
+   "Роби"
   ]
  }
 }

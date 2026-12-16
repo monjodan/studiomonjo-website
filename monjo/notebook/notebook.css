@@ -11,6 +11,8 @@
 }
 .text:lang(zh-Hans){--serif:"Noto Serif SC","Songti SC","STSong","Source Han Serif SC",serif;--sans:"PingFang SC","Noto Sans SC","Microsoft YaHei",sans-serif;--pen:"Kaiti SC","STKaiti","KaiTi","Noto Serif SC",serif}
 .text:lang(zh-Hant){--serif:"Noto Serif TC","Songti TC","LiSong Pro","Source Han Serif TC",serif;--sans:"PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif;--pen:"Kaiti TC","BiauKai","DFKai-SB","Noto Serif TC",serif}
+.text:lang(ja){--serif:"Shippori Mincho","Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;--sans:"Hiragino Sans","Noto Sans JP","Yu Gothic",sans-serif;--pen:"Yomogi","Klee","Shippori Mincho",serif}
+.text:lang(ru){--serif:"Spectral","Iowan Old Style","PT Serif",Georgia,serif;--sans:"Helvetica Neue",Roboto,Arial,sans-serif;--pen:"Caveat","Bradley Hand","Segoe Print",cursive}
 *{box-sizing:border-box}
 html{background:var(--deep);-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--deep);color:var(--paper);font-family:var(--sans);font-size:16px;line-height:1.62;-webkit-font-smoothing:antialiased}
@@ -32,11 +34,11 @@ img{max-width:100%}
 
 /* the card, as it is printed: white linen, navy ink */
 .card{margin:0;padding:24px 20px 26px;background:#fff;color:var(--ink);border-radius:3px;text-align:center;box-shadow:0 22px 60px rgba(0,0,0,.42)}
-.card .house{margin:0 0 16px;font:400 10px/1 var(--sans);letter-spacing:.34em}
-.card img{display:block;margin-inline:auto;width:auto;height:auto;max-height:min(44vh,400px)}
-.card .piece{max-height:min(30vh,250px);margin-top:16px;box-shadow:0 6px 18px rgba(13,30,51,.22)}
-.card .piece + figcaption{margin-top:22px}
-.card .where{display:block;margin:18px 0 10px;font:400 10px/1.3 var(--sans);letter-spacing:.3em}
+.card .house{margin:0 0 28px;font:400 10px/1 var(--sans);letter-spacing:.34em}
+.card img{display:block;margin-inline:auto;width:auto;height:auto;max-height:min(42vh,380px)}
+.card .piece{max-height:min(30vh,250px);margin-top:26px;box-shadow:0 6px 18px rgba(13,30,51,.22)}
+.card .piece + figcaption{margin-top:28px}
+.card .where{display:block;margin:28px 0 10px;font:400 10px/1.3 var(--sans);letter-spacing:.3em}
 .card h1{margin:0;font:600 30px/1.2 "Noto Serif KR",var(--serif);letter-spacing:-.01em;word-break:keep-all}
 .card h1 span{display:block;margin-top:3px;font:400 19px/1.3 var(--sans);letter-spacing:0}
 .card .by{display:block;margin-top:13px;font:400 10.5px/1.4 var(--sans);letter-spacing:.06em;color:rgba(13,30,51,.72)}
@@ -48,6 +50,13 @@ img{max-width:100%}
   background:var(--deep);border-bottom:1px solid var(--hair)}
 .langs::-webkit-scrollbar{display:none}
 .langs a{flex:none;padding:9px 1px;font:400 15px/1.7 var(--sans);text-decoration:none;color:var(--mist);white-space:nowrap}
+.langs b{font-weight:400}
+@media (max-width:560px){
+  .langs{justify-content:space-between;gap:0 5px}
+  .langs a{font-size:14.5px;letter-spacing:-.01em}
+  .langs b{display:none}
+}
+@media (max-width:374px){.langs a{font-size:13.5px}}
 .langs a:hover{color:var(--paper)}
 .langs a[aria-current=true]{color:var(--paper)}
 .langs a[aria-current=true] span{box-shadow:0 2px 0 var(--seal)}
@@ -56,16 +65,24 @@ img{max-width:100%}
 .text{padding-top:34px;max-width:33em;scroll-margin-top:64px}
 .text:lang(ko){word-break:keep-all}
 .eye{margin:0 0 14px;font:400 12px/1.3 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--mist)}
-.eye:lang(ko),.eye:lang(zh-Hans),.eye:lang(zh-Hant){font-size:13px;letter-spacing:.08em}
+.eye:lang(ko),.eye:lang(ja),.eye:lang(zh-Hans),.eye:lang(zh-Hant){font-size:13px;letter-spacing:.08em}
+.eye:lang(ja){text-transform:none}
 .text h2{margin:0 0 28px;font:400 clamp(34px,4.4vw,52px)/1.12 var(--serif);letter-spacing:-.012em;text-wrap:balance}
 .text p{margin:0 0 1.15em;font:400 18px/1.8 var(--serif);color:rgba(243,245,248,.92);white-space:pre-line}
-.text:lang(zh-Hans) p,.text:lang(zh-Hant) p{line-height:1.95;letter-spacing:.02em}
+.text:lang(ja) p,.text:lang(zh-Hans) p,.text:lang(zh-Hant) p{line-height:1.95;letter-spacing:.02em}
 .text p.hello,.text p.sign{font:400 31px/1.18 var(--pen);color:var(--paper);letter-spacing:.005em}
 .text p.hello{margin-bottom:.7em}
 .text p.sign{margin-top:1.3em}
 .text:lang(zh-Hans) p.hello,.text:lang(zh-Hans) p.sign,.text:lang(zh-Hant) p.hello,.text:lang(zh-Hant) p.sign{font-size:23px;line-height:1.5}
+.text:lang(ja) p{word-break:auto-phrase;text-wrap:pretty}
+.text:lang(ja) p.hello,.text:lang(ja) p.sign{font-size:27px;line-height:1.45;letter-spacing:0}
+.text:lang(ru){word-break:keep-all}
 .facts{margin:30px 0 0;padding:0;border-top:1px solid var(--hair)}
 .facts div{display:grid;grid-template-columns:minmax(0,6.5em) minmax(0,1fr);gap:2px 18px;padding-block:11px;border-bottom:1px solid var(--hair);font-size:15px}
+.facts:lang(ja){font-family:var(--sans)}
+/* the Korean typeface has Russian letters of an odd shape: the phone's own are used instead */
+.facts:lang(ru),.langs a:lang(ru),.after .go:lang(ru){font-family:"Helvetica Neue",Roboto,Arial,sans-serif}
+.facts:lang(ru) div{grid-template-columns:minmax(0,8em) minmax(0,1fr)}
 .facts dt{color:var(--faint)}
 .facts dd{margin:0}
 

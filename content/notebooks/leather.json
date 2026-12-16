@@ -1,6 +1,6 @@
 {
  "kind": "paper",
- "source": "Written for this page on 10 December 2026 from the In the Paper receipt of 30 November (Cabra A431401, burgundy, 0.35 mm) and the maker’s own website for its name and history. What the sheet is made of is not confirmed and is not stated.",
+ "source": "Written for this page on 10 December 2026 from the In the Paper receipt of 30 November (Cabra A431401, burgundy, 0.35 mm) and the maker’s own website for its name and history. What the sheet is made of is not confirmed and is not stated. Japanese and Russian written from the English on 16 December 2026.",
  "card": "no card yet",
  "front": {
   "place": "스위스 · SWITZERLAND",
@@ -83,6 +83,31 @@
    ]
   ]
  },
+ "ja": {
+  "title": "Cabra",
+  "label": "表紙の素材",
+  "state": "review",
+  "body": [
+   "表紙は Cabra、Antelope という型押しです。皮革の取引から始まったスイスの家族経営の会社、Winter & Company のものです。",
+   "2026年11月にソウルで出会いました。色はバーガンディです。",
+   "表紙には何も印刷していません。手に取ると、まず表紙の手ざわりが伝わります。",
+   "ノートは一冊ずつ、ソウルで手で折り、糸で綴じています。中の紙は、わたしたちのすべてのノートと同じ、インクののりがよい無地の紙です。"
+  ],
+  "facts": [
+   [
+    "表紙",
+    "Cabra / Antelope、バーガンディ · 0.35 mm"
+   ],
+   [
+    "会社",
+    "Winter & Company · スイス"
+   ],
+   [
+    "本文用紙",
+    "白無地の筆記用紙 · 105 g/m²"
+   ]
+  ]
+ },
  "zh-Hans": {
   "title": "Cabra",
   "label": "封面的材料",
@@ -130,6 +155,31 @@
    [
     "內頁",
     "白色無格書寫紙 · 105 g/m²"
+   ]
+  ]
+ },
+ "ru": {
+  "title": "Cabra",
+  "label": "Материал обложки",
+  "state": "review",
+  "body": [
+   "Эта обложка — из материала Cabra с фактурой Antelope. Он от Winter & Company, швейцарской семейной компании, которая начинала с торговли кожей.",
+   "Мы нашли его в Сеуле в ноябре 2026 года. Этот цвет — бургунди.",
+   "Мы ничего на ней не печатаем. Первое, что вы чувствуете, — это обложка.",
+   "Каждая тетрадь сложена и сшита вручную в Сеуле. Внутри те же страницы, что и во всех наших тетрадях: чистая бумага, которая хорошо принимает чернила."
+  ],
+  "facts": [
+   [
+    "Обложка",
+    "Cabra / Antelope, бургунди · 0,35 мм"
+   ],
+   [
+    "Компания",
+    "Winter & Company · Швейцария"
+   ],
+   [
+    "Страницы",
+    "Белая бумага для письма, без линовки · 105 г/м²"
    ]
   ]
  }

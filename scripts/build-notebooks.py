@@ -36,11 +36,14 @@ BRAND = 'Studio Monjo'
 INSTAGRAM = 'https://www.instagram.com/studio.monjo/'
 FONTS = 'https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Gowun+Dodum&family=Nanum+Pen+Script&family=Noto+Serif+KR:wght@400;600&display=swap'
 LATE_FONTS = {'zh-Hans': 'https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600&display=swap',
-              'zh-Hant': 'https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;600&display=swap'}
+              'zh-Hant': 'https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;600&display=swap',
+              'ja': 'https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;600&family=Yomogi&display=swap',
+              'ru': 'https://fonts.googleapis.com/css2?family=Caveat:wght@400&family=Spectral:wght@400;600&display=swap'}
 # The few words of the page itself. The letters and paper stories come from the cards; these are the page's own.
-BUY = {'ko': '노트 한 권 더 구매하기', 'en': 'Buy another notebook', 'fr': 'Acheter un autre cahier', 'zh-Hans': '再买一本笔记本', 'zh-Hant': '再買一本筆記本'}
+BUY = {'ko': '노트 한 권 더 구매하기', 'en': 'Buy another notebook', 'fr': 'Acheter un autre cahier', 'zh-Hans': '再买一本笔记本', 'zh-Hant': '再買一本筆記本',
+       'ja': 'ノートをもう一冊買う', 'ru': 'Купить ещё одну тетрадь'}
 PAINTED = '그림 몬조단 · Illustration by Jordan Monnet'
-SIGNED = re.compile(r'Robey|Roby|러비')
+SIGNED = re.compile(r'Robey|Roby|러비|Роби')
 STATES = {'printed': 'printed', 'approved': 'approved', 'review': 'to review'}
 
 
@@ -187,13 +190,25 @@ def chooser(langs):
 
 
 def set_type(text, lang):
-    """The spaces print takes care of by hand: none may break before French punctuation, nor between a figure and its unit."""
+    """The spaces print takes care of by hand: none may break before French punctuation or a Russian dash, nor between a figure and its unit."""
     if lang == 'fr':
         text = re.sub(r'« ', '«\u00a0', text)
         text = re.sub(r' »', '\u00a0»', text)
         text = re.sub(r' ([?!;])', '\u202f\\1', text)
         text = re.sub(r' :', '\u00a0:', text)
-    return re.sub(r'(\d) (g/m²|mm|cm)', '\\1\u00a0\\2', text)
+    if lang == 'ru':                                     # a Russian dash never starts a line, and 384 400 stays in one piece
+        text = text.replace(' —', '\u00a0—').replace('№ ', '№\u00a0')
+        text = re.sub(r'(\d) (?=\d{3}\b)', '\\1\u00a0', text)
+    return re.sub(r'(\d) (g/m²|г/м²|мм|mm|cm)', '\\1\u00a0\\2', text)
+
+
+def short_name(name, lang, langs):
+    """The Chinese names are long: on a phone, where every language should be in sight, only the part that tells them apart is shown."""
+    if lang not in ('zh-Hans', 'zh-Hant') or len(name) != 4:
+        return escape(name)
+    script, chinese = escape(name[:2]), escape(name[2:])
+    both = 'zh-Hans' in langs and 'zh-Hant' in langs
+    return f'{script}<b>{chinese}</b>' if both else f'<b>{script}</b>{chinese}'
 
 
 def words_block(book, lang):
@@ -301,7 +316,7 @@ def page(book, listing, preview=False):
 {card(book, media)}
 <div class="read">
 <nav class="langs" aria-label="Languages">
-{chr(10).join(f'<a href="#{l}" lang="{l}" hreflang="{l}" data-l="{l}"><span>{escape(names[l])}</span></a>' for l in langs)}
+{chr(10).join(f'<a href="#{l}" lang="{l}" hreflang="{l}" data-l="{l}"><span>{short_name(names[l], l, langs)}</span></a>' for l in langs)}
 </nav>
 {chr(10).join(words_block(book, l) for l in langs)}
 <p class="after"><a class="go" href="{shop}" rel="noopener"><span>{BUY[start]}</span><i aria-hidden="true">→</i></a>
